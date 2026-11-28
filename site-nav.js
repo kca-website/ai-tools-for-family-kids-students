@@ -64,7 +64,7 @@
       }
     }
 
-    if(location.pathname==="/" || location.pathname===""){
+    if(["/","","/en/","/en"].includes(location.pathname)){
       const ways=document.querySelector("#homeV8HelpersMount .home-v9-ways, #homeV8Shell .home-v9-ways");
       if(ways){
         let shortcut=document.getElementById("homeAllToolsShortcut");
@@ -136,7 +136,7 @@
   }
 
   function ensureAiPathsPromo(){
-    if(location.pathname!=="/" && location.pathname!=="") return;
+    if(!["/","","/en/","/en"].includes(location.pathname)) return;
     const shell=document.getElementById("homeV8Shell");
     // v11: featured section right after the hero (before "Pathways for"), so the first scroll shows it.
     const more=document.getElementById("homeV11Paths")||document.getElementById("homeV9More");
@@ -176,7 +176,7 @@
 
   /* Small secondary homepage link to the creation missions pilot. */
   function ensureCreationMissionsPromo(){
-    if(location.pathname!=="/" && location.pathname!=="") return;
+    if(!["/","","/en/","/en"].includes(location.pathname)) return;
     const shell=document.getElementById("homeV8Shell");
     const anchor=document.getElementById("homeV11Paths")||document.getElementById("homeV9More");
     if(!shell||!anchor||anchor.parentElement!==shell) return;
@@ -208,7 +208,7 @@
     ensureAiPathsPromo();
     ensureCreationMissionsPromo();
     new MutationObserver(() => { syncAriaLabels(); restoreBrandRobot(); ensureAiPathsPromo(); ensureCreationMissionsPromo(); }).observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
-    if(location.pathname==="/" || location.pathname===""){
+    if(["/","","/en/","/en"].includes(location.pathname)){
       [0,100,350,900,1800].forEach(ms=>setTimeout(() => { ensureAiPathsPromo(); ensureCreationMissionsPromo(); restoreBrandRobot(); },ms));
     }
     if(!toggle || !panel) return;

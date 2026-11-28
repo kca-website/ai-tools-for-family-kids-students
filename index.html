@@ -12,7 +12,7 @@
       var p=(location.pathname||"/").replace(/\/+$/,"")||"/";
       var h=document.documentElement;
       var appRoute=/^\/(primary|middle|high)\/(guardian|student)\/(tools|advanced|prompts|quiz|tutor|guide)$/.test(p);
-      if(p==="/"){
+      if(p==="/"||p==="/en"){
         h.classList.add("navigator-home-booting");
         setTimeout(function(){h.classList.remove("navigator-home-booting")},4000);
       }else if(appRoute){
@@ -32,6 +32,9 @@
 
   <!-- Social preview (Facebook, Viber, WhatsApp, Messenger, LinkedIn) -->
   <link id="canonicalLink" rel="canonical" href="https://www.aitools4kids.gr/" />
+  <link rel="alternate" hreflang="el" href="https://www.aitools4kids.gr/" />
+  <link rel="alternate" hreflang="en" href="https://www.aitools4kids.gr/en/" />
+  <link rel="alternate" hreflang="x-default" href="https://www.aitools4kids.gr/" />
   <script>
     (function () {
       var canonicalPath = location.pathname || "/";
@@ -791,6 +794,8 @@
         <a href="/school-ai-use.html" data-i18n="footerSchoolLink" data-i18n-href="footerSchoolHref">Χρήση AI στο σχολείο</a>
         <a href="/ai-ergaleia-gia-mathites.html" data-i18n="footerGuidesLink" data-i18n-href="footerGuidesHref">Οδηγοί ανά βαθμίδα και μάθημα</a>
         <a href="/about.html" data-i18n="footerAboutLink" data-i18n-href="footerAboutHref">Ποιοι είμαστε / FAQ</a>
+        <a href="/terms-of-use.html" data-i18n="footerTermsLink" data-i18n-href="footerTermsHref">Όροι χρήσης</a>
+        <a href="/contact.html" data-i18n="footerContactLink" data-i18n-href="footerContactHref">Επικοινωνία</a>
       </nav>
       <div class="site-footer__dwrean-badge" aria-label="Ευχαριστίες στο dwrean.net" data-i18n-aria="footerThanksAria">
         <a class="site-footer__dwrean-logo" href="https://www.dwrean.net/" target="_blank" rel="noopener noreferrer" aria-label="dwrean.net">
@@ -824,7 +829,7 @@
       var HEAVY=["/quiz-data.js", "/learning-paths-data.js", "/curriculum-2026-2027-expansion.js", "/general-subject-expansion-2026-2027.js", "/official-curriculum-data.js", "/official-annual-instructions-2026-2027.js", "/gel-2026-2027-update.js", "/september-2026-primary-tutor.js", "/september-2026-language-tutor.js", "/teacher-curriculum-epal-2026-2027.js", "/teacher-curriculum-epal-c-specialties-2026-2027.js", "/teacher-curriculum-epal-c-final-sectors-2026-2027.js", "/teacher-curriculum-epal-panhellenic-2027.js", "/epal-official-guidance-topics-2026-2027.js", "/epal-student-topics-2026-2027.js", "/epal-student-tutor-2026-2027.js", "/guide-data.js", "/accessibility-data.js", "/greek-support-data.js", "/environment-studies-data.js", "/general-education-book-sections-2026-2027.js", "/curriculum-resolver.js", "/pdf-text-reader.js", "/study-context.js", "/tutor.js"];
       var LATE=[["tool-audit", "/september-2026-tool-audit.js"], ["primary-tutor", "/september-2026-primary-tutor.js"], ["primary-quiz", "/september-2026-primary-quiz.js"], ["primary-simple-quiz", "/primary-simple-quiz.js"], ["language-diagnostics", "/september-2026-language-diagnostics.js"], ["language-tutor", "/september-2026-language-tutor.js"], ["epal-practice-map-v1", "/epal-practice-map.js"], ["special-education-diagnostic", "/special-education-diagnostic.js"], ["tutor-flashcards", "/tutor-flashcards.js"], ["tutor-study-tools", "/tutor-study-tools.js"], ["tutor-learning-support", "/tutor-learning-support.js"], ["tutor-feedback", "/tutor-feedback.js"], ["tutor-render-host", "/tutor-render-host.js"], ["tutor-mobile-compact", "/tutor-mobile-compact.js"], ["tutor-mobile-label-fix", "/tutor-mobile-label-fix.js"], ["report-link", "/report-link.js"]]; /* pwa.js runtime scripts that the home does not need to paint; pwa.js skips them on "/" and this loader adds them after HEAVY */
       window.__aitools4kidsHomeLate=LATE.map(function(x){return x[0];});
-      var home=(location.pathname==="/"||location.pathname==="");
+      var home=(["/","","/en/","/en"].includes(location.pathname));
       if(!home){
         for(var i=0;i<HEAVY.length;i++) document.write('<script defer src="'+HEAVY[i]+'"><\/script>');
         window.__aitools4kidsHomeLate=[];
@@ -902,7 +907,7 @@
   <script defer src="/site-nav.js"></script>
   <script>
     /* Home only: start the home shell right after app.js instead of waiting for pwa.js to inject it (pwa.js skips scripts already present). */
-    if(location.pathname==="/"||location.pathname===""){
+    if(["/","","/en/","/en"].includes(location.pathname)){
       document.write('<script defer src="/pwa-core.js" data-aitools4kids-runtime="pwa-core"><\/script><script defer src="/navigator-home.js" data-aitools4kids-runtime="navigator-home"><\/script>');
     }
   </script>

@@ -19,6 +19,8 @@
   const LANG_STORAGE_KEY = "aitools4kids_lang";
   function storedLanguage() {
     try {
+      if (["/",""].includes(location.pathname)) { localStorage.setItem(LANG_STORAGE_KEY,"el"); return "el"; }
+      if (["/en/","/en"].includes(location.pathname)) { localStorage.setItem(LANG_STORAGE_KEY,"en"); return "en"; }
       const value = localStorage.getItem(LANG_STORAGE_KEY);
       return value === "en" ? "en" : "el";
     } catch (_) {
@@ -3250,8 +3252,9 @@ function renderToolGrid(pathTools, targetElement) {
 
   function showZoneSelectView() {
     state.currentZone = null;
-    if (location.pathname !== "/") {
-      history.pushState({ __aitools4kidsPwaEntry: true, __aitools4kidsPwaRoot: true }, "", "/");
+    const home = state.lang === "en" ? "/en/" : "/";
+    if (location.pathname !== home) {
+      history.pushState({ __aitools4kidsPwaEntry: true, __aitools4kidsPwaRoot: true }, "", home);
     }
     renderCurrentRoute();
     window.scrollTo({ top: 0, behavior: "smooth" });
@@ -3259,6 +3262,12 @@ function renderToolGrid(pathTools, targetElement) {
 
   function setLang(lang) {
     if (lang !== "el" && lang !== "en") return;
+    const home = lang === "en" ? "/en/" : "/";
+    if (["/","","/en/","/en"].includes(location.pathname) && location.pathname !== home) {
+      try { localStorage.setItem(LANG_STORAGE_KEY, lang); } catch (_) {}
+      location.assign(home + location.search + location.hash);
+      return;
+    }
     state.lang = lang;
     try { localStorage.setItem(LANG_STORAGE_KEY, lang); } catch (_) {}
     renderStaticStrings();
@@ -3277,6 +3286,7 @@ function renderToolGrid(pathTools, targetElement) {
       if (state.currentView === "guide") renderGuide();
     }
     updateDocumentTitle();
+    window.AITOOLSKIDS_REFRESH_HOME?.();
   }
 
   // ---------- Init ----------
@@ -3374,6 +3384,10 @@ function renderToolGrid(pathTools, targetElement) {
     // context are correct on the very first rendered frame.
     window.addEventListener("popstate", () => {
       const renderRouteFromLocation = () => {
+        if (["/","","/en/","/en"].includes(location.pathname)) {
+          state.lang = storedLanguage();
+          renderStaticStrings();
+        }
         restoreStateFromPath(location.pathname);
         applySubjectDeepLink();
         renderCurrentRoute();

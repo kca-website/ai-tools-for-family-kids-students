@@ -30,6 +30,7 @@
       footerText: "Ανεξάρτητο έργο. Δεν αποτελεί επίσημο προϊόν ή συνεργασία κανενός παρόχου AI. Οι λειτουργίες AI είναι προαιρετικές και τεκμηριώνονται στη Διαφάνεια AI.",
       privacy: "Πολιτική Απορρήτου", accessibility: "Προσβασιμότητα εργαλείων", transparency: "Διαφάνεια AI", school: "Χρήση AI στο σχολείο", guides: "Οδηγοί ανά βαθμίδα και μάθημα", about: "Ποιοι είμαστε / FAQ",
       privacyHref: "/privacy-policy.html", accessibilityHref: "/accessibility.html", transparencyHref: "/ai-transparency.html", schoolHref: "/school-ai-use.html", guidesHref: "/ai-ergaleia-gia-mathites.html", aboutHref: "/about.html",
+      terms: "Όροι χρήσης", termsHref: "/terms-of-use.html", contact: "Επικοινωνία", contactHref: "/contact.html",
       methodology: "Πώς επιλέγουμε & ελέγχουμε τα εργαλεία", report: "Βρήκες λάθος ή παλιωμένη πληροφορία; ↗",
       thanks: "Ευχαριστίες στο", thanksNote: "για τη δωρεάν τεχνογνωσία και το αφιέρωμα."
     },
@@ -40,6 +41,7 @@
       footerText: "Independent project. It is not an official product or partnership of any AI provider. AI features are optional and documented in AI Transparency.",
       privacy: "Privacy Policy", accessibility: "Tool accessibility", transparency: "AI transparency", school: "AI use at school", guides: "Guides by level and subject", about: "About us / FAQ",
       privacyHref: "/en/privacy-policy.html", accessibilityHref: "/en/accessibility.html", transparencyHref: "/en/ai-transparency.html", schoolHref: "/en/school-ai-use.html", guidesHref: "/en/ai-tools-for-students.html", aboutHref: "/en/about.html",
+      terms: "Terms of use", termsHref: "/en/terms-of-use.html", contact: "Contact", contactHref: "/en/contact.html",
       methodology: "How we select & verify tools", report: "Report outdated information ↗",
       thanks: "Thanks to", thanksNote: "for the free know-how and the feature."
     }
@@ -70,7 +72,7 @@
   };
 
   const ITEMS = {
-    home:       { href: "/", el: ["Αρχική"], en: ["Home"] },
+    home:       { href: "/", hrefEn: "/en/", el: ["Αρχική"], en: ["Home"] },
     study:      { crumb: { el: "AI Μελέτη", en: "AI Study" }, href: "/study.html", tone: "study",
                   el: ["Μελέτη", "Διαβάζω ένα μάθημα", "AI Μελέτη · εξήγηση, σύνοψη, κάρτες, quiz"],
                   en: ["Study", "Study a lesson", "AI Study · explanation, summary, cards, quiz"] },
@@ -145,7 +147,7 @@
   /* ---------- Where am I? ---------- */
   const SPA_RE = /^\/(primary|middle|high)\/(guardian|student)\/(tools|advanced|prompts|quiz|tutor|guide)\/?$/;
   function path(){ return (location.pathname || "/").replace(/\/index\.html$/, "/"); }
-  function isHomePath(){ return path() === "/"; }
+  function isHomePath(){ return ["/","/en/","/en"].includes(path()); }
   function spaRoute(){
     const m = path().match(SPA_RE);
     return m ? { zone: m[1], role: m[2], view: m[3] } : null;
@@ -260,7 +262,7 @@
   function menuPanelMarkup(){
     const active = activeKey();
     const exact = exactKey();
-    const home = `<a class="ia-panel__home" href="/" data-ia-key="home"${isHomePath() ? ' aria-current="page"' : ""}>${ICONS.home}<span>${esc(itemText("home", 0))}</span></a>`;
+    const home = `<a class="ia-panel__home" href="${itemHref("home")}" data-ia-key="home"${isHomePath() ? ' aria-current="page"' : ""}>${ICONS.home}<span>${esc(itemText("home", 0))}</span></a>`;
     const groups = GROUPS.map((group) => `
       <div class="ia-panel__group ia-panel__group--${group.id}" role="group" aria-labelledby="iaGroup-${group.id}">
         <p class="ia-panel__title" id="iaGroup-${group.id}">${esc(group[lang()])}</p>
@@ -278,7 +280,7 @@
   function headerMarkup(){
     return `
       <div class="chrome-header__inner">
-        <a class="chrome-brand" href="/">${robotMark()}<span class="chrome-brand__text">aitools4kids.gr</span></a>
+        <a class="chrome-brand" href="${itemHref("home")}">${robotMark()}<span class="chrome-brand__text">aitools4kids.gr</span></a>
         <nav class="chrome-nav" data-chrome-aria="navLabel" data-ia-primary>${primaryLinks("chrome-nav__link")}</nav>
         <div class="chrome-actions" id="chromeActions"></div>
         <button type="button" class="chrome-menu-toggle" id="chromeMenuToggle" aria-expanded="false" aria-controls="chromeMenuPanel">
@@ -420,6 +422,8 @@
           <a href="/school-ai-use.html" data-chrome="school" data-chrome-href="schoolHref"></a>
           <a href="/ai-ergaleia-gia-mathites.html" data-chrome="guides" data-chrome-href="guidesHref"></a>
           <a href="/about.html" data-chrome="about" data-chrome-href="aboutHref"></a>
+          <a href="/terms-of-use.html" data-chrome="terms" data-chrome-href="termsHref"></a>
+          <a href="/contact.html" data-chrome="contact" data-chrome-href="contactHref"></a>
         </nav>
         <div class="chrome-footer__thanks">
           <a class="chrome-footer__logo" href="https://www.dwrean.net/" target="_blank" rel="noopener noreferrer" aria-label="dwrean.net"><img src="/assets/dwrean-logo.jpg" width="150" height="48" alt="dwrean.net" loading="lazy" decoding="async"></a>
@@ -569,7 +573,7 @@
     const panelNav = document.querySelector("#siteMenuPanel > nav");
     if(panelNav){ panelNav.setAttribute("data-ia-panel", ""); panelNav.classList.add("ia-panel"); }
     const brand = document.querySelector("header.site-header .site-title");
-    if(brand) brand.setAttribute("href", "/");
+    if(brand) brand.setAttribute("href", itemHref("home"));
 
     const main = document.getElementById("mainContent");
     let bar = document.getElementById("iaContext");
@@ -587,6 +591,7 @@
       if(!force && key === lastKey) return;
       lastKey = key;
       refreshNav();
+      if(brand) brand.setAttribute("href", itemHref("home"));
       // The visible page title of an app route is #pathZoneHeading (an h2); the only
       // h1 lives in the hidden homepage section. Expose the route title as level 1.
       const routeHeading = document.getElementById("pathZoneHeading");

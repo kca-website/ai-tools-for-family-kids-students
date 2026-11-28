@@ -2,9 +2,12 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import {englishHome} from './english-home-template.mjs';
 const root=fileURLToPath(new URL('../',import.meta.url));
 const manifest=JSON.parse(fs.readFileSync(path.join(root,'scripts','public-site-manifest.json'),'utf8'));
 const dest=path.join(root,'dist-public');
+const read=p=>fs.readFileSync(path.join(root,p),'utf8');
+if(englishHome(read('index.html'),read('app.js'))!==read('en/index.html'))throw Error('English home is stale: run node scripts/sync-english-home.mjs');
 const entries=manifest.publicFiles;
 const approved=new Set(entries);
 if(approved.size!==entries.length)throw Error('Duplicate public asset');

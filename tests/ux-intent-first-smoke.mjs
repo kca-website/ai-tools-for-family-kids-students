@@ -63,10 +63,15 @@ try {
     await page.keyboard.press('Escape');
     assert.equal(await page.locator('#siteMenuToggle').getAttribute('aria-expanded'),'false');
     assert.equal(await page.locator('#siteMenuToggle').evaluate(el=>el===document.activeElement),true);
-    await page.locator('#langEn').click();await page.waitForFunction(()=>document.documentElement.lang==='en');
+    await Promise.all([page.waitForURL(u=>u.pathname==='/en/'),page.locator('#langEn').click()]);
+    await page.waitForSelector('html.navigator-home-ready',{state:'attached'});
+    await page.waitForSelector('#homeV9Video',{state:'visible'});
+    assert.equal(await page.locator('html').getAttribute('lang'),'en');
     assert.match(await page.locator('#homeV9Video').innerText(),/educational video/i);
     assert.match(await page.locator('#homeV8FinderTitle').innerText(),/What do you want to do today/);
-    await page.locator('#langEl').click();await page.waitForFunction(()=>document.documentElement.lang==='el');
+    await Promise.all([page.waitForURL(u=>u.pathname==='/'),page.locator('#langEl').click()]);
+    await page.waitForSelector('html.navigator-home-ready',{state:'attached'});
+    assert.equal(await page.locator('html').getAttribute('lang'),'el');
     await page.waitForFunction(()=>document.querySelector('#homeV8FinderTitle')?.textContent.includes('Τι θέλεις'));
     await pickFinder(page,{need:'stuck',zone:'middle'});
     assert.ok(await page.locator('#homeV11Step .home-v11-step__explain').isVisible(),'Each task explains itself before you leave the homepage');

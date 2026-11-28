@@ -14,6 +14,11 @@
       "permanent": true
     },
     {
+      "source": "/en/index.html",
+      "destination": "/en/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {
@@ -32,6 +37,15 @@
     }
   ],
   "headers": [
+    {
+      "source": "/en/",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
     {
       "source": "/",
       "headers": [

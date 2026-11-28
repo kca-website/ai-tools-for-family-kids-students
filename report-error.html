@@ -114,6 +114,19 @@
       form.action="https://formsubmit.co/"+encodeURIComponent(recipient);
 
       const params=new URLSearchParams(location.search);
+      const contact=params.get("mode")==="contact";
+      const preferred=params.get("lang");
+      if(contact){
+        document.querySelector('input[name="_subject"]').value="Επικοινωνία / Contact: aitools4kids.gr";
+        const set=(sel,el,en)=>{const nodes=document.querySelectorAll(sel);for(const n of nodes)n.textContent=n.dataset.lang==="en"?en:el;};
+        set("h1 [data-lang]","Επικοινωνία","Contact");
+        set(".intro[data-lang]","Στείλε ένα μήνυμα ή μια ερώτηση. Δεν χρειάζεται λογαριασμός.","Send a message or question. No account is required.");
+        set('label[for="section"]',"Θέμα","Subject");
+        set('label[for="problem"]',"Μήνυμα","Message");
+        set(".submit[data-lang]","Αποστολή μηνύματος","Send message");
+        document.querySelectorAll('label[for="correction"],#correction,.source-note').forEach(n=>n.remove());
+        document.getElementById("nextUrl").value="https://www.aitools4kids.gr/report-error.html?sent=1&mode=contact";
+      }
       const source=params.get("source") || (document.referrer && document.referrer.startsWith(location.origin) ? document.referrer : "");
       document.getElementById("sourcePage").value=source;
 
@@ -152,6 +165,11 @@
       if(params.get("sent")==="1") document.getElementById("success").classList.add("show");
 
       function setLang(lang){
+        document.documentElement.lang=lang;
+        document.getElementById("section").placeholder=contact?(lang==="en"?"e.g. Collaboration enquiry":"π.χ. Πρόταση συνεργασίας"):(lang==="en"?"e.g. AI Help, Maths":"π.χ. AI Βοήθεια, Μαθηματικά");
+        document.querySelector('a.back[data-lang="en"]').href="/en/";
+        document.getElementById("nextUrl").value="https://www.aitools4kids.gr/report-error.html?sent=1"+(contact?"&mode=contact":"")+"&lang="+lang;
+        document.title=(contact?(lang==="en"?"Contact":"Επικοινωνία"):(lang==="en"?"Report an issue":"Αναφορά προβλήματος"))+" | aitools4kids.gr";
         document.body.classList.toggle("lang-en",lang==="en");
         document.getElementById("elBtn").classList.toggle("active",lang!=="en");
         document.getElementById("enBtn").classList.toggle("active",lang==="en");
@@ -159,7 +177,9 @@
       }
       document.getElementById("elBtn").addEventListener("click",()=>setLang("el"));
       document.getElementById("enBtn").addEventListener("click",()=>setLang("en"));
-      try{ if(localStorage.getItem("aitools4kids_lang")==="en") setLang("en"); }catch(_e){}
+      let initial="el";
+      try{initial=localStorage.getItem("aitools4kids_lang")==="en"?"en":"el";}catch(_e){}
+      setLang(["el","en"].includes(preferred)?preferred:initial);
     })();
   </script>
 </body>

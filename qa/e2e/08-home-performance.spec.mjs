@@ -214,8 +214,10 @@ test.describe('anything that needs the data still works from the home', () => {
     await throttle(context, page, { rate: 2, kbps: 4000, latency: 80 });
     await page.goto('/', { waitUntil: 'commit' });
     await page.waitForSelector('html.navigator-home-ready', { state: 'attached', timeout: 60_000 });
-    await page.locator('#langEn').click();
+    await Promise.all([page.waitForURL(u=>u.pathname==='/en/'),page.locator('#langEn').click()]);
     await expect(page.locator('html')).toHaveAttribute('lang', 'en');
+    await expect(page.locator('html.navigator-home-ready')).toHaveCount(1,{timeout:60000});
+    await expect(page.locator('#homeV8FinderTitle')).toHaveText('What do you want to do today?');
   });
 });
 

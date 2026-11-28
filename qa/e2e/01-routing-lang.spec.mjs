@@ -133,9 +133,10 @@ test.describe('EL/EN switch', () => {
       const before = await page.evaluate(() => location.pathname + location.search);
       const btn = enButton(page,path);
       expect(await btn.count(),path+' must expose an English language control or translated page').toBeGreaterThan(0);
-      await btn.click();
+      if(path==="/") await Promise.all([page.waitForURL("**/en/"),btn.click()]);
+      else await btn.click();
       await page.waitForTimeout(600);
-      expect(await page.evaluate(() => location.pathname + location.search), 'correct language route').toBe(EN_PAGE_ROUTES.has(path)?'/en'+path:before);
+      expect(await page.evaluate(() => location.pathname + location.search), 'correct language route').toBe(path==='/'?'/en/':EN_PAGE_ROUTES.has(path)?'/en'+path:before);
       const text = await visibleTextOf(page);
       expect(findTranslationLeaks(text), 'raw translation keys / undefined').toEqual([]);
       const ratio = greekRatio(text);
@@ -149,7 +150,8 @@ test.describe('EL/EN switch', () => {
       await page.waitForTimeout(500);
       const btn = enButton(page,path);
       expect(await btn.count(),path+' must expose an English language control or translated page').toBeGreaterThan(0);
-      await btn.click();
+      if(path==="/") await Promise.all([page.waitForURL("**/en/"),btn.click()]);
+      else await btn.click();
       await page.waitForTimeout(400);
       await page.reload();
       await page.waitForTimeout(700);
@@ -171,7 +173,7 @@ test.describe('EL/EN switch', () => {
   });
   test('EN chosen on home survives navigation to /study.html', async ({ page }) => {
     await page.goto('/');
-    await page.locator('#langEn').click();
+    await Promise.all([page.waitForURL("**/en/"),page.locator('#langEn').click()]);
     await page.locator('#homeV9Finder [data-finder-need="study"]').click();
     const link = page.locator('#homeV9FinderCta[href="/study.html"]');
     await link.scrollIntoViewIfNeeded();
@@ -184,4 +186,37 @@ test.describe('EL/EN switch', () => {
     await expect(page.locator('html')).toHaveAttribute('lang','en');
     await expect(page.locator('main')).toBeVisible();
   });
+});
+
+test('English home has independently addressable fully translated navigation and correct ages',async({page,qa})=>{
+  await page.goto('/en/');
+  await expect(page.locator('html.navigator-home-ready')).toHaveCount(1);
+  await expect(page.locator('html')).toHaveAttribute('lang','en');
+  await expect(page.locator('#homeV8FinderTitle')).toHaveText('What do you want to do today?');
+  await expect(page.locator('#homeV11PathsTitle')).toHaveText('Pathways for');
+  await expect(page.locator('#homeV9MoreTitle')).toHaveText('Learn another way');
+  await expect(page.locator('#homeV11Trust h2')).toHaveText('How it works');
+  await expect(page.locator('.hero__subtitle')).toContainText('4–18');
+  await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href','https://www.aitools4kids.gr/en/');
+  await expect(page.locator('footer a[href="/en/terms-of-use.html"]')).toBeVisible();
+  await expect(page.locator('footer a[href="/en/contact.html"]')).toBeVisible();
+  await page.reload();
+  await expect(page.locator('#homeV8FinderTitle')).toHaveText('What do you want to do today?');
+  await Promise.all([page.waitForURL(u=>u.pathname==='/'),page.locator('#langEl').click()]);
+  await expect(page.locator('#homeV8FinderTitle')).toHaveText('Τι θέλεις να κάνεις σήμερα;');
+  await expect(page.locator('.hero__subtitle')).toContainText('4–18');
+  expect(qa.pageErrors).toEqual([]);
+});
+test('contact pages and terms provide a usable language-specific contact form without sending data',async({page})=>{
+  for(const [lang,prefix] of [['el',''],['en','/en']]){
+    await page.goto(prefix+'/terms-of-use.html');
+    await expect(page.locator('html')).toHaveAttribute('lang',lang);
+    await page.locator('main a[href="'+prefix+'/contact.html"]').click();
+    await page.locator('main a[href*="mode=contact"]').click();
+    await expect(page.locator('html')).toHaveAttribute('lang',lang);
+    await expect(page.locator('#problem')).toBeVisible();
+    await expect(page.locator('#contactEmail')).not.toHaveAttribute('required','');
+    await expect(page.locator('#correction')).toHaveCount(0);
+    await expect(page.locator('#reportForm')).toHaveAttribute('action',/^https:\/\/formsubmit\.co\//);
+  }
 });

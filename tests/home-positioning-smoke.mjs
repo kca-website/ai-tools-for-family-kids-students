@@ -132,8 +132,9 @@ try {
   const overflow = await page.evaluate(() => Math.max(0, document.documentElement.scrollWidth - document.documentElement.clientWidth));
   assert.ok(overflow <= 1, `Homepage positioning introduces horizontal overflow on mobile: ${overflow}px`);
 
-  await page.click('#langEn');
-  await page.waitForFunction(() => document.documentElement.lang === 'en');
+  await Promise.all([page.waitForURL(u => u.pathname === '/en/'), page.click('#langEn')]);
+  await page.waitForSelector('html.navigator-home-ready', { state: 'attached', timeout: 30000 });
+  await page.waitForFunction(() => document.documentElement?.lang === 'en');
   await page.waitForFunction(() => /What do you want to do today/.test(document.querySelector('#homeV9Finder')?.textContent || ''));
   const englishSubtitle = (await page.locator('.hero__subtitle').innerText()).toLowerCase();
   for (const concept of ['practice', 'curriculum', 'ai', 'student', 'parent', 'educator']) assert.ok(englishSubtitle.includes(concept), 'English hero must communicate its purpose and audiences: '+concept);

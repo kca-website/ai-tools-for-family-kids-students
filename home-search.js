@@ -11,7 +11,7 @@
 
   const ICONS={section:"🧭",tool:"🧰",tutor:"🤖",path:"🪜",quiz:"🧩",sign:"🤟",higher:"🎓",teacher:"🏫",accessibility:"♿"};
 
-  function isHome(){return location.pathname==="/"||location.pathname==="";}
+  function isHome(){return ["/","","/en/","/en"].includes(location.pathname);}
   function isEn(){return (document.documentElement.lang||"").toLowerCase().startsWith("en");}
   function norm(value){
     return String(value??"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLocaleLowerCase("el").replace(/ς/g,"σ").replace(/[^a-z0-9α-ω]+/gi," ").replace(/\s+/g," ").trim();

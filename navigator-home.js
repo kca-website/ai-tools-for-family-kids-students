@@ -22,7 +22,7 @@
   const signLanguageConceptCount = Number(window.AITOOLSKIDS_SITE_META?.signLanguageConceptCount) || 167;
 
   function isHome(){
-    return location.pathname === "/" || location.pathname === "";
+    return ["/","","/en/","/en"].includes(location.pathname);
   }
   if(isHome()) document.documentElement.classList.add("home-v8-active", "home-v11");
 
@@ -33,7 +33,7 @@
 
   const COPY = {
     el: {
-      subtitle: "Δες πού χρειάζεται λίγο περισσότερη εξάσκηση ο μαθητής, μελέτησε με βάση τη σχολική ύλη και βρες το σωστό AI για κάθε ανάγκη. Για μαθητές 6–18, γονείς και εκπαιδευτικούς.",
+      subtitle: "Δες πού χρειάζεται λίγο περισσότερη εξάσκηση ο μαθητής, μελέτησε με βάση τη σχολική ύλη και βρες το σωστό AI για κάθε ανάγκη. Για παιδιά και μαθητές 4–18, γονείς και εκπαιδευτικούς.",
       identity: ["Δωρεάν", "Ανεξάρτητο", "Ελληνικά / English"],
       question: "Τι θέλεις να κάνεις σήμερα;",
       questionHint: "Διάλεξε ένα. Θα σου δείξουμε από πού να ξεκινήσεις.",
@@ -101,7 +101,7 @@
       selected: "Επιλεγμένο"
     },
     en: {
-      subtitle: "See where a student needs a little more practice, study from the school curriculum and find the right AI for every need. For students aged 6–18, parents and educators.",
+      subtitle: "See where a student needs a little more practice, study from the school curriculum and find the right AI for every need. For children and students aged 4–18, parents and educators.",
       identity: ["Free", "Independent", "Ελληνικά / English"],
       question: "What do you want to do today?",
       questionHint: "Pick one. We will show you where to start.",
@@ -171,8 +171,7 @@
   };
 
   function isEnglish(){
-    return !!document.getElementById("langEn")?.classList.contains("active") ||
-      (document.documentElement.lang || "").toLowerCase().startsWith("en");
+    return (document.documentElement.lang || "").toLowerCase().startsWith("en");
   }
   function currentCopy(){ return isEnglish() ? COPY.en : COPY.el; }
   function escapeHtml(value){
@@ -239,7 +238,7 @@
     const need = needOverride || currentNeed();
     if(need === "teacher") return "/teacher-assistant.html";
     if(zone === "preschool") return "/preschool";
-    if(zone === "special") return "/special-education.html";
+    if(zone === "special") return isEnglish()?"/en/special-education.html":"/special-education.html";
     if(need === "organize") return "/organosi-meletis-ai.html";
     if(!zone){
       if(need === "pdf") return "/study.html#studyNotes";
@@ -420,8 +419,8 @@
       <ul class="home-v11-cards">
         ${card("", "parents", p.parents[0], p.parents[1], "/ai-gia-goneis.html")}
         ${card("", "preschool", p.preschool[0], p.preschool[1], "/preschool")}
-        ${card("homeV11Epal", "epal", p.epal[0], p.epal[1], "/#epal")}
-        ${card("homeV11Special", "special", p.special[0], p.special[1], "/special-education.html")}
+        ${card("homeV11Epal", "epal", p.epal[0], p.epal[1], isEnglish()?"/en/#epal":"/#epal")}
+        ${card("homeV11Special", "special", p.special[0], p.special[1], isEnglish()?"/en/special-education.html":"/special-education.html")}
         <li id="homeV11EngSlot"></li>
         ${card("", "university", p.university[0], p.university[1], "/higher-education-pilot.html")}
       </ul>`;
@@ -460,7 +459,7 @@
     return `<h2 class="home-v9-visually-hidden">${escapeHtml(c.trustTitle)}</h2>
       <details class="home-v8-ai__tech" id="homeV8AiTechDetails">
         <summary>${escapeHtml(c.aiTechSummary)}</summary>
-        <p>${escapeHtml(c.aiTechText)} <a href="/ai-transparency.html">${escapeHtml(c.aiTechLink)}</a></p>
+        <p>${escapeHtml(c.aiTechText)} <a href="${isEnglish()?"/en/ai-transparency.html":"/ai-transparency.html"}">${escapeHtml(c.aiTechLink)}</a></p>
       </details>`;
   }
 
@@ -619,6 +618,7 @@
       }
     });
 
+    new MutationObserver(() => { if(isHome()) apply(); }).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});
     window.addEventListener("pageshow", (event) => { if(event.persisted && isHome()) apply(); });
 
     window.addEventListener("popstate", () => {

@@ -7,7 +7,7 @@
 (function(){
   "use strict";
 
-  const HOMEPAGE_AT_BOOT=location.pathname==="/" || location.pathname==="";
+  const HOMEPAGE_AT_BOOT=["/","","/en/","/en"].includes(location.pathname);
 
   function prepareHomepageNavigatorBoot(){
     if(!HOMEPAGE_AT_BOOT) return;

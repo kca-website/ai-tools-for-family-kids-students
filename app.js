@@ -19,6 +19,8 @@
   const LANG_STORAGE_KEY = "aitools4kids_lang";
   function storedLanguage() {
     try {
+      if (["/",""].includes(location.pathname)) { localStorage.setItem(LANG_STORAGE_KEY,"el"); return "el"; }
+      if (["/en/","/en"].includes(location.pathname)) { localStorage.setItem(LANG_STORAGE_KEY,"en"); return "en"; }
       const value = localStorage.getItem(LANG_STORAGE_KEY);
       return value === "en" ? "en" : "el";
     } catch (_) {
@@ -114,7 +116,7 @@
       navSpecial: "Ειδική Εκπαίδευση",
       navUniversity: "Φοιτητές ΑΕΙ · Πιλοτικό",
       heroTitle: "Μαθαίνω Έξυπνα με AI",
-      heroSubtitle: "Δες σε 2 λεπτά πού χρειάζεται λίγη παραπάνω εξάσκηση ο μαθητής ή ο γονιός και ποιο δωρεάν AI εργαλείο ταιριάζει ακριβώς εκεί. Για γονείς, μαθητές 6 έως 18 αλλά και εκπαιδευτικούς.",
+      heroSubtitle: "Δες σε 2 λεπτά πού χρειάζεται λίγη παραπάνω εξάσκηση ο μαθητής ή ο γονιός και ποιο δωρεάν AI εργαλείο ταιριάζει ακριβώς εκεί. Για παιδιά και μαθητές 4–18, γονείς και εκπαιδευτικούς.",
       badgeFree: "Δωρεάν για όλους",
       badgeIndependent: "Ανεξάρτητο",
       badgeBilingual: "Δίγλωσσο EL / EN",
@@ -142,7 +144,7 @@
       heroAiTechSummary: "ⓘ Ποιο AI χρησιμοποιείται;",
       heroAiTechLink: "Διαφάνεια AI →",
       heroHelpPrimary: "Γονιός Δημοτικού",
-      heroHelpMiddle: "Γονιός Γυμνασίου",
+      heroHelpMiddle: "Γυμνάσιο",
       heroHelpHigh: "Μαθητής Λυκείου",
       homeAiModesEyebrow: "AI για πραγματική μάθηση",
       homeAiModesTitle: "Διάλεξε πώς θα σε βοηθήσει το AI να μάθεις",
@@ -196,6 +198,8 @@
       footerGuidesLink: "Οδηγοί ανά βαθμίδα και μάθημα",
       footerAboutLink: "Ποιοι είμαστε / FAQ",
       footerAboutHref: "/about.html",
+      footerTermsLink: "Όροι χρήσης", footerTermsHref: "/terms-of-use.html",
+      footerContactLink: "Επικοινωνία", footerContactHref: "/contact.html",
       footerPrivacyHref: "/privacy-policy.html",
       footerAccessibilityHref: "/accessibility.html",
       footerTransparencyHref: "/ai-transparency.html",
@@ -294,7 +298,7 @@
       navSpecial: "Special Education",
       navUniversity: "University students · Pilot",
       heroTitle: "Learn Smarter with AI",
-      heroSubtitle: "See in 2 minutes where the student or the parent could use a bit more practice, and which free AI tool fits exactly there. For parents, students 6 to 18, and educators.",
+      heroSubtitle: "See in 2 minutes where the student or the parent could use a bit more practice, and which free AI tool fits exactly there. For children and students aged 4–18, parents and educators.",
       badgeFree: "Free for everyone",
       badgeIndependent: "Independent",
       badgeBilingual: "Bilingual EL / EN",
@@ -322,7 +326,7 @@
       heroAiTechSummary: "ⓘ Which AI is used?",
       heroAiTechLink: "AI transparency →",
       heroHelpPrimary: "Primary parent",
-      heroHelpMiddle: "Middle School parent",
+      heroHelpMiddle: "Middle School",
       heroHelpHigh: "High School student",
       homeAiModesEyebrow: "AI for real learning",
       homeAiModesTitle: "Choose how AI should help you learn",
@@ -409,6 +413,8 @@
       footerGuidesLink: "Guides by level and subject",
       footerAboutLink: "About us / FAQ",
       footerAboutHref: "/en/about.html",
+      footerTermsLink: "Terms of use", footerTermsHref: "/en/terms-of-use.html",
+      footerContactLink: "Contact", footerContactHref: "/en/contact.html",
       footerPrivacyHref: "/en/privacy-policy.html",
       footerAccessibilityHref: "/en/accessibility.html",
       footerTransparencyHref: "/en/ai-transparency.html",
@@ -3250,8 +3256,9 @@ function renderToolGrid(pathTools, targetElement) {
 
   function showZoneSelectView() {
     state.currentZone = null;
-    if (location.pathname !== "/") {
-      history.pushState({ __aitools4kidsPwaEntry: true, __aitools4kidsPwaRoot: true }, "", "/");
+    const home = state.lang === "en" ? "/en/" : "/";
+    if (location.pathname !== home) {
+      history.pushState({ __aitools4kidsPwaEntry: true, __aitools4kidsPwaRoot: true }, "", home);
     }
     renderCurrentRoute();
     window.scrollTo({ top: 0, behavior: "smooth" });
@@ -3259,6 +3266,12 @@ function renderToolGrid(pathTools, targetElement) {
 
   function setLang(lang) {
     if (lang !== "el" && lang !== "en") return;
+    const home = lang === "en" ? "/en/" : "/";
+    if (["/","","/en/","/en"].includes(location.pathname) && location.pathname !== home) {
+      try { localStorage.setItem(LANG_STORAGE_KEY, lang); } catch (_) {}
+      location.assign(home + location.search + location.hash);
+      return;
+    }
     state.lang = lang;
     try { localStorage.setItem(LANG_STORAGE_KEY, lang); } catch (_) {}
     renderStaticStrings();
@@ -3277,6 +3290,7 @@ function renderToolGrid(pathTools, targetElement) {
       if (state.currentView === "guide") renderGuide();
     }
     updateDocumentTitle();
+    window.AITOOLSKIDS_REFRESH_HOME?.();
   }
 
   // ---------- Init ----------
@@ -3374,6 +3388,10 @@ function renderToolGrid(pathTools, targetElement) {
     // context are correct on the very first rendered frame.
     window.addEventListener("popstate", () => {
       const renderRouteFromLocation = () => {
+        if (["/","","/en/","/en"].includes(location.pathname)) {
+          state.lang = storedLanguage();
+          renderStaticStrings();
+        }
         restoreStateFromPath(location.pathname);
         applySubjectDeepLink();
         renderCurrentRoute();

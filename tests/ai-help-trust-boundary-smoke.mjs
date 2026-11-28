@@ -67,8 +67,9 @@ try {
   // Language switching keeps the neutral school-zone label without loading disclosure code.
   await page.goto(LOCAL, { waitUntil: 'domcontentloaded', timeout: 60000 });
   await page.waitForFunction(() => window.AITOOLSKIDS_SPECIAL_EDUCATION_LAZY_RUNTIME?.aiHelpTrustBoundary === true, null, { timeout: 10000 });
-  await page.click('#langEn');
-  await page.waitForFunction(() => document.querySelector('[data-i18n="heroHelpMiddle"]')?.textContent?.trim() === 'Middle School');
+  await Promise.all([page.waitForURL(v=>v.pathname==='/en/'),page.click('#langEn')]);
+  await page.waitForSelector('html.navigator-home-ready',{state:'attached'});
+  await page.waitForFunction(() => document.documentElement.lang==='en' && document.querySelector('[data-i18n="heroHelpMiddle"]')?.textContent?.trim() === 'Middle School');
   assert.equal((await page.textContent('[data-i18n="heroHelpMiddle"]'))?.trim(), 'Middle School');
   assert.equal(await page.locator('script[src="/ai-help-trust-boundary.js"]').count(), 0, 'Language switch should not load disclosure code');
 

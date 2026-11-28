@@ -238,7 +238,7 @@
     const need = needOverride || currentNeed();
     if(need === "teacher") return "/teacher-assistant.html";
     if(zone === "preschool") return "/preschool";
-    if(zone === "special") return "/special-education.html";
+    if(zone === "special") return isEnglish()?"/en/special-education.html":"/special-education.html";
     if(need === "organize") return "/organosi-meletis-ai.html";
     if(!zone){
       if(need === "pdf") return "/study.html#studyNotes";

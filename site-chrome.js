@@ -313,7 +313,7 @@
   function trail(){
     const p = path();
     const L = lang();
-    const home = { label: itemText("home", 0), href: "/" };
+    const home = { label: itemText("home", 0), href: itemHref("home") };
     const spa = spaRoute();
     if(spa){
       const epal = new URLSearchParams(location.search).get("schoolType") === "epal";
@@ -322,7 +322,7 @@
       if(spa.view === "tools") return [home, { label: `${ZONE_LABEL[L][zoneKey]} · ${VIEW_LABEL[L].tools}` }];
       return [home, zoneCrumb, { label: VIEW_LABEL[L][spa.view] }];
     }
-    if(p === "/") return [];
+    if(isHomePath()) return [];
     const exact = exactKey();
     if(exact) return [home, { label: ITEMS[exact].crumb ? ITEMS[exact].crumb[L] : itemText(exact, 1) }];
     if(/^\/(en\/)?tools\/.+/.test(p)) return [home, { label: itemText("tools", 0), href: "/tools/" }, { label: pageLabel() }];

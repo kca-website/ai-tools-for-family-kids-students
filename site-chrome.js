@@ -512,6 +512,9 @@
 
   function applyCopy(){
     const c = COPY[lang()];
+    document.querySelectorAll(".chrome-brand, a.back-link, a.back, a[data-home-link]").forEach(node => {
+      if(node.classList.contains("chrome-brand") || isHomeLink(node) || node.getAttribute("href")==="/en/") node.setAttribute("href",itemHref("home"));
+    });
     document.querySelectorAll("[data-chrome]").forEach((node) => {
       const value = c[node.getAttribute("data-chrome")];
       if(value) node.textContent = value;
@@ -539,11 +542,11 @@
       clearSelection();
       const p = path();
       if(spaRoute() || new URLSearchParams(location.search).has("zone")){
-        location.href = "/#tasks";
+        location.href = itemHref("home") + "#tasks";
         return;
       }
       renderContext(getBar());
-      if(p === "/") return;
+      if(isHomePath()) return;
       getBar()?.querySelector(".ia-related__title")?.focus?.();
     });
     document.addEventListener("change", (event) => {

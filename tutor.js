@@ -29,7 +29,7 @@
     const enabled = isClassroomMode() && params.get("activity") === "1";
     const rawMinutes = Number(params.get("minutes") || 15);
     const minutes = [10, 15, 20].includes(rawMinutes) ? rawMinutes : 15;
-    const liveAi = !enabled || params.get("ai") === "1";
+    const liveAi = !enabled || (params.get("ai") === "1" && ctx?.zoneId === "high" && ctx?.roleId === "student");
     return { enabled, minutes, liveAi, finalCheck: enabled && params.get("finalCheck") !== "0" };
   }
 
@@ -1201,6 +1201,8 @@ ${cfg.finalCheck ? "- Close with ONE new independent transfer/check question. Do
 
   function accessState() {
     if (!ctx) return { allowed: false, type: "blocked", message: "" };
+    const classroom = classroomActivityConfig();
+    if (classroom.enabled && !classroom.liveAi) return { allowed: false, type: "blocked", message: ctx.lang === "en" ? "This classroom activity is static; live AI is disabled." : "Η δραστηριότητα τάξης είναι στατική· η ζωντανή AI είναι απενεργοποιημένη." };
     if (isParentMode()) {
       return {
         allowed: true,

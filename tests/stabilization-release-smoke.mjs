@@ -59,7 +59,7 @@ try{
 
   await page.goto(URL+'methodology.html',{waitUntil:'domcontentloaded',timeout:30000});
   assert.match(await page.locator('h1').innerText(),/επιλέγουμε και ελέγχουμε τα εργαλεία/);
-  assert.match(await page.locator('body').innerText(),/Cloudflare Workers AI[\s\S]*Groq ως εφεδρικό πάροχο/);
+  assert.match(await page.locator('body').innerText(),/Cloudflare Workers AI\s*→\s*Groq\s*→\s*Google Gemini/);
 
   await page.goto(URL+'about.html',{waitUntil:'domcontentloaded',timeout:30000});
   const faq=page.locator('details');
@@ -73,9 +73,18 @@ try{
   assert.equal(await page.locator('#classActivityLiveAi').isChecked(),false,'Classroom QR must default to static/no-live-AI');
   const staticLink=await page.evaluate(()=>tutorDeepLink());
   assert.match(staticLink,/([?&])ai=0(&|$)/,'Default classroom deep link must disable live AI');
-  await page.locator('#classActivityLiveAi').evaluate((el)=>{ el.checked=true; el.dispatchEvent(new Event('change',{bubbles:true})); });
-  const liveLink=await page.evaluate(()=>tutorDeepLink());
-  assert.match(liveLink,/([?&])ai=1(&|$)/,'Teacher opt-in must enable live AI in the classroom deep link');
+  for (const context of ['primary','middle','gel','epal']) {
+    await page.selectOption('#context',context);
+    const allowed=['gel','epal'].includes(context);
+    const toggle=page.locator('#classActivityLiveAi');
+    assert.equal(await toggle.isDisabled(),!allowed,context+' live-AI availability');
+    assert.equal(await toggle.isChecked(),false,context+' live-AI starts unchecked');
+    // Simulate even a programmatic checkbox change to verify URL policy.
+    await toggle.evaluate(el=>{el.checked=true;});
+    const link=await page.evaluate(()=>tutorDeepLink());
+    assert.equal(new URL(link).searchParams.get('ai'),allowed?'1':'0',context+' live-AI URL policy');
+    await toggle.evaluate(el=>{el.checked=false;});
+  }
   const schoolRules=page.locator('.privacy details');
   assert.equal(await schoolRules.count(),1,'Teacher school rules disclosure missing');
   assert.equal(await schoolRules.getAttribute('open'),null,'Teacher school rules must start collapsed');
@@ -102,6 +111,21 @@ try{
   assert.equal(await page.locator('#tutorMic').isHidden(),true,'Classroom tutor must hide microphone input');
   assert.match(await page.locator('.tutor-voice-hint').innerText(),/Λειτουργία τάξης/);
   assert.equal(await page.locator('.tutor-privacy-details[open]').count(),0,'Tutor privacy details must start collapsed');
+
+  // A modified QR URL cannot enable the primary/middle guardian tutor.
+  for (const zone of ['primary','middle']) {
+    await page.goto(URL,{waitUntil:'domcontentloaded',timeout:60000});
+    await page.waitForFunction(()=>window.AITutor?.render,{timeout:15000});
+    await page.evaluate(zone=>{
+      history.replaceState({},'','/'+zone+'/guardian/tutor?classroom=1&activity=1&ai=1');
+      window.dispatchEvent(new PopStateEvent('popstate'));
+      document.getElementById('tutorView')?.removeAttribute('hidden');
+      window.AITutor.render({zoneId:zone,roleId:'guardian',lang:'el'});
+    },zone);
+    await page.waitForSelector('.tutor-class-activity--static',{state:'attached'});
+    assert.equal(await page.locator('#tutorForm').isHidden(),true,zone+' modified QR must hide composer');
+    assert.equal(await page.locator('#tutorAccessGate.tutor-access--good').count(),0,zone+' modified QR must block live access');
+  }
 
   assert.deepEqual(errors,[],`Stabilization release browser errors:\n${errors.join('\n')}`);
   console.log('Stabilization release smoke passed.');

@@ -26,10 +26,10 @@
 
   function classroomActivityConfig() {
     const params = new URLSearchParams(window.location.search);
-    const enabled = isClassroomMode() && params.get("activity") === "1";
+    const enabled = isClassroomMode();
     const rawMinutes = Number(params.get("minutes") || 15);
     const minutes = [10, 15, 20].includes(rawMinutes) ? rawMinutes : 15;
-    const liveAi = !enabled || (params.get("ai") === "1" && ctx?.zoneId === "high" && ctx?.roleId === "student");
+    const liveAi = !enabled || (params.get("activity") === "1" && params.get("ai") === "1" && ctx?.zoneId === "high" && ctx?.roleId === "student");
     return { enabled, minutes, liveAi, finalCheck: enabled && params.get("finalCheck") !== "0" };
   }
 
@@ -3316,7 +3316,7 @@ Now reply ONLY as the AI Tutor to the user's final message, following the tutori
       roleId: context.roleId,
       lang: context.lang === "en" ? "en" : "el",
     };
-    const nextKey = `${nextCtx.zoneId}|${nextCtx.roleId}|${nextCtx.lang}`;
+    const nextKey = `${nextCtx.zoneId}|${nextCtx.roleId}|${nextCtx.lang}|${isClassroomMode() ? window.location.search : ""}`;
     if (renderKey === nextKey && mount.dataset.ready === "1") {
       updateComposerState();
       return;

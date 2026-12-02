@@ -36,7 +36,7 @@ if(mode==='offline'){
   run('schoolbook-mapping-integrity',['scripts/grounding-coverage-report.mjs','--strict'],{json:'grounding-audit.json'});
   run('g-gym-science-schoolbook-grounding',['tests/g-gym-science-schoolbook-grounding.mjs']);
   const staticTests=[
-    'quality-upgrade-smoke.mjs','brand-case-smoke.mjs',
+    'quality-upgrade-smoke.mjs','brand-case-smoke.mjs','trust-safety-disclosures-smoke.mjs',
     'repository-data-integrity-smoke.mjs',
     'ai-study-source-policy-smoke.mjs',
     'ai-answer-check.test.cjs','verified-explanation-smoke.mjs',

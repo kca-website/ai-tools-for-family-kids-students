@@ -82,7 +82,7 @@ try{
     // Simulate even a programmatic checkbox change to verify URL policy.
     await toggle.evaluate(el=>{el.checked=true;});
     const link=await page.evaluate(()=>tutorDeepLink());
-    assert.equal(new URL(link).searchParams.get('ai'),allowed?'1':'0',context+' live-AI URL policy');
+    assert.equal(new globalThis.URL(link).searchParams.get('ai'),allowed?'1':'0',context+' live-AI URL policy');
     await toggle.evaluate(el=>{el.checked=false;});
   }
   const schoolRules=page.locator('.privacy details');

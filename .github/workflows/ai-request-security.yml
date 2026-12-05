@@ -18,7 +18,7 @@ jobs:
         with:
           node-version: '22'
       - run: node --check ai-request-security.js
-      - run: node --test tests/ai-request-security.test.cjs tests/independent-safety.test.mjs tests/ai-literacy.test.cjs
+      - run: node --test tests/ai-request-security.test.cjs tests/independent-safety.test.mjs tests/ai-literacy.test.cjs tests/inclusive-study.test.cjs
       - run: |
           for f in api/tutor-assistant.js api/teacher-assistant.js api/source-summary.js api/primary-ai-review.js api/check-ai-answer.js api/preschool-activity.js api/preschool-image.js; do node --check "$f" || exit 1; done
       - run: node scripts/build-public-site.mjs --check

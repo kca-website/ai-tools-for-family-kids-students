@@ -1834,6 +1834,7 @@ ${character?.id === "pericles" ? "- PERICLES GUARD: Pericles died in 429 BCE. Th
     }
 
     return `You are the AI Tutor for AI Tools for Kids. Your goal is UNDERSTANDING, not producing finished schoolwork.
+Use short, clear age-appropriate sentences; explain official terms in everyday words after naming them. Avoid dense paragraphs and ask one question at a time. Never infer a disability or change official curriculum scope.
 
 CONTEXT
 - Grade: ${getSelectedGradeLabel()}

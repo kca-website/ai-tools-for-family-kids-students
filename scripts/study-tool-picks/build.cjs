@@ -16,7 +16,7 @@ function loadCatalog() {
   return c.__T;
 }
 
-const IDS = ["notebooklm", "chatgpt", "quizlet", "anki", "astra-ai", "immersive-reader", "reading-coach",
+const IDS = ["notebooklm", "quizlet", "anki", "astra-ai", "immersive-reader", "reading-coach",
   "geogebra", "desmos", "phet", "google-arts-culture", "google-earth", "deepl", "scratch", "mindmup"];
 
 function picksData(T = loadCatalog()) {
@@ -24,6 +24,7 @@ function picksData(T = loadCatalog()) {
   for (const id of IDS) {
     const t = T[id];
     if (!t) throw new Error("tool missing from catalog: " + id);
+    if (t.minorRecommendation === "adult_preparation_only") continue;
     tools[id] = { name: t.name, url: t.url, minAge: Number.isInteger(t.minAge) ? t.minAge : 0,
       parentAccountRequired: !!t.parentAccountRequired, el: t.shortDescEl, en: t.shortDescEn, reviewed: t.lastReviewed || "" };
   }

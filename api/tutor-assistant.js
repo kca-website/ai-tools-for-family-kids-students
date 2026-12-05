@@ -66,6 +66,7 @@ module.exports = async function handler(req, res) {
   if (typeof context !== 'string' || typeof prompt !== 'string' || !prompt.trim()) {
     return res.status(400).json({ error: 'missing_prompt', message: 'Λείπει η ερώτηση ή το εκπαιδευτικό πλαίσιο δεν είναι έγκυρο.' });
   }
+  const readingStyle = req.body?.readingStyle === 'plain' || studyContext?.zoneId === 'special' ? 'plain' : 'standard';
   const validatedQuizCount = Number(quizCount) === 3 ? 3 : 5;
   const taskLimits = {
     conversation: 600,
@@ -171,6 +172,7 @@ module.exports = async function handler(req, res) {
 ${roleRule}
 - Do not request, repeat or retain personal or sensitive information.
 - Do not diagnose, label or officially grade a learner.
+- Use clear Greek or English according to the requested language, concrete explanations, readable paragraphs and one question at a time in conversation. Preserve official terminology; explain difficult words rather than replacing them.
 - If curriculum evidence is missing or uncertain, say so and recommend checking the school textbook or official source.`;
 
   const taskRule = serverTaskRule({ task, mode, activity, quizCount: validatedQuizCount, lang: studyContext?.lang, sourceActive: !!modelDocumentText });
@@ -215,8 +217,9 @@ ${officialSchoolbook && sourceUrl ? `- Official source URL: ${sourceUrl}\n` : ''
     `USER REQUEST:\n${prompt}`
   ].filter(Boolean).join('\n\n');
 
+  const accessibilityRule = readingStyle === 'plain' && activity !== 'audio' ? '\nREADABILITY: use short sentences, one idea per sentence, familiar wording, and small labelled sections when appropriate. Keep official terms first, then explain them plainly. Preserve all required task formats, evidence excerpts, quiz counts, source boundaries and factual meaning. Do not invent examples beyond the source.' : '';
   const messages = [
-    { role: 'system', content: `${fixedGuard}\n\n${taskRule}${sourcePolicy}${physicsScopeRule}` },
+    { role: 'system', content: `${fixedGuard}\n\n${taskRule}${sourcePolicy}${physicsScopeRule}${accessibilityRule}` },
     { role: 'user', content: userContent },
   ];
   const routingProfile = chooseRoutingProfile({ task, mode, activity });

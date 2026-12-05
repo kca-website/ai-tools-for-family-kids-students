@@ -45,7 +45,7 @@ module.exports = async function handler(req, res) {
 
   // Ειδική Αγωγή (Ε.Α.Ε.): the short plain-language lesson needs the normal official section text,
   // not the slower complete-audio parse (figure transcription, page markers).
-  const simple = SPECIAL_SECTIONS.has(sid);
+  const simple = SPECIAL_SECTIONS.has(sid) || (explanation && req.body?.readingStyle === 'plain');
   const completeAudioSource = activity === 'audio' && !simple;
   const physicsG = sid === 'fysiki-g-gymnasiou';
   const sourceKey = { kind: physicsG ? 'official-physics-g-source-v1' : completeAudioSource ? 'official-complete-audio-source-v5' : 'official-schoolbook-source-v1', subjectId: sid, topic: selectedTopic };
@@ -143,8 +143,8 @@ async function verifiedSinglePass({ res, source, title, sid, selectedTopic, lang
     ? `Create a concise learner-facing ${explanation ? 'explanation' : 'summary'} from an official schoolbook source. Return ONLY JSON: {"claims":[{"claim":"clear sentence","evidence":"exact 4-24 word excerpt from SOURCE"}]}. Give 5-8 claims, use only SOURCE, and copy evidence exactly.`
     : `Φτιάξε ${explanation ? 'απλή επεξήγηση' : 'σύντομη σύνοψη'} για μαθητή από επίσημη σχολική πηγή. Επίστρεψε ΜΟΝΟ JSON: {"claims":[{"claim":"καθαρή πρόταση","evidence":"ακριβές απόσπασμα 4-24 λέξεων από την ΠΗΓΗ"}]}. Δώσε 5-8 claims, χρησιμοποίησε μόνο την ΠΗΓΗ και αντέγραψε το evidence ακριβώς.`;
   const plainLanguage = !simple ? '' : (lang === 'en'
-    ? ' The learner attends a special-education school (Special Gymnasium or Special Lyceum): give 4-6 claims, each ONE short sentence of at most 14 words with one idea, everyday words, no nested clauses; keep official terms but explain them simply.'
-    : ' Ο μαθητής φοιτά σε σχολείο Ε.Α.Ε. (Ειδικό Γυμνάσιο ή Ειδικό Λύκειο): δώσε 4-6 claims, το καθένα ΜΙΑ σύντομη πρόταση έως 14 λέξεις με μία ιδέα, απλές καθημερινές λέξεις, χωρίς δευτερεύουσες προτάσεις· κράτα τους επίσημους όρους αλλά εξήγησέ τους απλά.');
+    ? ' The learner requests plain-language educational support: give 4-6 claims, each ONE short sentence of at most 14 words with one idea, everyday words, no nested clauses; keep official terms but explain them simply.'
+    : ' Ο μαθητής ζητά εξήγηση σε απλή γλώσσα: δώσε 4-6 claims, το καθένα ΜΙΑ σύντομη πρόταση έως 14 λέξεις με μία ιδέα, απλές καθημερινές λέξεις, χωρίς δευτερεύουσες προτάσεις· κράτα τους επίσημους όρους αλλά εξήγησέ τους απλά.');
   const result = await generateChat({
     messages: [{ role: 'system', content: system + plainLanguage }, { role: 'user', content: `TOPIC: ${selectedTopic}\nSOURCE:\n${workingSource}` }],
     maxTokens: 950, temperature: 0, reasoningEffort: 'low', modelProfile: 'balanced',

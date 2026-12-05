@@ -12,7 +12,11 @@ for(const ref of refs){assert.ok(data.activities[ref]);assert.ok(links[ref].incl
 for(const p of ['ai-literacy.html','en/ai-literacy.html'])assert.ok(fs.readFileSync(p,'utf8').includes('id="'+id+'"'));
 }
 assert.ok(!links['reading-corner']&&!links.hackathon,'Do not infer AI literacy from generic project skills');
-assert.match(fs.readFileSync('navigator-home.js','utf8'),/19 ικανότητες και αντιστοίχιση/);
+const home=fs.readFileSync('navigator-home.js','utf8');
+assert.match(home,/19 ικανότητες και εκπαιδευτικές δραστηριότητες/);
+assert.match(home,/homeV11LiteracyTitle/);
+assert.match(home,/shell\.insertBefore\(literacy, more\)/);
+assert.doesNotMatch(home.slice(home.indexOf('function trustMarkup()'),home.indexOf('function ensureSection(')),/ai-literacy\.html/);
 assert.match(fs.readFileSync('ai-scenarios.html','utf8'),/path-level link/);
 assert.match(fs.readFileSync('creation-missions.js','utf8'),/Partial EU–OECD AILit link/);
 });

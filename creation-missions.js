@@ -61,7 +61,7 @@ function missionCard(){
   const selected=m.id===active.id;
   const b=button("","mission-tile",()=>chooseMission(m.id));b.setAttribute("aria-pressed",String(selected));
   add(b,el("span","mission-icon",m.symbol));
-  const text=add(b,el("span","mission-tile__copy"));add(text,el("strong","",tr(m.title)));add(text,el("small","",tr(m.summary)));if(window.AITOOLS4KIDS_AILIT?.ids(m.id).length)add(text,el("small","",window.AITOOLS4KIDS_AILIT.label(m.id,language)));
+  const text=add(b,el("span","mission-tile__copy"));add(text,el("strong","",tr(m.title)));add(text,el("small","",tr(m.summary)));if(window.AITOOLSKIDS_AILIT?.ids(m.id).length)add(text,el("small","",window.AITOOLSKIDS_AILIT.label(m.id,language)));
   add(b,el("span","mission-age",tr(m.grade)||copy().age+" "+m.ages));
   add(grid,b);
  });
@@ -154,7 +154,7 @@ function chat(parent,choice){
 function renderIntroduction(){
  const c=copy();const body=shell(c.intro,tr(active.title),tr(active.problem));
  hint(body,c.introMentor);
- const literacy=window.AITOOLS4KIDS_AILIT;
+ const literacy=window.AITOOLSKIDS_AILIT;
  if(literacy?.ids(active.id).length){const note=add(body,el("p","soft-note",language==="el"?"Μερική αντιστοίχιση EU–OECD AILit: ":"Partial EU–OECD AILit link: "));const a=add(note,el("a","",literacy.ids(active.id).join(", ")));a.href=literacy.href(language,literacy.ids(active.id)[0]);}
  add(body,el("p","soft-note",language==="el"?"Δοκιμαστική προσομοίωση. Οι αριθμοί και οι συνέπειες είναι υποθετικά παραδείγματα, όχι πραγματικές επιχειρηματικές προβλέψεις.":"Pilot simulation. Numbers and consequences are hypothetical examples, not real-world business predictions."));
  add(body,button(c.start,"btn main",()=>go(1)));

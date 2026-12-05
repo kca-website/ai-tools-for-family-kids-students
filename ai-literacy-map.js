@@ -327,4 +327,4 @@
   }
 };
 const links={"tools":["E1","M1","M2","S1"],"verify":["E3","M4"],"media":["E3","C4"],"safe":["E7"],"student":["E7","C1","C3","C4","M1","M3","M4"],"app":["C1","C3","M3","S1","S2","S4"],"canteen":["C1"],"yard":["C1"],"festival":["C1"],"energy":["C1"],"epal-lab":["C1"],"final":["M4"]};
-const api={data,links,ids(id){return links[id]||[];},label(id,lang){return (lang==='en'?'EU–OECD AILit · learning links: ':'EU–OECD AILit · σύνδεση με: ')+(links[id]||[]).join(', ');},href(lang,id){return (lang==='en'?'/en/ai-literacy.html':'/ai-literacy.html')+(id?'#'+id:'');}};root.AITOOLS4KIDS_AILIT=api;if(typeof module==='object'&&module.exports)module.exports=api;})(typeof window!=='undefined'?window:globalThis);
+const api={data,links,ids(id){return links[id]||[];},label(id,lang){return (lang==='en'?'EU–OECD AILit · learning links: ':'EU–OECD AILit · σύνδεση με: ')+(links[id]||[]).join(', ');},href(lang,id){return (lang==='en'?'/en/ai-literacy.html':'/ai-literacy.html')+(id?'#'+id:'');}};root.AITOOLSKIDS_AILIT=api;if(typeof module==='object'&&module.exports)module.exports=api;})(typeof window!=='undefined'?window:globalThis);

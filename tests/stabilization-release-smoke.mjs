@@ -22,8 +22,8 @@ assert.match(schoolAiSource,/55909\/Δ6\/2026/,'School AI page must cite the 202
 assert.match(schoolAiSource,/ΦΕΚ Β[΄']?\s*2639\/12\.05\.2026/,'School AI page must identify the Gazette issue');
 assert.match(schoolAiSource,/Υ\.ΠΑΙ\.Θ\.Α\.[\s\S]{0,180}DPIA|DPIA[\s\S]{0,180}Υ\.ΠΑΙ\.Θ\.Α\./,'School AI page must attribute the DPIA obligation to the Ministry');
 assert.match(licenseSource,/All rights reserved/i,'Repository must have an explicit protective LICENSE');
-assert.match(aboutSource,/Cloudflare Workers AI[\s\S]{0,160}Groq/,'About page must describe Cloudflare before Groq');
-assert.match(methodologySource,/Cloudflare Workers AI[\s\S]{0,260}Groq/,'Methodology must describe Cloudflare before Groq');
+assert.match(aboutSource,/data-ai-provider-status/,'About must use the authoritative provider status');
+assert.match(methodologySource,/data-ai-provider-status/,'Methodology must use the authoritative provider status');
 assert.match(classroomSource,/href="\/school-ai-use\.html"/,'Classroom compatibility page must link to school AI use guidance');
 assert.match(aboutSource,/Ιωάννα Κουμάρη/,'About page must identify Ioanna Koumari');
 assert.match(aboutSource,/ελέγχονται ανά τακτά χρονικά διαστήματα από εκπαιδευτικούς/,'About page must disclose periodic educator review');
@@ -31,6 +31,7 @@ assert.match(teacherSource,/classActivityLiveAi/,'Classroom QR must expose an ex
 
 try{
   const page=await browser.newPage({viewport:{width:390,height:844}});
+  await page.route('**/api/tutor-assistant',route=>route.fulfill({json:{configured:true,providers:[{name:'cloudflare',model:'@cf/openai/gpt-oss-120b'},{name:'groq',model:'openai/gpt-oss-120b'},{name:'gemini',model:'gemini-test'}]}}));
   const errors=[];
   page.on('pageerror',e=>errors.push(String(e)));
 
@@ -41,7 +42,8 @@ try{
   assert.equal(await page.locator('#homeV8AiTechDetails p').isVisible(),false,'Provider/model details must not be visible before user disclosure');
   await page.locator('#homeV8AiTechDetails summary').click();
   assert.equal(await page.locator('#homeV8AiTechDetails p').isVisible(),true,'Provider/model details must become visible on demand');
-  assert.match(await page.locator('#homeV8AiTechDetails').innerText(),/GPT-OSS 120B[\s\S]*Cloudflare Workers AI[\s\S]*Groq/,'AI details must reveal the model/provider chain on demand');
+  await page.waitForFunction(()=>document.querySelector('#homeV8AiTechDetails [data-ai-provider-status]')?.textContent.includes('Google Gemini'));
+  assert.match(await page.locator('#homeV8AiTechDetails').innerText(),/Cloudflare Workers AI[\s\S]*Groq[\s\S]*Google Gemini/,'AI details must reveal the API-configured chain on demand');
   await page.locator('#homeV8AiTechDetails summary').click();
   await pickFinder(page,{need:'tools',zone:'primary',role:'guardian'});
   await page.locator('#homeV9FinderCta').click();
@@ -59,7 +61,8 @@ try{
 
   await page.goto(URL+'methodology.html',{waitUntil:'domcontentloaded',timeout:30000});
   assert.match(await page.locator('h1').innerText(),/επιλέγουμε και ελέγχουμε τα εργαλεία/);
-  assert.match(await page.locator('body').innerText(),/Cloudflare Workers AI\s*→\s*Groq\s*→\s*Google Gemini/);
+  await page.waitForFunction(()=>document.querySelector('[data-ai-provider-status]')?.textContent.includes('Google Gemini'));
+  assert.match(await page.locator('body').innerText(),/Cloudflare Workers AI[\s\S]*Groq[\s\S]*Google Gemini/);
 
   await page.goto(URL+'about.html',{waitUntil:'domcontentloaded',timeout:30000});
   const faq=page.locator('details');

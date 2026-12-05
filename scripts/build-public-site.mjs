@@ -23,9 +23,17 @@ for(const p of entries.filter(x=>x.endsWith('.html'))){
     if(!approved.has(target)&&!target.startsWith('_vercel/'))throw Error(p+' references missing static asset '+target);
   }
 }
+// Only normalize the site-owned AI Help disclosure in external tool sheets.
+// Never alter descriptions of the external products or their own provider policies.
+function normalizeToolDisclosure(html) {
+  return html
+    .replaceAll('Η προαιρετική AI Βοήθεια του aitools4kids είναι ξεχωριστή λειτουργία και χρησιμοποιεί Groq/GPT-OSS 120B ή, αν επιλεγεί, Puter, όπως περιγράφεται στη δική μας Πολιτική Απορρήτου.', 'Η προαιρετική AI Βοήθεια του aitools4kids είναι ξεχωριστή λειτουργία. Δες τη <a href="/ai-transparency.html">Διαφάνεια AI</a> για τους ρυθμισμένους παρόχους και την <a href="/privacy-policy.html">Πολιτική Απορρήτου</a>.')
+    .replaceAll('The optional aitools4kids AI Help is a separate feature that uses Groq/GPT-OSS 120B or, if selected, Puter, as described in our Privacy Policy.', 'The optional aitools4kids AI Help is a separate feature. See <a href="/en/ai-transparency.html">AI Transparency</a> for configured providers and our <a href="/en/privacy-policy.html">Privacy Policy</a>.');
+}
+
 if(!process.argv.includes('--check')){
   fs.rmSync(dest,{recursive:true,force:true});
   fs.mkdirSync(dest,{recursive:true});
-  for(const p of entries){const out=path.join(dest,p);fs.mkdirSync(path.dirname(out),{recursive:true});fs.copyFileSync(path.join(root,p),out);}
+  for(const p of entries){const out=path.join(dest,p);fs.mkdirSync(path.dirname(out),{recursive:true});if(/^tools\/.*\.html$/.test(p))fs.writeFileSync(out,normalizeToolDisclosure(fs.readFileSync(path.join(root,p),'utf8')));else fs.copyFileSync(path.join(root,p),out);}
 }
 console.log('Public asset manifest: '+entries.length+' explicit files; '+forbidden.size+' server-only root files excluded.');

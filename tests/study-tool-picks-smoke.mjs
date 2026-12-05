@@ -28,12 +28,13 @@ for (const [zone, gs] of Object.entries(grades)) for (const grade of gs) {
     const picks = P.pick({ action, zone, grade, subject });
     assert.ok(picks.length <= (zone === "special" ? 2 : 3), `${zone}/${grade}/${action}: ${picks.length} picks`);
     // Some under-13 explanations have no age-appropriate external tool; show none rather than an unsafe substitute.
-    if (!picks.length) assert.ok(action === "explain" && age < 13, `${zone}/${grade}/${action}: unexpected empty recommendations`);
+    if (!picks.length) assert.ok(action === "explain" && age < 15, `${zone}/${grade}/${action}: unexpected empty recommendations`);
     assert.equal(new Set(picks.map((p) => p.id)).size, picks.length);
     for (const p of picks) {
       assert.ok((catalog[p.id].minAge || 0) <= age, `${zone}/${grade}/${action}: ${p.id} needs ${catalog[p.id].minAge}+`);
       assert.equal(p.url, catalog[p.id].url);
       assert.notEqual(p.id, "daskalakos-ai", `${zone}/${grade}/${action}: retired from recommendations`);
+      assert.notEqual(catalog[p.id].minorRecommendation, "adult_preparation_only", `${p.id}: adult-preparation tool must not be suggested`);
     }
   }
 }

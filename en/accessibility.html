@@ -59,7 +59,8 @@
       th, td { padding: 8px 7px; }
       td.status { white-space: normal; }
     }
-  </style>
+  .media-table-scroll{max-width:100%;overflow-x:auto}.media-table-scroll:focus-visible{outline:3px solid #175a96;outline-offset:3px}.media-table-scroll table{min-width:720px}.media-table-scroll th,.media-table-scroll td{overflow-wrap:anywhere;vertical-align:top}
+</style>
   <link rel="stylesheet" href="/site-chrome.css" />
   <script defer src="/site-chrome.js"></script>
 </head>
@@ -87,16 +88,17 @@
   </div>
 
   <h2>Full table: <span id="a11yToolCount">43</span> tools</h2>
-  <table>
+<p>Captions and transcripts are recorded separately. “Not reviewed” is not a finding of absence; only specifically documented functionality is marked.</p>
+  <div class="media-table-scroll" tabindex="0" role="region" aria-label="Accessibility inventory"><table>
     <thead>
-      <tr><th>Tool</th><th>Status</th><th>Note</th></tr>
+      <tr><th scope="col">Tool</th><th scope="col">Status</th><th scope="col">Note</th><th scope="col">Captions</th><th scope="col">Transcripts</th></tr>
     </thead>
     <tbody id="a11yTableBody">
       <tr id="a11yTableFallback">
-        <td colspan="3" class="table-fallback">The detailed table is loaded from the page data. If the rows do not appear, the summary is still available just below.</td>
+        <td colspan="5" class="table-fallback">The detailed table is loaded from the page data. If the rows do not appear, the summary is still available just below.</td>
       </tr>
     </tbody>
-  </table>
+  </table></div>
 
   <noscript>
     <div class="summary-box">
@@ -153,9 +155,11 @@
           ? ` <a class="source" href="${info.sourceUrl}" target="_blank" rel="noopener noreferrer">source ↗</a>`
           : '';
         return `<tr>
-          <td>${toolName}</td>
+          <th scope="row">${toolName}</th>
           <td class="status">${STATUS_LABEL[info.status] || ''}</td>
           <td class="note">${info.noteEn || info.noteEl}${sourceLink}</td>
+          <td>${info.mediaAccess?.captions === "documented_partial" ? "Documented for part of the content: " + info.mediaAccess.scopeEn : "Not reviewed"}</td>
+          <td>Not reviewed</td>
         </tr>`;
       });
       const rendered = rows.join('');

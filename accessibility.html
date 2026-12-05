@@ -59,7 +59,8 @@
       th, td { padding: 8px 7px; }
       td.status { white-space: normal; }
     }
-  </style>
+  .media-table-scroll{max-width:100%;overflow-x:auto}.media-table-scroll:focus-visible{outline:3px solid #175a96;outline-offset:3px}.media-table-scroll table{min-width:720px}.media-table-scroll th,.media-table-scroll td{overflow-wrap:anywhere;vertical-align:top}
+</style>
   <link rel="stylesheet" href="/site-chrome.css" />
   <script defer src="/site-chrome.js"></script>
 </head>
@@ -87,16 +88,17 @@
   </div>
 
   <h2>Πλήρης πίνακας: <span id="a11yToolCount">43</span> εργαλεία</h2>
-  <table>
+<p>Οι υπότιτλοι και οι απομαγνητοφωνήσεις καταγράφονται χωριστά. «Δεν έχει ελεγχθεί» δεν σημαίνει απουσία· αναφέρουμε μόνο ειδικά τεκμηριωμένες δυνατότητες.</p>
+  <div class="media-table-scroll" tabindex="0" role="region" aria-label="Πίνακας προσβασιμότητας"><table>
     <thead>
-      <tr><th>Εργαλείο</th><th>Status</th><th>Σημείωση</th></tr>
+      <tr><th scope="col">Εργαλείο</th><th scope="col">Κατάσταση</th><th scope="col">Σημείωση</th><th scope="col">Υπότιτλοι</th><th scope="col">Απομαγνητοφώνηση</th></tr>
     </thead>
     <tbody id="a11yTableBody">
       <tr id="a11yTableFallback">
-        <td colspan="3" class="table-fallback">Ο αναλυτικός πίνακας φορτώνεται από τα δεδομένα της σελίδας. Αν δεν εμφανιστούν οι γραμμές, η συνοπτική εικόνα παραμένει διαθέσιμη ακριβώς από κάτω.</td>
+        <td colspan="5" class="table-fallback">Ο αναλυτικός πίνακας φορτώνεται από τα δεδομένα της σελίδας. Αν δεν εμφανιστούν οι γραμμές, η συνοπτική εικόνα παραμένει διαθέσιμη ακριβώς από κάτω.</td>
       </tr>
     </tbody>
-  </table>
+  </table></div>
 
   <noscript>
     <div class="summary-box">
@@ -146,9 +148,11 @@
           ? ` <a class="source" href="${info.sourceUrl}" target="_blank" rel="noopener noreferrer">πηγή ↗</a>`
           : '';
         return `<tr>
-          <td>${toolName}</td>
+          <th scope="row">${toolName}</th>
           <td class="status">${STATUS_LABEL[info.status] || ''}</td>
           <td class="note">${info.noteEl}${sourceLink}</td>
+          <td>${info.mediaAccess?.captions === "documented_partial" ? "Τεκμηριωμένοι σε μέρος του υλικού: " + info.mediaAccess.scopeEl : "Δεν έχει ελεγχθεί"}</td>
+          <td>Δεν έχει ελεγχθεί</td>
         </tr>`;
       });
       const rendered = rows.join('');

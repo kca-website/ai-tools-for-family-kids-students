@@ -20,7 +20,9 @@ function mockRes() {
   const r = { code: 200, headers: {}, body: null, setHeader(k, v) { r.headers[k.toLowerCase()] = v; }, status(c) { r.code = c; return r; }, json(b) { r.body = b; return r; } };
   return r;
 }
-async function call(name, { method = 'POST', body, headers = {}, query = {} } = {}) { const res = mockRes(); await handler(name)({ method, body, headers, query }, res); return res; }
+// Distinct documentation-range IP per ordinary mock request; use a fixed IP for quota tests.
+let mockIpSequence=0;
+async function call(name, { method = 'POST', body, headers = {}, query = {}, ip } = {}) { const res = mockRes(); const n=mockIpSequence++; const remoteAddress=ip || `2001:db8::${(n+1).toString(16)}`; await handler(name)({ method, body, headers, query, socket:{remoteAddress} }, res); return res; }
 const cfOk = (text = 'Μια μικρή υπόδειξη για να ξεκινήσεις.') => new Response(JSON.stringify({ success: true, result: { response: text, usage: { prompt_tokens: 5, completion_tokens: 5 } } }), { status: 200 });
 const groqOk = (text = 'groq answer') => new Response(JSON.stringify({ choices: [{ message: { content: text } }], usage: {} }), { status: 200 });
 const err = (status, message = 'boom') => new Response(JSON.stringify({ error: { message }, errors: [{ message, code: 9999 }] }), { status });
@@ -46,7 +48,7 @@ test('tutor validation matrix', async () => {
   assert.equal(calls.length, 0, 'no provider call for rejected requests');
   assert.equal((await call('tutor-assistant', { method: 'PUT' })).code, 405);
 });
-test('tutor: empty body / no body', async () => { envOn(); mockFetch(() => cfOk()); assert.equal((await call('tutor-assistant', { body: undefined })).code, 403); assert.equal((await call('tutor-assistant', { body: {} })).code, 403); });
+test('tutor: empty body / no body', async () => { envOn(); mockFetch(() => cfOk()); assert.equal((await call('tutor-assistant', { body: undefined })).code, 400); assert.equal((await call('tutor-assistant', { body: {} })).code, 403); });
 test('tutor happy path: Cloudflare primary, key only in server call', async () => {
   envOn(); mockFetch(() => cfOk()); const r = await call('tutor-assistant', { body: good });
   assert.equal(r.code, 200); assert.equal(r.body.provider, 'cloudflare'); assert.ok(r.body.text.length > 3);
@@ -92,10 +94,15 @@ test('tutor-assistant keeps system authority server-side and treats client conte
   assert.ok(user.includes(inj), 'supplemental app context may be forwarded only as user-role data');
   assert.ok(user.includes('USER REQUEST'));
 });
-test('FINDING API-02: no server-side rate limiting – 60 rapid requests all succeed (mocked provider)', async () => {
-  envOn(); mockFetch(() => cfOk()); let ok = 0;
-  for (let i = 0; i < 60; i++) if ((await call('tutor-assistant', { body: good })).code === 200) ok++;
-  assert.equal(ok, 60);
+test('API-02 fixed: same-client requests hit the shared rate limit before reaching provider', async () => {
+  envOn(); mockFetch(() => cfOk());
+  const ip='192.0.2.72'; const previous=process.env.AI_API_IP_PER_MINUTE;
+  process.env.AI_API_IP_PER_MINUTE='3';
+  try {
+    for(let i=0;i<3;i++) assert.equal((await call('tutor-assistant',{body:good,ip})).code,200);
+    const r=await call('teacher-assistant',{body:{prompt:'school',audience:'teacher'},ip});
+    assert.equal(r.code,429);assert.equal(r.body.error,'ai_rate_limited');assert.ok(Number(r.headers['retry-after'])>0);assert.equal(calls.length,3);
+  } finally { if(previous===undefined)delete process.env.AI_API_IP_PER_MINUTE;else process.env.AI_API_IP_PER_MINUTE=previous; }
 });
 test('AI endpoints reject cross-site browser POSTs but allow same-origin requests', async () => {
   envOn(); mockFetch(() => cfOk('{}'));
@@ -149,14 +156,18 @@ test('Greek personal-data keywords are blocked in preschool endpoints', async ()
     assert.equal(i.body?.error, 'personal_data', 'image: ' + idea);
   }
 });
-test('preschool-image validation + unauthenticated paid image endpoint (no rate limit)', async () => {
+test('preschool-image validation and per-client image quota', async () => {
   envOn(); mockFetch(() => new Response(JSON.stringify({ success: true, result: { image: 'AAAA' } }), { status: 200 }));
   assert.equal((await call('preschool-image', { body: { idea: '' } })).code, 400);
   assert.equal((await call('preschool-image', { body: { idea: 'x'.repeat(101) } })).code, 400);
   assert.equal((await call('preschool-image', { body: { idea: 'ρομπότ', age: '9' } })).code, 400);
   assert.equal((await call('preschool-image', { body: { idea: 'a@b.gr' } })).code, 400);
   const r = await call('preschool-image', { body: { idea: 'ρομπότ' } }); assert.equal(r.code, 200); assert.match(r.body.dataURI, /^data:image\/jpeg;base64,/);
-  let n = 0; for (let i = 0; i < 30; i++) if ((await call('preschool-image', { body: { idea: 'ρομπότ' } })).code === 200) n++; assert.equal(n, 30);
+  const ip='192.0.2.73'; const previous=process.env.AI_API_IMAGE_PER_MINUTE;process.env.AI_API_IMAGE_PER_MINUTE='2';
+  try {
+    for(let i=0;i<2;i++)assert.equal((await call('preschool-image',{body:{idea:'ρομπότ'},ip})).code,200);
+    const before=calls.length;const limited=await call('preschool-image',{body:{idea:'ρομπότ'},ip});assert.equal(limited.code,429);assert.equal(limited.body.error,'ai_rate_limited');assert.equal(calls.length,before);
+  } finally {if(previous===undefined)delete process.env.AI_API_IMAGE_PER_MINUTE;else process.env.AI_API_IMAGE_PER_MINUTE=previous;}
 });
 test('preschool-image: unsafe free text is not copied verbatim into the image prompt', async () => {
   envOn(); mockFetch(() => new Response(JSON.stringify({ success: true, result: { image: 'AAAA' } }), { status: 200 }));

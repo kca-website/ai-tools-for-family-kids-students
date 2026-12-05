@@ -29,6 +29,7 @@
   </style>
   <link rel="stylesheet" href="/site-chrome.css" />
   <script defer src="/site-chrome.js"></script>
+<script defer src="/ai-disclosure.js"></script>
 </head>
 <body>
   <div class="top"><a class="back" href="/">← <span data-lang="el">Πίσω στην αρχική</span><span data-lang="en">Back to home</span></a><div class="lang"><button id="el" class="active" type="button" aria-pressed="true">ΕΛ</button> <button id="en" type="button" aria-pressed="false">EN</button></div></div>
@@ -87,8 +88,8 @@
   <p data-lang="en">Each AI Help reply includes 👍/👎 and “Report an error”. Rating events never include the question or answer text.</p>
 
   <h2 data-lang="el">9. Διαφάνεια AI και μοντέλα</h2><h2 data-lang="en">9. AI transparency and models</h2>
-  <p data-lang="el">Η προεπιλεγμένη server-side δρομολόγηση είναι Cloudflare Workers AI → Groq → Google Gemini, εφόσον έχουν ρυθμιστεί. Η επιλογή μοντέλου μπορεί να διαφέρει ανά εργασία. Το Puter παραμένει προαιρετικό. Δες τη <a href="/ai-transparency.html">Διαφάνεια AI</a>.</p>
-  <p data-lang="en">Default server-side routing is Cloudflare Workers AI → Groq → Google Gemini, where configured. Models may vary by task. Puter is optional. See <a href="/en/ai-transparency.html">AI Transparency</a>.</p>
+  <p data-lang="el">Ρυθμισμένοι πάροχοι server-side AI κειμένου: <span data-ai-provider-status data-status-lang="el">Έλεγχος ρύθμισης…</span>. Η επιλογή μοντέλου μπορεί να διαφέρει ανά εργασία. Το Puter παραμένει προαιρετικό. Δες τη <a href="/ai-transparency.html">Διαφάνεια AI</a>.</p>
+  <p data-lang="en">Configured server-side text AI providers: <span data-ai-provider-status data-status-lang="en">Checking configuration…</span>. Models may vary by task. Puter is optional. See <a href="/en/ai-transparency.html">AI Transparency</a>.</p>
 
   <h2 data-lang="el">10. Πώς ενημερώνουμε το περιεχόμενο</h2><h2 data-lang="en">10. How we keep content updated</h2>
   <p data-lang="el">Οι όροι, οι τιμές και οι λειτουργίες αλλάζουν συχνά. Γι’ αυτό οι σελίδες εργαλείων έχουν ημερομηνία τελευταίου ελέγχου. Οι ημερομηνίες δείχνουν πότε ελέγχθηκε η πληροφορία: δεν αποτελούν εγγύηση ότι ο πάροχος δεν άλλαξε κάτι αμέσως μετά.</p>
@@ -99,12 +100,13 @@
   <p data-lang="en">We want errors corrected quickly. You can send a short report through the site form and tell us which page or claim needs review.</p>
   <p><a href="/report-error.html" target="_blank" rel="noopener noreferrer"><strong><span data-lang="el">Αναφορά λάθους / παλιωμένης πληροφορίας ↗</span><span data-lang="en">Report outdated / incorrect information ↗</span></strong></a></p>
 
-  <h2 data-lang="el">12. Ανεξαρτησία</h2><h2 data-lang="en">12. Independence</h2>
+  <h2 data-lang="el">Αντιστοίχιση EU–OECD AI Literacy</h2><h2 data-lang="en">EU–OECD AI Literacy crosswalk</h2><p data-lang="el">Οι 19 ικανότητες του πλαισίου του Ιουνίου 2026 παρουσιάζονται με σύντομες διαδραστικές δοκιμές και συνδέσμους σε συναφείς λειτουργίες όπου υπάρχει συγκεκριμένη εκπαιδευτική σύνδεση. Οι δοκιμές εξασκούν επιλεγμένες πλευρές, όχι όλα τα επίπεδα ή πλήρη κατάκτηση. <a href="/ai-literacy.html">Δες την αντιστοίχιση και τις νέες ασκήσεις.</a></p><p data-lang="en">The 19 competences of the June 2026 framework are presented with short interactive challenges and links to related features where there is a specific educational connection. The challenges practise selected aspects, not every level or full mastery. <a href="/en/ai-literacy.html">See the crosswalk and new exercises.</a></p><h2 data-lang="el">12. Ανεξαρτησία</h2><h2 data-lang="en">12. Independence</h2>
   <p data-lang="el">Το AI Tools for Kids δεν αποτελεί επίσημο προϊόν ή συνεργασία των παρόχων που αναφέρει. Η παρουσία ενός εργαλείου δεν είναι διαφήμιση ή εγγύηση ποιότητας. Αν στο μέλλον υπάρξει εμπορική σχέση ή χορηγία, θα πρέπει να δηλώνεται καθαρά και ξεχωριστά.</p>
   <p data-lang="en">AI Tools for Kids is not an official product or partner of the providers it mentions. Inclusion is not an advertisement or quality guarantee. Any future commercial relationship or sponsorship should be disclosed clearly and separately.</p>
 
-  <div class="footer"><span data-lang="el">Τελευταία ενημέρωση μεθοδολογίας: 28 Σεπτεμβρίου 2026 · </span><span data-lang="en">Methodology last updated: 28 September 2026 · </span><a href="/privacy-policy.html"><span data-lang="el">Πολιτική Απορρήτου</span><span data-lang="en">Privacy Policy</span></a></div>
+  <div class="footer"><span data-lang="el">Τελευταία ενημέρωση μεθοδολογίας: 5 Δεκεμβρίου 2026 · </span><span data-lang="en">Methodology last updated: 5 December 2026 · </span><a href="/privacy-policy.html"><span data-lang="el">Πολιτική Απορρήτου</span><span data-lang="en">Privacy Policy</span></a></div>
 
   <script>(function(){const b=document.body,e=document.getElementById('el'),n=document.getElementById('en');function set(l){b.classList.toggle('lang-en',l==='en');e.classList.toggle('active',l==='el');n.classList.toggle('active',l==='en');e.setAttribute('aria-pressed',String(l==='el'));n.setAttribute('aria-pressed',String(l==='en'));document.documentElement.lang=l;try{localStorage.setItem('aitools4kids_lang',l)}catch(_){}}e.onclick=()=>set('el');n.onclick=()=>set('en');try{if(localStorage.getItem('aitools4kids_lang')==='en')set('en')}catch(_){}})();</script>
+<section id="independent-safety"><h2 data-lang="el">Ανεξάρτητες αξιολογήσεις ασφάλειας</h2><h2 data-lang="en">Independent safety assessments</h2><p data-lang="el">Η ελάχιστη ηλικία των όρων χρήσης διαφέρει από τη δική μας εκπαιδευτική σύσταση. Καταγράφουμε το προϊόν, τον φορέα, την ημερομηνία, το επίπεδο κινδύνου και την πηγή. Απουσία καταχωρισμένης αξιολόγησης δεν σημαίνει ασφάλεια. Με βάση τις αξιολογήσεις ChatGPT for Teens (7/10/2026) και Perplexity (15/9/2026) δεν προτείνουμε άμεση χρήση τους από ανηλίκους. Η σύσταση δεν επεκτείνεται αυτόματα σε διαφορετικά σχολικά προϊόντα.</p><p data-lang="en">The provider minimum age is distinct from our educational recommendation. We record product scope, evaluator, date, risk and source. No recorded assessment does not imply safety. Based on the ChatGPT for Teens (7 October 2026) and Perplexity (15 September 2026) assessments, we do not recommend direct use by minors. This does not automatically extend to distinct school products.</p><p><a href="https://institute.commonsensemedia.org/risk-assessments/chatgpt-teens">ChatGPT for Teens</a> · <a href="https://institute.commonsensemedia.org/perplexity-not-safer-than-google-for-kids">Perplexity</a> · <a href="https://institute.commonsensemedia.org/risk-assessments/methodology">Youth AI Safety Institute methodology</a></p></section>
 </body>
 </html>

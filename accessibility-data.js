@@ -27,6 +27,7 @@ const ACCESSIBILITY_INFO = {
   },
   "digital-tutoring": {
     status: "good",
+    mediaAccess: { captions: "documented_partial", transcripts: "not_reviewed", scopeEl: "Αναρτημένα μαθήματα Πανελλαδικών (υποτιτλισμός και ΕΝΓ)", scopeEn: "Recorded Panhellenic exam lessons (captions and GSL)" },
     noteEl: "Επίσημη υπηρεσία ΥΠΑΙΘΑ με ειδική μέριμνα προσβασιμότητας: τα μαθήματα Πανελλαδικών μεταδίδονται με παράλληλη διερμηνεία στην Ελληνική Νοηματική Γλώσσα και αναρτώνται υποτιτλισμένα. Η κατάταξη αφορά το εκπαιδευτικό περιεχόμενο/υπηρεσία, όχι ανεξάρτητο πλήρες WCAG audit κάθε οθόνης.",
     noteEn: "Official Greek Ministry service with explicit accessibility support: Panhellenic-exam lessons include Greek Sign Language interpretation and are later published with captions. This rating reflects the learning service/content, not a full independent WCAG audit of every interface screen.",
     sourceUrl: "https://www.minedu.gov.gr/psifiako-frontistirio",

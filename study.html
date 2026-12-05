@@ -68,6 +68,7 @@
   <script defer src="/site-chrome.js"></script>
 <link rel="stylesheet" href="/learning-actions.css">
 <link rel="stylesheet" href="/ai-answer-check.css">
+<style>.readable-study-output{line-height:1.75;letter-spacing:.015em;overflow-wrap:anywhere}.readable-study-output p,.readable-study-output li{margin-block:.65em}.readable-study-output h2,.readable-study-output h3{line-height:1.35}.readability-options input:focus-visible{outline:3px solid #175a96;outline-offset:3px}@media(prefers-reduced-motion:reduce){.ai-loading__bar span,.flash-card-inner{animation:none!important;transition:none!important}}</style>
 </head>
 <body>
 <div class="shell">
@@ -179,13 +180,14 @@
 <div class="study-actions learning-choice-grid"><button class="study-action" type="button" id="studyPdfChoice"><span data-el="Μελέτη PDF ή σημειώσεων" data-en="Study a PDF or notes">Μελέτη PDF ή σημειώσεων</span><span data-el="Πρόσθεσε το δικό σου υλικό εδώ" data-en="Add your material here">Πρόσθεσε το δικό σου υλικό εδώ</span></button><button class="study-action" data-action="explain" type="button"><span class="v9i v9i-bulb" aria-hidden="true"></span><span data-el="Έξυπνη εξήγηση" data-en="Smart explanation">Έξυπνη εξήγηση</span><span data-el="απλά λόγια, παραδείγματα και ερωτήσεις" data-en="clear language, examples and questions">απλά λόγια, παραδείγματα και ερωτήσεις</span></button><button class="study-action" data-action="flashcards" type="button"><span class="v9i v9i-layers" aria-hidden="true"></span><span data-el="Κάρτες ανάκλησης" data-en="Recall cards">Κάρτες ανάκλησης</span><span data-el="8 κάρτες ενεργής ανάκλησης" data-en="8 active-recall cards">8 κάρτες ενεργής ανάκλησης</span></button><button class="study-action" data-action="quickreview" type="button"><span class="v9i v9i-zap" aria-hidden="true"></span><span data-el="Επανάληψη 5′" data-en="5-minute review">Επανάληψη 5′</span><span data-el="μόνο τα ουσιώδη πριν το τεστ" data-en="the essentials before a test">μόνο τα ουσιώδη πριν το τεστ</span></button><button class="study-action" data-action="plan" type="button"><span class="v9i v9i-compass" aria-hidden="true"></span><span data-el="Πλάνο μελέτης" data-en="Study plan">Πλάνο μελέτης</span><span data-el="βήματα προσαρμοσμένα στον χρόνο και τον στόχο" data-en="steps tailored to your time and goal">βήματα προσαρμοσμένα στον χρόνο και τον στόχο</span></button><button class="study-action" data-action="written" type="button"><span class="v9i v9i-pencil" aria-hidden="true"></span><span data-el="Πρόκληση κατανόησης" data-en="Understanding challenge">Πρόκληση κατανόησης</span><span data-el="ερωτήσεις ανάπτυξης και εφαρμογής" data-en="written and application questions">ερωτήσεις ανάπτυξης και εφαρμογής</span></button></div><div class="study-action-extras"><div class="study-actions learning-choice-grid"><button class="study-action hidden" data-action="character" type="button"><span data-el="🎭 Μίλα με ιστορικό χαρακτήρα" data-en="🎭 Talk with a historical character">🎭 Μίλα με ιστορικό χαρακτήρα</span><span data-el="διάλογος πάνω στην ενότητα του βιβλίου" data-en="dialogue based on the textbook section">διάλογος πάνω στην ενότητα του βιβλίου</span></button><button class="study-action" data-action="audio" type="button"><span class="v9i v9i-headphones" aria-hidden="true"></span><span data-el="Άκουσέ το" data-en="Listen to it">Άκουσέ το</span><span data-el="μικρό ακουστικό μάθημα από την ύλη" data-en="a short audio lesson from the material">μικρό ακουστικό μάθημα από την ύλη</span></button><button class="study-action" data-action="quiz" type="button"><span class="v9i v9i-help" aria-hidden="true"></span><span data-el="Γρήγορο Quiz" data-en="Quick Quiz">Γρήγορο Quiz</span><span data-el="5 ερωτήσεις · μία-μία" data-en="5 questions · one at a time">5 ερωτήσεις · μία-μία</span></button><button class="study-action" data-action="truefalse" type="button"><span class="v9i v9i-check" aria-hidden="true"></span><span data-el="Σωστό ή Λάθος" data-en="True or False">Σωστό ή Λάθος</span><span data-el="γρήγορος έλεγχος βασικών εννοιών" data-en="fast concept check">γρήγορος έλεγχος βασικών εννοιών</span></button><button class="study-action" data-action="oral" type="button"><span class="v9i v9i-mic" aria-hidden="true"></span><span data-el="Προφορική πρόβα" data-en="Oral practice">Προφορική πρόβα</span><span data-el="το AI ρωτά και περιμένει απάντηση" data-en="AI asks and waits for your answer">το AI ρωτά και περιμένει απάντηση</span></button><button class="study-action" data-action="weakspots" type="button"><span class="v9i v9i-target" aria-hidden="true"></span><span data-el="Βρες τα κενά μου" data-en="Find my gaps">Βρες τα κενά μου</span><span data-el="στοχευμένες διαγνωστικές ερωτήσεις" data-en="targeted diagnostic questions">στοχευμένες διαγνωστικές ερωτήσεις</span></button><a class="learning-choice" data-learning-guide href="/erevna-me-piges-ai.html"><strong data-el="Έρευνα με πηγές" data-en="Research with sources">Έρευνα με πηγές</strong><span data-el="Έλεγξε πληροφορίες και οργάνωσε την έρευνα" data-en="Check information and organise research">Έλεγξε πληροφορίες και οργάνωσε την έρευνα</span></a><a class="learning-choice" data-learning-guide href="/parousiasi-afisa-ai.html"><strong data-el="Παρουσίαση ή αφίσα" data-en="Presentation or poster">Παρουσίαση ή αφίσα</strong><span data-el="Οργάνωσε και παρουσίασε τις ιδέες σου" data-en="Organise and present your ideas">Οργάνωσε και παρουσίασε τις ιδέες σου</span></a><a class="learning-choice" data-learning-guide href="/anagnosi-agglika-ai.html"><strong data-el="Ανάγνωση και Αγγλικά" data-en="Reading and English">Ανάγνωση και Αγγλικά</strong><span data-el="Ανάγνωση, προφορά και γλώσσες" data-en="Reading, pronunciation and languages">Ανάγνωση, προφορά και γλώσσες</span></a><a class="learning-choice" data-learning-guide href="/dimiourgiko-ai-gia-mathites.html"><strong data-el="Δημιουργία με AI" data-en="Create with AI">Δημιουργία με AI</strong><span data-el="Δημιουργικές δραστηριότητες με δική σου σκέψη" data-en="Creative activities with your own thinking">Δημιουργικές δραστηριότητες με δική σου σκέψη</span></a></div></div></div>
           </details>
           <div class="notice" data-el="Οι ενέργειες μελέτης λειτουργούν εδώ. Οι σύνδεσμοι προς εκπαιδευτικούς οδηγούς ανοίγουν ξεχωριστά και διατηρούν τις επιλογές σου. Αν η δωρεάν υπηρεσία AI δεν είναι προσωρινά διαθέσιμη, θα σου προτείνουμε εναλλακτική." data-en="Study actions work here. Links to learning guides open separately and keep your selection. If the free AI service is temporarily unavailable, we will suggest an alternative.">Οι ενέργειες μελέτης λειτουργούν εδώ. Οι σύνδεσμοι προς εκπαιδευτικούς οδηγούς ανοίγουν ξεχωριστά και διατηρούν τις επιλογές σου. Αν η δωρεάν υπηρεσία AI δεν είναι προσωρινά διαθέσιμη, θα σου προτείνουμε εναλλακτική.</div>
+          <fieldset class="readability-options" style="border:1px solid #d5e0eb;border-radius:10px;padding:12px;margin:12px 0"><legend data-el="Μορφή μελέτης" data-en="Study format">Μορφή μελέτης</legend><label style="display:flex;align-items:flex-start;gap:9px"><input id="studyPlainLanguage" type="checkbox" style="width:auto;min-width:20px;min-height:20px"><span data-el="Πιο απλή διατύπωση (σύντομες προτάσεις, μία ιδέα τη φορά)" data-en="Simpler wording (short sentences, one idea at a time)">Πιο απλή διατύπωση (σύντομες προτάσεις, μία ιδέα τη φορά)</span></label><p class="micro" data-el="Αλλάζει τη μορφή της εξήγησης, όχι την επίσημη ύλη. Για ακουστικά μαθήματα και ειδική αγωγή διατηρούνται οι υπάρχοντες κανόνες." data-en="Changes the explanation format, not the official curriculum. Existing rules for audio lessons and special education remain.">Αλλάζει τη μορφή της εξήγησης, όχι την επίσημη ύλη. Για ακουστικά μαθήματα και ειδική αγωγή διατηρούνται οι υπάρχοντες κανόνες.</p></fieldset>
           <div id="aiWorkspace" class="ai-workspace hidden">
             <div class="ai-workspace__head"><span id="workspaceTitle" class="ai-workspace__title">AI Μελέτη</span></div><span id="providerStatus" class="hidden" aria-hidden="true"></span>
             <div id="studyCharacterAvatar" hidden></div>
-            <div id="aiOutput" class="ai-output"></div>
+            <div id="aiOutput" class="ai-output" aria-live="polite" aria-atomic="false"></div>
             <div id="sourceEvidence" class="notice hidden"></div>
             <div id="answerBox" class="answer-box hidden">
-              <textarea id="studyAnswer" placeholder="Γράψε την απάντησή σου..."></textarea>
+              <label for="studyAnswer" data-el="Η απάντησή σου" data-en="Your answer">Η απάντησή σου</label><textarea id="studyAnswer" placeholder="Γράψε την απάντησή σου..."></textarea>
               <button id="sendStudyAnswer" class="primary" type="button" data-el="Απάντησε" data-en="Answer">Απάντησε</button>
             </div>
             <div id="audioControls" class="workspace-actions hidden"><button id="playAudioLesson" type="button" data-el="▶ Άκουσε" data-en="▶ Listen">▶ Άκουσε</button><button id="stopAudioLesson" type="button" data-el="■ Σταμάτησε" data-en="■ Stop">■ Σταμάτησε</button><span id="audioStatus" role="status" aria-live="polite" style="align-self:center;font-size:.92rem"></span></div>
@@ -278,6 +280,7 @@
   // Ε.Α.Ε. adaptations also apply when the Special Education quick test opens a ΓΕΛ book unit (?adapt=special),
   // as long as the learner stays on the subject it opened.
   const ADAPT_SUBJECT=(()=>{const q=new URLSearchParams(location.search);return q.get('adapt')==='special'?q.get('subject')||'':''})();
+  function readingStyle(){return specialAdaptations()||$('studyPlainLanguage')?.checked?'plain':'standard';}
   function specialAdaptations(){return $('zone').value==='special'||(!!ADAPT_SUBJECT&&$('subject')?.value===ADAPT_SUBJECT);}
   function specialEducationGuidance(){
     if(!specialAdaptations())return '';
@@ -705,7 +708,7 @@
     try{
       const officialSource=attached?.text?null:await officialSchoolbookSource();
       const res=await timedFetch('/api/tutor-assistant',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({
-        context:system+specialEducationGuidance(),prompt,audience:'study_user',task:'study_plan',mode:'organize',activity:'plan',
+        context:system+specialEducationGuidance(),prompt,audience:'study_user',task:'study_plan',mode:'organize',activity:'plan',readingStyle:readingStyle(),
         cacheEligible:!attached?.text&&!!officialSource?.grounded,
         grade,subject,subjectId:selectedSubjectId(),topic,
         studyContext:sharedStudyContext('plan'),
@@ -831,7 +834,7 @@
     const payload={
       context:cfg.system+specialEducationGuidance(),
       prompt:promptOverride||studyContextPrompt(lang==='en'?'Start this study activity now.':'Ξεκίνα τώρα αυτή τη δραστηριότητα μελέτης.'),
-      audience:'study_user',task:cfg.task,mode:cfg.mode,activity:action,
+      audience:'study_user',task:cfg.task,mode:cfg.mode,activity:action,readingStyle:action==='audio'&&!specialAdaptations()?'standard':readingStyle(),
       character:action==='character'?(lang==='en'?activeStudyCharacter?.nameEn:activeStudyCharacter?.nameEl):'',
       cacheEligible:action!=='character'&&!promptOverride&&!attached?.text&&!!officialSource?.grounded,
       grade:selectedGradeLabel(),subject:selectedSubjectLabel(),subjectId:selectedSubjectId(),topic:selectedTopic(),
@@ -919,6 +922,7 @@
     return value;
   }
   function renderPlain(text){
+    $('aiOutput').classList.toggle('readable-study-output',readingStyle()==='plain');
     $('aiOutput').innerHTML=quizProgressHtml()+studyMarkup(assertLearnerFacingStudyText(text));
   }
   function renderFlashcards(text){
@@ -950,23 +954,9 @@
     $('aiOutput').replaceChildren(grid);
   }
 
-  function recommendationSet(action){
-    const chatgpt={name:'ChatGPT Study Mode',url:'https://chatgpt.com/studymode',el:'Καθοδηγούμενη μελέτη, βήμα-βήμα ερωτήσεις, PDF και quiz.',en:'Guided learning, step-by-step questions, PDFs and quizzes.'};
-    const astra={name:'Astra AI',url:'https://astra-ai.co/el/',el:'Μετατρέπει σημειώσεις σε πλάνο, quiz, κάρτες, podcast και προσομοιώσεις.',en:'Turns notes into plans, quizzes, flashcards, podcasts and mock exams.'};
-    const notebook={name:'NotebookLM',url:'https://notebooklm.google/',el:'Ισχυρό για μελέτη πάνω σε δικές σου πηγές και Audio Overviews.',en:'Strong for source-grounded study and Audio Overviews.'};
-    const quizlet={name:'Quizlet',url:'https://quizlet.com/features/ai-study-tools',el:'Εξειδικευμένο σε flashcards, practice tests και επαναληπτική εξάσκηση.',en:'Specialized in flashcards, practice tests and repeated practice.'};
-    const map={audio:[notebook,astra],flashcards:[quizlet,astra,chatgpt],quiz:[quizlet,chatgpt,astra],truefalse:[quizlet,astra],explain:[chatgpt,notebook],quickreview:[chatgpt,notebook,astra],oral:[astra,chatgpt],written:[astra,chatgpt],weakspots:[chatgpt,quizlet,astra],plan:[astra,chatgpt,notebook]};
-    return map[action]||[chatgpt,astra];
-  }
-
   function renderAltAi(action){
     const P=window.AITOOLSKIDS_STUDY_TOOL_PICKS;
-    if(!P){
-      const items=recommendationSet(action);
-      $('altAiGrid').innerHTML=items.map(x=>'<a class="alt-ai-card" href="'+x.url+'" target="_blank" rel="noopener noreferrer"><strong>'+esc(x.name)+'</strong><span>'+esc(lang==='en'?x.en:x.el)+'</span></a>').join('');
-      $('altAi').classList.toggle('hidden',!items.length);
-      return;
-    }
+    if(!P){ $('altAiGrid').replaceChildren(); $('altAi').classList.add('hidden'); return; }
     // Reviewed catalog tools, filtered by the student's age (never below the age a tool's terms allow).
     const sel=$('subject');
     const items=P.pick({action,zone:$('zone').value,grade:$('grade').value,subject:sel.value,subjectLabel:sel.selectedOptions?.[0]?.textContent||'',lang});
@@ -997,7 +987,7 @@
         topic:selectedTopic(),
         sourceTitle:source?.bookTitle||'',
         language:lang,
-        activity
+        activity,readingStyle:activity==='explain'?readingStyle():'standard'
       })
     },activity==='audio'?110000:75000);
     const body=await res.json().catch(()=>({}));

@@ -1,26 +1,20 @@
-// Public read-only disclosure; /api/tutor-assistant GET derives from ai-provider-router.js.
-(function () {
-  'use strict';
-  const targets = Array.from(document.querySelectorAll('[data-ai-provider-status]'));
-  if (!targets.length) return;
-  const labels = { cloudflare: 'Cloudflare Workers AI', groq: 'Groq', gemini: 'Google Gemini' };
-  let state = null, failed = false;
-  function paint() {
-    for (const el of targets) {
-      const en = (el.getAttribute('data-status-lang') || document.documentElement.lang || 'el').toLowerCase().startsWith('en');
-      const names = state && Array.isArray(state.providers) ? state.providers.filter(p => p && Object.prototype.hasOwnProperty.call(labels,p.name) && typeof p.model === 'string').map(p => labels[p.name] + ' · ' + p.model) : [];
-      el.textContent = failed ? (en ? 'Current configuration unavailable.' : 'Η τρέχουσα ρύθμιση δεν είναι διαθέσιμη.') : !state ? (en ? 'Checking configuration…' : 'Έλεγχος ρύθμισης…') : names.length ? names.join(' → ') : (en ? 'No text AI provider configured.' : 'Δεν έχει ρυθμιστεί πάροχος AI κειμένου.');
-    }
-  }
-  paint();
-  new MutationObserver(paint).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
-  let requested = false;
-  function load() {
-    if(requested) return;
-    requested = true;
-    fetch('/api/tutor-assistant',{cache:'no-store',credentials:'same-origin'}).then(async r => {if(!r.ok) throw Error('status'); const d=await r.json(); if(!Array.isArray(d.providers)) throw Error('schema'); state=d;paint();}).catch(()=>{failed=true;paint();});
-  }
-  const disclosures = targets.map(el => el.closest('details'));
-  if (disclosures.some(el => !el || el.open)) load();
-  for (const el of disclosures.filter(Boolean)) el.addEventListener('toggle',()=>{if(el.open)load();});
+// Public, read-only status from the text router.
+(function(){
+'use strict';
+let state=null,failed=false,requested=false;
+const labels={cloudflare:'Cloudflare Workers AI',groq:'Groq',gemini:'Google Gemini'};
+function targets(){return Array.from(document.querySelectorAll('[data-ai-provider-status]'));}
+function paint(){
+ for(const el of targets()){
+  const en=(el.getAttribute('data-status-lang')||document.documentElement.lang||'el').toLowerCase().startsWith('en');
+  const names=state&&Array.isArray(state.providers)?state.providers.filter(p=>p&&Object.prototype.hasOwnProperty.call(labels,p.name)&&typeof p.model==='string').map(p=>labels[p.name]+' · '+p.model):[];
+  const value=failed?(en?'Current configuration unavailable.':'Η τρέχουσα ρύθμιση δεν είναι διαθέσιμη.'):!state?(en?'Checking configuration…':'Έλεγχος ρύθμισης…'):names.length?names.join(' → '):(en?'No text AI provider configured.':'Δεν έχει ρυθμιστεί πάροχος AI κειμένου.');
+  if(el.textContent!==value)el.textContent=value;
+ }
+}
+function load(){if(requested)return;requested=true;fetch('/api/tutor-assistant',{cache:'no-store',credentials:'same-origin'}).then(async r=>{if(!r.ok)throw Error('status');const d=await r.json();if(!Array.isArray(d.providers))throw Error('schema');state=d;paint();}).catch(()=>{failed=true;paint();});}
+function refresh(){paint();if(targets().some(el=>!el.closest('details')||el.closest('details').open))load();}
+document.addEventListener('toggle',e=>{if(e.target instanceof HTMLDetailsElement&&e.target.open&&e.target.querySelector('[data-ai-provider-status]'))refresh();},true);
+new MutationObserver(records=>{if(records.some(r=>r.type==='attributes'||Array.from(r.addedNodes).some(n=>n.nodeType===1&&(n.matches?.('[data-ai-provider-status]')||n.querySelector?.('[data-ai-provider-status]')))))refresh();}).observe(document.documentElement,{subtree:true,childList:true,attributes:true,attributeFilter:['lang']});
+refresh();
 })();

@@ -460,8 +460,8 @@
     return `<h2 class="home-v9-visually-hidden">${escapeHtml(c.trustTitle)}</h2>
       <details class="home-v8-ai__tech" id="homeV8AiTechDetails">
         <summary>${escapeHtml(c.aiTechSummary)}</summary>
-        <p>${escapeHtml(c.aiTechText)} <a href="/ai-transparency.html">${escapeHtml(c.aiTechLink)}</a></p>
-      </details>`;
+        <p><span data-ai-provider-status>${document.documentElement.lang==="en"?"Checking configuration…":"Έλεγχος ρύθμισης…"}</span> <a href="/ai-transparency.html">${escapeHtml(c.aiTechLink)}</a></p>
+      </details><p><a href="${document.documentElement.lang==="en"?"/en/ai-literacy.html":"/ai-literacy.html"}">${document.documentElement.lang==="en"?"EU–OECD AI Literacy: 19 competences and activity crosswalk":"EU–OECD AI Literacy: 19 ικανότητες και αντιστοίχιση δραστηριοτήτων"}</a></p>`;
   }
 
   function ensureSection(parent, id, className, labelledBy, markup){

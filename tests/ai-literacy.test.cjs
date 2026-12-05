@@ -1,0 +1,18 @@
+const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs');
+const {data,links}=require('../ai-literacy-map');
+test('19 final framework competences, bilingual activities and explicit evidence boundaries',()=>{
+assert.equal(data.rows.length,19);
+assert.deepEqual(data.domains.map(([id])=>data.rows.filter(r=>r[0][0]===id).length),[7,4,4,4]);
+assert.equal(new Set(data.rows.map(r=>r[0])).size,19);
+const manifest=JSON.parse(fs.readFileSync('scripts/public-site-manifest.json','utf8'));
+for(const path of ['ai-literacy.html','en/ai-literacy.html','ai-literacy.css','ai-literacy-map.js'])assert.ok(manifest.publicFiles.includes(path));
+for(const [id,el,en,status,refs,taskEl,taskEn] of data.rows){
+assert.ok(el&&en&&taskEl&&taskEn);assert.ok(['direct','partial','gap'].includes(status));assert.equal(status==='gap',refs.length===0);
+for(const ref of refs){assert.ok(data.activities[ref]);assert.ok(links[ref].includes(id));const url=data.activities[ref][2];assert.ok(fs.existsSync(url.split('?')[0].slice(1)));}
+for(const p of ['ai-literacy.html','en/ai-literacy.html'])assert.ok(fs.readFileSync(p,'utf8').includes('id="'+id+'"'));
+}
+assert.ok(!links['reading-corner']&&!links.hackathon,'Do not infer AI literacy from generic project skills');
+assert.match(fs.readFileSync('navigator-home.js','utf8'),/19 ικανότητες και αντιστοίχιση/);
+assert.match(fs.readFileSync('ai-scenarios.html','utf8'),/path-level link/);
+assert.match(fs.readFileSync('creation-missions.js','utf8'),/Partial EU–OECD AILit link/);
+});

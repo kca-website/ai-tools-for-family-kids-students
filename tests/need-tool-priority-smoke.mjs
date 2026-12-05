@@ -134,13 +134,13 @@ try {
     const page = await browser.newPage({ viewport: { width: 1280, height: 900 } });
     await openPath(page, '/high/student/tools');
     const hrefs = await choose(page, 'Ιστορία', 'Να κάνω έρευνα');
-    assert.deepEqual(hrefs.slice(0, 5), [
-      '/tools/perplexity.html',
+    assert.deepEqual(hrefs.slice(0, 4), [
       '/tools/notebooklm.html',
       '/tools/google-arts-culture.html',
       '/tools/google-lens.html',
       '/tools/zotero.html',
     ], 'High School History/research must prioritise source-oriented tools');
+    assert.ok(!hrefs.includes('/tools/perplexity.html')&&!hrefs.includes('/tools/chatgpt.html'),'Independent safety policy must exclude adult-preparation tools from student recommendations');
     await page.close();
   }
 

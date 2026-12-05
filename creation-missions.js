@@ -155,7 +155,7 @@ function renderIntroduction(){
  const c=copy();const body=shell(c.intro,tr(active.title),tr(active.problem));
  hint(body,c.introMentor);
  const literacy=window.AITOOLSKIDS_AILIT;
- if(literacy?.ids(active.id).length){const note=add(body,el("p","soft-note",language==="el"?"Μερική αντιστοίχιση EU–OECD AILit: ":"Partial EU–OECD AILit link: "));const a=add(note,el("a","",literacy.ids(active.id).join(", ")));a.href=literacy.href(language,literacy.ids(active.id)[0]);}
+ if(literacy?.ids(active.id).length){const note=add(body,el("p","soft-note",language==="el"?"Σχετικές ικανότητες AI Literacy: ":"Related AI literacy competences: "));literacy.ids(active.id).forEach((id,index)=>{if(index)note.append(document.createTextNode(" · "));const a=add(note,el("a","",literacy.title(id,language)));a.href=literacy.href(language,id);});}
  add(body,el("p","soft-note",language==="el"?"Δοκιμαστική προσομοίωση. Οι αριθμοί και οι συνέπειες είναι υποθετικά παραδείγματα, όχι πραγματικές επιχειρηματικές προβλέψεις.":"Pilot simulation. Numbers and consequences are hypothetical examples, not real-world business predictions."));
  add(body,button(c.start,"btn main",()=>go(1)));
 }

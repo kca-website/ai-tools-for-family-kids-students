@@ -14,5 +14,13 @@
   }
   paint();
   new MutationObserver(paint).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
-  fetch('/api/tutor-assistant',{cache:'no-store',credentials:'same-origin'}).then(async r => {if(!r.ok) throw Error('status'); const d=await r.json(); if(!Array.isArray(d.providers)) throw Error('schema'); state=d;paint();}).catch(()=>{failed=true;paint();});
+  let requested = false;
+  function load() {
+    if(requested) return;
+    requested = true;
+    fetch('/api/tutor-assistant',{cache:'no-store',credentials:'same-origin'}).then(async r => {if(!r.ok) throw Error('status'); const d=await r.json(); if(!Array.isArray(d.providers)) throw Error('schema'); state=d;paint();}).catch(()=>{failed=true;paint();});
+  }
+  const disclosures = targets.map(el => el.closest('details'));
+  if (disclosures.some(el => !el || el.open)) load();
+  for (const el of disclosures.filter(Boolean)) el.addEventListener('toggle',()=>{if(el.open)load();});
 })();

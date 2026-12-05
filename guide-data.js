@@ -44,9 +44,9 @@ const GUIDE_DATA = {
             <table class="guide-table">
               <thead><tr><th>Βήμα</th><th>Τι κάνεις</th><th>Προτεινόμενο εργαλείο</th></tr></thead>
               <tbody>
-                <tr><td>1. Κατανόηση</td><td>Διάβασε την εκφώνηση 3 φορές. Γράψε με δικά σου λόγια τι ζητάει.</td><td>ChatGPT / Gemini (εξήγηση)</td></tr>
+                <tr><td>1. Κατανόηση</td><td>Διάβασε την εκφώνηση 3 φορές. Γράψε με δικά σου λόγια τι ζητάει.</td><td>Σχολικό βιβλίο / εκπαιδευτικός</td></tr>
                 <tr><td>2. Ιδέες</td><td>Brainstorming. Γράψε ό,τι σου έρχεται στο μυαλό, χωρίς φίλτρο.</td><td>Miro AI / Xmind</td></tr>
-                <tr><td>3. Έρευνα</td><td>Βρες πληροφορίες από 3 διαφορετικές πηγές.</td><td>Perplexity / Elicit</td></tr>
+                <tr><td>3. Έρευνα</td><td>Βρες πληροφορίες από 3 διαφορετικές πηγές.</td><td>Επίσημες πηγές / σχολικό βιβλίο</td></tr>
                 <tr><td>4. Δομή</td><td>Οργάνωσε τις ιδέες σε περίγραμμα (εισαγωγή, κύρια σημεία, συμπέρασμα).</td><td>Notion AI / Obsidian</td></tr>
                 <tr><td>5. Σύνθεση</td><td>Γράψε μόνος σου. Το AI μόνο για ερωτήσεις.</td><td>Κανένα</td></tr>
                 <tr><td>6. Έλεγχος</td><td>Διάβασε δυνατά. Έλεγξε ορθογραφία, ροή, λογική.</td><td>Grammarly / Hemingway</td></tr>
@@ -124,7 +124,7 @@ const GUIDE_DATA = {
                 <tr><td>Πρέπει να παραδώσεις μια έκθεση</td><td>Αντιγράφεις το κείμενο του AI αυτούσιο</td><td>Το χρησιμοποιείς για ιδέες και δομή, γράφεις μόνος/η σου το τελικό κείμενο</td></tr>
                 <tr><td>Ένας φίλος σου λέει ότι το κείμενό του "το έγραψε το AI"</td><td>Δεν το σχολιάζεις, "όλοι το κάνουν"</td><td>Του προτείνεις να το ξαναγράψει με δικά του λόγια, έτσι μαθαίνει περισσότερα</td></tr>
                 <tr><td>Θες να ελέγξεις αν ένα κείμενο είναι γραμμένο από AI</td><td>Εμπιστεύεσαι 100% κάποιο "AI detector" εργαλείο</td><td>Δεν υπάρχει αξιόπιστος τρόπος να το ξέρεις σίγουρα· τα εργαλεία ανίχνευσης κάνουν συχνά λάθος. Καλύτερη ένδειξη: αν το άτομο μπορεί να εξηγήσει προφορικά τι έγραψε</td></tr>
-                <tr><td>Το ChatGPT σου προτείνει "Study Mode" αντί να σου δώσει κατευθείαν την απάντηση</td><td>Το κλείνεις αμέσως γιατί "χάνεις χρόνο"</td><td>Το αφήνεις ενεργό: σε καθοδηγεί με ερωτήσεις και βήματα αντί να σου δίνει έτοιμο αποτέλεσμα, ακριβώς όπως προτείνει κι αυτός ο οδηγός</td></tr>
+                <tr><td>Ένα εργαλείο AI προσφέρει υποδείξεις αντί για έτοιμη απάντηση</td><td>Το κλείνεις αμέσως γιατί "χάνεις χρόνο"</td><td>Προτιμάς τη μελέτη με ερωτήσεις, βήματα και επίβλεψη· ελέγχεις πάντοτε την καταλληλότητα του εργαλείου.</td></tr>
               </tbody>
             </table>
           </div>
@@ -220,9 +220,9 @@ const GUIDE_DATA = {
             <table class="guide-table">
               <thead><tr><th>Step</th><th>What you do</th><th>Suggested tool</th></tr></thead>
               <tbody>
-                <tr><td>1. Understanding</td><td>Read the prompt 3 times. Write in your own words what it's asking.</td><td>ChatGPT / Gemini (explanation)</td></tr>
+                <tr><td>1. Understanding</td><td>Read the prompt 3 times. Write in your own words what it's asking.</td><td>Textbook / teacher</td></tr>
                 <tr><td>2. Ideas</td><td>Brainstorm. Write down whatever comes to mind, no filter.</td><td>Miro AI / Xmind</td></tr>
-                <tr><td>3. Research</td><td>Find information from 3 different sources.</td><td>Perplexity / Elicit</td></tr>
+                <tr><td>3. Research</td><td>Find information from 3 different sources.</td><td>Official sources / textbook</td></tr>
                 <tr><td>4. Structure</td><td>Organize your ideas into an outline (intro, main points, conclusion).</td><td>Notion AI / Obsidian</td></tr>
                 <tr><td>5. Composition</td><td>Write it yourself. AI only for questions.</td><td>None</td></tr>
                 <tr><td>6. Review</td><td>Read it out loud. Check spelling, flow, logic.</td><td>Grammarly / Hemingway</td></tr>

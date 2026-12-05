@@ -1,3 +1,4 @@
+const { protectAiRequest } = require('../ai-request-security');
 function browserRequestAllowed(req) {
   const headers = req?.headers || {};
   const fetchSite = String(headers['sec-fetch-site'] || headers['Sec-Fetch-Site'] || '').toLowerCase();
@@ -19,6 +20,7 @@ function browserRequestAllowed(req) {
 }
 
 module.exports = async function handler(req, res) {
+  if (!(await protectAiRequest(req, res, 'preschool-image'))) return;
   const accountId = process.env.CLOUDFLARE_ACCOUNT_ID;
   const token = process.env.CLOUDFLARE_AI_TOKEN;
   const model = '@cf/black-forest-labs/flux-1-schnell';

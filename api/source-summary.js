@@ -1,3 +1,4 @@
+const { protectAiRequest } = require('../ai-request-security');
 function browserRequestAllowed(req) {
   const headers = req?.headers || {};
   const fetchSite = String(headers['sec-fetch-site'] || headers['Sec-Fetch-Site'] || '').toLowerCase();
@@ -23,6 +24,7 @@ const { VERSION: COMPLETE_SOURCE_VERSION } = require('../schoolbook-section');
 const { createKnowledgeMapLesson, VERSION: AUDIO_VERSION } = require('../whole-section-audio-knowledge');
 
 module.exports = async function handler(req, res) {
+  if (!(await protectAiRequest(req, res, 'source-summary'))) return;
   if (req.method !== 'POST') {
     res.setHeader('Allow', 'POST');
     return res.status(405).json({ error: 'method_not_allowed', message: 'Method not allowed.' });

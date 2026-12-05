@@ -346,6 +346,7 @@
     "study-runtime-cache.js",
     "teacher-web-evidence.js",
     "whole-section-audio-knowledge.js",
-    "whole-section-audio.js"
+    "whole-section-audio.js",
+    "ai-request-security.js"
   ]
 }

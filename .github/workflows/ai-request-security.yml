@@ -1,0 +1,24 @@
+name: AI request security
+on:
+  pull_request:
+    paths:
+      - 'ai-request-security.js'
+      - 'api/**'
+      - 'tests/ai-request-security.test.cjs'
+      - '.github/workflows/ai-request-security.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check ai-request-security.js
+      - run: node --test tests/ai-request-security.test.cjs
+      - run: |
+          for f in api/tutor-assistant.js api/teacher-assistant.js api/source-summary.js api/primary-ai-review.js api/check-ai-answer.js api/preschool-activity.js api/preschool-image.js; do node --check "$f" || exit 1; done
+      - run: node scripts/build-public-site.mjs --check

@@ -20,3 +20,8 @@ assert.doesNotMatch(home.slice(home.indexOf('function trustMarkup()'),home.index
 assert.match(fs.readFileSync('ai-scenarios.html','utf8'),/path-level link/);
 assert.match(fs.readFileSync('creation-missions.js','utf8'),/Partial EU–OECD AILit link/);
 });
+
+test('compact literacy layout keeps four accessible domains and 19 expandable competence targets',()=>{
+ for(const p of ['ai-literacy.html','en/ai-literacy.html']){const html=fs.readFileSync(p,'utf8');assert.equal((html.match(/<details class="domain domain-/g)||[]).length,4);assert.equal((html.match(/<details class="skill-detail">/g)||[]).length,19);assert.match(html,/src="\/ai-literacy-illustration\.svg"/);assert.match(html,/src="\/ai-literacy\.js"/);assert.doesNotMatch(html,/<details class="domain[^>]*\sopen(?:[\s>])/);}
+ assert.match(fs.readFileSync('ai-literacy.js','utf8'),/el\.tagName==='DETAILS'\)el\.open=true/);
+});

@@ -411,6 +411,7 @@
   <!-- html2pdf.js ΔΕΝ φορτώνεται εδώ πια: μπλόκαρε το render σε κάθε επίσκεψη
        παρόλο που χρησιμοποιείται μόνο όταν ο χρήστης πατήσει "Κατέβασε PDF".
        Τώρα φορτώνεται δυναμικά, on-demand, μέσα από το app.js (loadHtml2Pdf()). -->
+<script defer src="/ai-disclosure.js"></script>
 </head>
 <body>
   <div id="routeBootSkeleton" aria-hidden="true">
@@ -583,8 +584,8 @@
             <p data-i18n="heroHelpSub">Η AI Βοήθεια ξεκινά από τη δική σου προσπάθεια και σε καθοδηγεί με μία ερώτηση ή μικρή υπόδειξη τη φορά, χωρίς έτοιμη τελική απάντηση.</p>
             <p class="hero__ai-help-note" data-i18n="heroHelpNote">Η βασική πλατφόρμα παραμένει χωρίς λογαριασμό. Η τεχνική υλοποίηση της προαιρετικής AI Βοήθειας είναι διαθέσιμη με ένα κλικ.</p>
             <details class="hero__ai-tech-details" id="homeAiTechDetails">
-              <summary title="GPT-OSS 120B · Cloudflare Workers AI → Groq · Puter optional"><span data-i18n="heroAiTechSummary">ⓘ Ποιο AI χρησιμοποιείται;</span></summary>
-              <p><strong>GPT-OSS 120B</strong> μέσω Cloudflare Workers AI, με Groq ως εφεδρικό πάροχο. Το Puter είναι προαιρετική εναλλακτική. <a href="/ai-transparency.html" data-i18n="heroAiTechLink">Διαφάνεια AI →</a></p>
+              <summary title="AI configuration / Ρύθμιση AI"><span data-i18n="heroAiTechSummary">ⓘ Ποιο AI χρησιμοποιείται;</span></summary>
+              <p><span data-ai-provider-status>Έλεγχος ρύθμισης…</span> · <a href="/ai-transparency.html" data-i18n="heroAiTechLink">Διαφάνεια AI →</a></p>
             </details>
           </div>
           <div class="hero__ai-help-actions" aria-label="AI Βοήθεια ανά ηλικία">

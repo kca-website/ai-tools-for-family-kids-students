@@ -1031,10 +1031,18 @@ function toolNutritionHtml(tool, entry, greekSupport, a11y) {
     ["Review", reviewValue],
   ];
 
+  const risk = tool.independentSafety;
+  if (risk) {
+    rows.push([state.lang === "el" ? "Ανεξάρτητη ασφάλεια" : "Independent safety", (state.lang === "el" ? "Μη αποδεκτός κίνδυνος" : "Unacceptable risk") + " · " + risk.scope + " · " + risk.date]);
+    rows.push([state.lang === "el" ? "Σύσταση χρήσης" : "Usage recommendation", state.lang === "el" ? risk.policyEl : risk.policyEn]);
+  } else {
+    rows.push([state.lang === "el" ? "Ανεξάρτητη ασφάλεια" : "Independent safety", state.lang === "el" ? "Δεν έχει καταχωριστεί ανεξάρτητη αξιολόγηση — όχι ένδειξη ασφάλειας" : "No independent assessment recorded — not a safety endorsement"]);
+  }
   return `<details class="tool-card__nutrition">
     <summary>${state.lang === "el" ? "▸ Στοιχεία εργαλείου" : "▸ Tool facts"}</summary>
     <div class="tool-card__nutrition-body">
       ${rows.map(([key,value]) => `<div class="tool-card__nutrition-row"><span class="tool-card__nutrition-key">${escapeHtml(key)}</span><span class="tool-card__nutrition-value">${escapeHtml(value)}</span></div>`).join("")}
+      ${risk ? `<p><a href="${escapeAttr(risk.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(risk.evaluator)} · ${escapeHtml(risk.date)}</a></p>` : ""}
       <p class="tool-card__nutrition-note">${state.lang === "el"
         ? "Συνοπτική ετικέτα από τα επαληθευμένα στοιχεία του οδηγού· δεν αποτελεί πλήρη έλεγχο απορρήτου ή προσβασιμότητας."
         : "Compact label from the guide's verified data; it is not a full privacy or accessibility audit."}</p>
@@ -1052,13 +1060,14 @@ function renderToolGrid(pathTools, targetElement) {
 
   pathTools.forEach((entry) => {
     const tool = TOOLS[entry.toolId];
-    if (!tool) return;
+    if (!tool || !isToolAgeAppropriate(tool)) return;
 
     const category = CATEGORIES.find((c) => c.id === tool.category);
     const categoryLabel = category ? (state.lang === "el" ? category.labelEl : category.labelEn) : "";
-    const useCase = state.lang === "el" ? entry.useCaseEl : entry.useCaseEn;
-    const howTo = state.lang === "el" ? entry.howToEl : entry.howToEn;
-    const caution = state.lang === "el" ? entry.cautionEl : entry.cautionEn;
+    const adultPrep = tool.minorRecommendation === "adult_preparation_only";
+    const useCase = adultPrep ? (state.lang === "el" ? "Προετοιμασία υλικού μόνο από ενήλικα" : "Adult preparation only") : (state.lang === "el" ? entry.useCaseEl : entry.useCaseEn);
+    const howTo = adultPrep ? (state.lang === "el" ? tool.independentSafety.policyEl : tool.independentSafety.policyEn) : (state.lang === "el" ? entry.howToEl : entry.howToEn);
+    const caution = adultPrep ? (state.lang === "el" ? "Μη αποδεκτός κίνδυνος (ανεξάρτητη αξιολόγηση: " + tool.independentSafety.date + ")" : "Unacceptable risk (independent assessment: " + tool.independentSafety.date + ")") : (state.lang === "el" ? entry.cautionEl : entry.cautionEn);
 
     // Δημιουργία logo HTML
     // Χρησιμοποιούμε favicon από το domain του εργαλείου (Google favicon service).
@@ -1519,6 +1528,7 @@ function renderToolGrid(pathTools, targetElement) {
   function isToolAgeAppropriate(tool) {
     if (!tool) return false;
     if (state.currentRole === "guardian") return true;
+    if (tool.minorRecommendation === "adult_preparation_only") return false;
     const effectiveAge = Number.isFinite(state.currentStudentAge)
       ? state.currentStudentAge
       : defaultStudentAge(state.currentZone);
@@ -1918,9 +1928,7 @@ function renderToolGrid(pathTools, targetElement) {
           if (!tool || !isToolAgeAppropriate(tool)) return;
           const isAdultOnlyHere =
             state.currentRole === "guardian" &&
-            zoneMax !== undefined &&
-            tool.minAge !== undefined &&
-            tool.minAge > zoneMax;
+            (tool.minorRecommendation === "adult_preparation_only" || (zoneMax !== undefined && tool.minAge !== undefined && tool.minAge > zoneMax));
           if (isAdultOnlyHere) adultOnlyTools.push({ tool, toolId });
           else regularTools.push({ tool, toolId });
         });
@@ -2399,9 +2407,7 @@ function renderToolGrid(pathTools, targetElement) {
       if (!tool || !isToolAgeAppropriate(tool)) return { tool: null, adultOnly: false };
       const adultOnly =
         state.currentRole === "guardian" &&
-        zoneMax !== undefined &&
-        tool.minAge !== undefined &&
-        tool.minAge > zoneMax;
+        (tool.minorRecommendation === "adult_preparation_only" || (zoneMax !== undefined && tool.minAge !== undefined && tool.minAge > zoneMax));
       return { tool, adultOnly };
     }
 
@@ -2685,7 +2691,7 @@ function renderToolGrid(pathTools, targetElement) {
     let skillTags = gaps.map(g => isGreek ? g.skillTagEl : g.skillTagEn);
     let positiveMessages = gaps.map(g => isGreek ? g.positiveMessageEl : g.positiveMessageEn);
     let toolNames = [...new Set(gaps.map(g => {
-      const toolId = g.recommendedToolIds?.[0];
+      const toolId = g.recommendedToolIds?.find(id => TOOLS[id] && TOOLS[id].minorRecommendation !== "adult_preparation_only" && isToolAgeAppropriate(TOOLS[id]));
       return toolId ? TOOLS[toolId]?.name : '';
     }).filter(Boolean))];
 

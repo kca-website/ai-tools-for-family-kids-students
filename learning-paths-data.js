@@ -13,11 +13,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Σύγκριση κλασμάτων» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Comparing fractions\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Σύγκριση κλασμάτων». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Comparing fractions\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -36,11 +36,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Πρόσθεση κλασμάτων» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Adding fractions\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Πρόσθεση κλασμάτων». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Adding fractions\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -59,11 +59,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Σύγκριση δεκαδικών» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Comparing decimals\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Σύγκριση δεκαδικών». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Comparing decimals\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -89,11 +89,11 @@ const LEARNING_PATHS = {
       "toolId": "photomath"
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Διαίρεση με υπόλοιπο» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Division with remainder\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Διαίρεση με υπόλοιπο». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Division with remainder\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "percent.as_fraction": [
@@ -105,11 +105,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Ποσοστά» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Percentages\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Ποσοστά». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Percentages\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -128,11 +128,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Εμβαδόν και περίμετρος» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Area and perimeter\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Εμβαδόν και περίμετρος». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Area and perimeter\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -151,11 +151,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Αθήνα vs Σπάρτη» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Athens vs Sparta\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Αθήνα vs Σπάρτη». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Athens vs Sparta\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Ξαναγράψε τι θυμάσαι",
@@ -174,11 +174,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Βυζαντινή Αυτοκρατορία» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Byzantine Empire\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Βυζαντινή Αυτοκρατορία». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Byzantine Empire\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Ξαναγράψε τι θυμάσαι",
@@ -197,11 +197,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Άνοιξε το ChatGPT, δείξε του τις προτάσεις σου και ρώτα: «Έχω λάθος στο “Συμφωνία υποκειμένου-ρήματος”; Εξήγησέ μου γιατί, μη μου τις διορθώσεις απλώς.»",
-      "descriptionEn": "Open ChatGPT, show it your sentences, and ask: \"Do I have this wrong on 'Subject-verb agreement'? Explain why, don't just correct them for me.\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Έχω λάθος στο “Συμφωνία υποκειμένου-ρήματος”; Εξήγησέ μου γιατί, μη μου τις διορθώσεις απλώς.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Do I have this wrong on 'Subject-verb agreement'? Explain why, don't just correct them for me.\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Ξαναγράψε τις προτάσεις σου",
@@ -220,11 +220,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Άνοιξε το ChatGPT, δείξε του τις προτάσεις σου και ρώτα: «Έχω λάθος στο “Χρήση κομμάτων”; Εξήγησέ μου γιατί, μη μου τις διορθώσεις απλώς.»",
-      "descriptionEn": "Open ChatGPT, show it your sentences, and ask: \"Do I have this wrong on 'Comma usage'? Explain why, don't just correct them for me.\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Έχω λάθος στο “Χρήση κομμάτων”; Εξήγησέ μου γιατί, μη μου τις διορθώσεις απλώς.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Do I have this wrong on 'Comma usage'? Explain why, don't just correct them for me.\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Ξαναγράψε τις προτάσεις σου",
@@ -243,12 +243,12 @@ const LEARNING_PATHS = {
     "toolId": null
   },
   {
-    "titleEl": "Έλεγξε με την AI Βοήθεια",
-    "titleEn": "Check with AI Help",
-    "descriptionEl": "Άνοιξε την AI Βοήθεια στην αντίστοιχη επίσημη ενότητα του σχολικού βιβλίου και εξήγησε τι κατάλαβες για «Μέση ταχύτητα». Ζήτησε υπόδειξη ή ερώτηση ελέγχου, όχι έτοιμη λύση.",
-    "descriptionEn": "Open AI Help on the matching official textbook section and explain what you understood about \"Μέση ταχύτητα\". Ask for a hint or checking question, not a ready-made answer.",
-    "toolId": "chatgpt"
-  },
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Μέση ταχύτητα». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Μέση ταχύτητα\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
+    },
   {
     "titleEl": "Δείξε ότι το κατάλαβες",
     "titleEn": "Prove you've got it",
@@ -266,12 +266,12 @@ const LEARNING_PATHS = {
     "toolId": null
   },
   {
-    "titleEl": "Έλεγξε με την AI Βοήθεια",
-    "titleEn": "Check with AI Help",
-    "descriptionEl": "Άνοιξε την AI Βοήθεια στην αντίστοιχη επίσημη ενότητα του σχολικού βιβλίου και εξήγησε τι κατάλαβες για «Πίεση, δύναμη και επιφάνεια». Ζήτησε υπόδειξη ή ερώτηση ελέγχου, όχι έτοιμη λύση.",
-    "descriptionEn": "Open AI Help on the matching official textbook section and explain what you understood about \"Πίεση, δύναμη και επιφάνεια\". Ask for a hint or checking question, not a ready-made answer.",
-    "toolId": "chatgpt"
-  },
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Πίεση, δύναμη και επιφάνεια». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Πίεση, δύναμη και επιφάνεια\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
+    },
   {
     "titleEl": "Δείξε ότι το κατάλαβες",
     "titleEn": "Prove you've got it",
@@ -289,12 +289,12 @@ const LEARNING_PATHS = {
     "toolId": null
   },
   {
-    "titleEl": "Έλεγξε με την AI Βοήθεια",
-    "titleEn": "Check with AI Help",
-    "descriptionEl": "Άνοιξε την AI Βοήθεια στην αντίστοιχη επίσημη ενότητα του σχολικού βιβλίου και εξήγησε τι κατάλαβες για «Δύναμη και μεταβολή της ταχύτητας». Ζήτησε υπόδειξη ή ερώτηση ελέγχου, όχι έτοιμη λύση.",
-    "descriptionEn": "Open AI Help on the matching official textbook section and explain what you understood about \"Δύναμη και μεταβολή της ταχύτητας\". Ask for a hint or checking question, not a ready-made answer.",
-    "toolId": "chatgpt"
-  },
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δύναμη και μεταβολή της ταχύτητας». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Δύναμη και μεταβολή της ταχύτητας\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
+    },
   {
     "titleEl": "Δείξε ότι το κατάλαβες",
     "titleEn": "Prove you've got it",
@@ -312,11 +312,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Τόπος Αρχαίων Ολυμπιακών» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Ancient Olympics location\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Τόπος Αρχαίων Ολυμπιακών». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Ancient Olympics location\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Ξαναγράψε τι θυμάσαι",
@@ -335,11 +335,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Αρχαίοι Φιλόσοφοι» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Ancient philosophers\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Αρχαίοι Φιλόσοφοι». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Ancient philosophers\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Ξαναγράψε τι θυμάσαι",
@@ -358,12 +358,12 @@ const LEARNING_PATHS = {
     "toolId": null
   },
   {
-    "titleEl": "Έλεγξε με την AI Βοήθεια",
-    "titleEn": "Check with AI Help",
-    "descriptionEl": "Άνοιξε την AI Βοήθεια στην αντίστοιχη επίσημη ενότητα του σχολικού βιβλίου και εξήγησε τι κατάλαβες για «Πυκνότητα και μάζα». Ζήτησε υπόδειξη ή ερώτηση ελέγχου, όχι έτοιμη λύση.",
-    "descriptionEn": "Open AI Help on the matching official textbook section and explain what you understood about \"Πυκνότητα και μάζα\". Ask for a hint or checking question, not a ready-made answer.",
-    "toolId": "chatgpt"
-  },
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Πυκνότητα και μάζα». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Πυκνότητα και μάζα\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
+    },
   {
     "titleEl": "Δείξε ότι το κατάλαβες",
     "titleEn": "Prove you've got it",
@@ -381,11 +381,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Ομόηχες λέξεις» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Homophones\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Ομόηχες λέξεις». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Homophones\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Ξαναγράψε τις προτάσεις σου",
@@ -404,11 +404,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα ««Ό,τι» και «ότι»» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"'Ó,ti' vs 'óti'\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα ««Ό,τι». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"'Ó,ti' vs 'óti'\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Ξαναγράψε τις προτάσεις σου",
@@ -427,11 +427,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Τελικό -ν» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Final -n rule\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Τελικό -ν». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Final -n rule\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Ξαναγράψε τις προτάσεις σου",
@@ -450,11 +450,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Κατάληξη ρήματος -ει» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Verb ending -ei\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Κατάληξη ρήματος -ει». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Verb ending -ei\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Ξαναγράψε τις προτάσεις σου",
@@ -473,11 +473,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Θέμα λέξης» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Word stem spelling\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Θέμα λέξης». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Word stem spelling\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Ξαναγράψε τις προτάσεις σου",
@@ -496,11 +496,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Αιτία των εποχών» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Cause of the seasons\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Αιτία των εποχών». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Cause of the seasons\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Εξήγησέ το σε κάποιον",
@@ -519,11 +519,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Αιτία μέρας/νύχτας» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Cause of day/night\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Αιτία μέρας/νύχτας». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Cause of day/night\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Εξήγησέ το σε κάποιον",
@@ -542,11 +542,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Διατήρηση ύλης» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Conservation of matter\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Διατήρηση ύλης». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Conservation of matter\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Εξήγησέ το σε κάποιον",
@@ -588,11 +588,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Φως του φεγγαριού» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Moonlight\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Φως του φεγγαριού». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Moonlight\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Εξήγησέ το σε κάποιον",
@@ -818,11 +818,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Ρώτα το ChatGPT: «Ποιες ιστορικές πηγές στηρίζουν ή αναιρούν αυτό που θυμάμαι για “Έναρξη της Επανάστασης”;» Ζήτησέ του να σου εξηγήσει, όχι απλώς να σου δώσει την απάντηση.",
-      "descriptionEn": "Ask ChatGPT: \"What historical sources support or challenge what I remember about 'Start of the Revolution'?\" Ask it to walk you through the reasoning, not just hand you the answer.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Ποιες ιστορικές πηγές στηρίζουν ή αναιρούν αυτό που θυμάμαι για “Έναρξη της Επανάστασης”;». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"What historical sources support or challenge what I remember about 'Start of the Revolution'?\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Ξαναγράψε τι θυμάσαι",
@@ -841,11 +841,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Ρώτα το ChatGPT: «Ποιες ιστορικές πηγές στηρίζουν ή αναιρούν αυτό που θυμάμαι για “Ενότητα κατά την Επανάσταση”;» Ζήτησέ του να σου εξηγήσει, όχι απλώς να σου δώσει την απάντηση.",
-      "descriptionEn": "Ask ChatGPT: \"What historical sources support or challenge what I remember about 'Unity during the Revolution'?\" Ask it to walk you through the reasoning, not just hand you the answer.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Ποιες ιστορικές πηγές στηρίζουν ή αναιρούν αυτό που θυμάμαι για “Ενότητα κατά την Επανάσταση”;». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"What historical sources support or challenge what I remember about 'Unity during the Revolution'?\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Ξαναγράψε τι θυμάσαι",
@@ -864,11 +864,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Ρώτα το ChatGPT: «Ποιες ιστορικές πηγές στηρίζουν ή αναιρούν αυτό που θυμάμαι για “Ίδρυση Φιλικής Εταιρείας”;» Ζήτησέ του να σου εξηγήσει, όχι απλώς να σου δώσει την απάντηση.",
-      "descriptionEn": "Ask ChatGPT: \"What historical sources support or challenge what I remember about 'Founding of the Filiki Etaireia'?\" Ask it to walk you through the reasoning, not just hand you the answer.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Ποιες ιστορικές πηγές στηρίζουν ή αναιρούν αυτό που θυμάμαι για “Ίδρυση Φιλικής Εταιρείας”;». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"What historical sources support or challenge what I remember about 'Founding of the Filiki Etaireia'?\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Ξαναγράψε τι θυμάσαι",
@@ -887,11 +887,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Ρώτα το ChatGPT: «Ποιες ιστορικές πηγές στηρίζουν ή αναιρούν αυτό που θυμάμαι για “Εκπαίδευση επί Τουρκοκρατίας”;» Ζήτησέ του να σου εξηγήσει, όχι απλώς να σου δώσει την απάντηση.",
-      "descriptionEn": "Ask ChatGPT: \"What historical sources support or challenge what I remember about 'Education under Ottoman rule'?\" Ask it to walk you through the reasoning, not just hand you the answer.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Ποιες ιστορικές πηγές στηρίζουν ή αναιρούν αυτό που θυμάμαι για “Εκπαίδευση επί Τουρκοκρατίας”;». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"What historical sources support or challenge what I remember about 'Education under Ottoman rule'?\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Ξαναγράψε τι θυμάσαι",
@@ -917,11 +917,11 @@ const LEARNING_PATHS = {
       "toolId": "gemini"
     },
     {
-      "titleEl": "Ξαναγράψε τις προτάσεις σου",
-      "titleEn": "Rewrite your sentences",
-      "descriptionEl": "Ξαναγράψε τις προτάσεις του πρώτου βήματος σωστές, και φτιάξε μία ακόμα καινούρια πρόταση για «Present Perfect vs Past Simple» μόνος/η, χωρίς εργαλείο.",
-      "descriptionEn": "Rewrite the sentences from step one correctly, then write one brand-new sentence for \"Present Perfect vs Past Simple\" on your own, without any tool.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Present Perfect vs Past Simple». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Present Perfect vs Past Simple\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "efl-gym.second-conditional-would": [
@@ -940,11 +940,11 @@ const LEARNING_PATHS = {
       "toolId": "gemini"
     },
     {
-      "titleEl": "Ξαναγράψε τις προτάσεις σου",
-      "titleEn": "Rewrite your sentences",
-      "descriptionEl": "Ξαναγράψε τις προτάσεις του πρώτου βήματος σωστές, και φτιάξε μία ακόμα καινούρια πρόταση για «Δεύτερος Υποθετικός» μόνος/η, χωρίς εργαλείο.",
-      "descriptionEn": "Rewrite the sentences from step one correctly, then write one brand-new sentence for \"Second Conditional\" on your own, without any tool.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δεύτερος Υποθετικός». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Second Conditional\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "efl-gym.preposition-interference": [
@@ -963,11 +963,11 @@ const LEARNING_PATHS = {
       "toolId": "gemini"
     },
     {
-      "titleEl": "Ξαναγράψε τις προτάσεις σου",
-      "titleEn": "Rewrite your sentences",
-      "descriptionEl": "Ξαναγράψε τις προτάσεις του πρώτου βήματος σωστές, και φτιάξε μία ακόμα καινούρια πρόταση για «Προθέσεις» μόνος/η, χωρίς εργαλείο.",
-      "descriptionEn": "Rewrite the sentences from step one correctly, then write one brand-new sentence for \"Prepositions\" on your own, without any tool.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Προθέσεις». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Prepositions\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "efl-gym.uncountable-nouns": [
@@ -986,11 +986,11 @@ const LEARNING_PATHS = {
       "toolId": "gemini"
     },
     {
-      "titleEl": "Ξαναγράψε τις προτάσεις σου",
-      "titleEn": "Rewrite your sentences",
-      "descriptionEl": "Ξαναγράψε τις προτάσεις του πρώτου βήματος σωστές, και φτιάξε μία ακόμα καινούρια πρόταση για «Μη μετρήσιμα ουσιαστικά» μόνος/η, χωρίς εργαλείο.",
-      "descriptionEn": "Rewrite the sentences from step one correctly, then write one brand-new sentence for \"Uncountable nouns\" on your own, without any tool.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Μη μετρήσιμα ουσιαστικά». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Uncountable nouns\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "ekthesi.unsupported-argument": [
@@ -1002,11 +1002,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Άνοιξε το ChatGPT, δείξε του τις προτάσεις σου και ρώτα: «Έχω λάθος στο “Τεκμηρίωση επιχειρήματος”; Εξήγησέ μου γιατί, μη μου τις διορθώσεις απλώς.»",
-      "descriptionEn": "Open ChatGPT, show it your sentences, and ask: \"Do I have this wrong on 'Argument evidence'? Explain why, don't just correct them for me.\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Έχω λάθος στο “Τεκμηρίωση επιχειρήματος”; Εξήγησέ μου γιατί, μη μου τις διορθώσεις απλώς.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Do I have this wrong on 'Argument evidence'? Explain why, don't just correct them for me.\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Ξαναγράψε τις προτάσεις σου",
@@ -1025,11 +1025,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Άνοιξε το ChatGPT, δείξε του τις προτάσεις σου και ρώτα: «Έχω λάθος στο “Κειμενικά είδη”; Εξήγησέ μου γιατί, μη μου τις διορθώσεις απλώς.»",
-      "descriptionEn": "Open ChatGPT, show it your sentences, and ask: \"Do I have this wrong on 'Text types'? Explain why, don't just correct them for me.\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Έχω λάθος στο “Κειμενικά είδη”; Εξήγησέ μου γιατί, μη μου τις διορθώσεις απλώς.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Do I have this wrong on 'Text types'? Explain why, don't just correct them for me.\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Ξαναγράψε τις προτάσεις σου",
@@ -1048,11 +1048,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Άνοιξε το ChatGPT, δείξε του τις προτάσεις σου και ρώτα: «Έχω λάθος στο “Επίσημο ύφος”; Εξήγησέ μου γιατί, μη μου τις διορθώσεις απλώς.»",
-      "descriptionEn": "Open ChatGPT, show it your sentences, and ask: \"Do I have this wrong on 'Formal register'? Explain why, don't just correct them for me.\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Έχω λάθος στο “Επίσημο ύφος”; Εξήγησέ μου γιατί, μη μου τις διορθώσεις απλώς.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Do I have this wrong on 'Formal register'? Explain why, don't just correct them for me.\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Ξαναγράψε τις προτάσεις σου",
@@ -1071,11 +1071,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Άνοιξε το ChatGPT, δείξε του τις προτάσεις σου και ρώτα: «Έχω λάθος στο “Δομή κειμένου”; Εξήγησέ μου γιατί, μη μου τις διορθώσεις απλώς.»",
-      "descriptionEn": "Open ChatGPT, show it your sentences, and ask: \"Do I have this wrong on 'Text structure'? Explain why, don't just correct them for me.\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Έχω λάθος στο “Δομή κειμένου”; Εξήγησέ μου γιατί, μη μου τις διορθώσεις απλώς.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Do I have this wrong on 'Text structure'? Explain why, don't just correct them for me.\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Ξαναγράψε τις προτάσεις σου",
@@ -1094,11 +1094,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Άνοιξε το ChatGPT, δείξε του τις προτάσεις σου και ρώτα: «Έχω λάθος στο “Περίληψη”; Εξήγησέ μου γιατί, μη μου τις διορθώσεις απλώς.»",
-      "descriptionEn": "Open ChatGPT, show it your sentences, and ask: \"Do I have this wrong on 'Summarizing'? Explain why, don't just correct them for me.\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Έχω λάθος στο “Περίληψη”; Εξήγησέ μου γιατί, μη μου τις διορθώσεις απλώς.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Do I have this wrong on 'Summarizing'? Explain why, don't just correct them for me.\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Ξαναγράψε τις προτάσεις σου",
@@ -1124,11 +1124,11 @@ const LEARNING_PATHS = {
       "toolId": "wolfram-alpha"
     },
     {
-      "titleEl": "Δείξε ότι το κατάλαβες",
-      "titleEn": "Prove you've got it",
-      "descriptionEl": "Φτιάξε μόνος/η μια νέα άσκηση για «Έννοια συνάρτησης» και λύσε την χωρίς βοήθεια. Αν θες, έλεγξε τη λύση σου με ChatGPT.",
-      "descriptionEn": "Make up a brand-new exercise on \"Function concept\" and solve it without help. If you want, check your solution with ChatGPT.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Έννοια συνάρτησης». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Function concept\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "functions.quadratic-always-two-roots": [
@@ -1147,11 +1147,11 @@ const LEARNING_PATHS = {
       "toolId": "wolfram-alpha"
     },
     {
-      "titleEl": "Δείξε ότι το κατάλαβες",
-      "titleEn": "Prove you've got it",
-      "descriptionEl": "Φτιάξε μόνος/η μια νέα άσκηση για «Δευτεροβάθμια εξίσωση» και λύσε την χωρίς βοήθεια. Αν θες, έλεγξε τη λύση σου με ChatGPT.",
-      "descriptionEn": "Make up a brand-new exercise on \"Quadratic equations\" and solve it without help. If you want, check your solution with ChatGPT.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δευτεροβάθμια εξίσωση». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Quadratic equations\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "functions.sqrt-drops-absolute-value": [
@@ -1170,11 +1170,11 @@ const LEARNING_PATHS = {
       "toolId": "wolfram-alpha"
     },
     {
-      "titleEl": "Δείξε ότι το κατάλαβες",
-      "titleEn": "Prove you've got it",
-      "descriptionEl": "Φτιάξε μόνος/η μια νέα άσκηση για «Τετραγωνική ρίζα & απόλυτη τιμή» και λύσε την χωρίς βοήθεια. Αν θες, έλεγξε τη λύση σου με ChatGPT.",
-      "descriptionEn": "Make up a brand-new exercise on \"Square roots & absolute value\" and solve it without help. If you want, check your solution with ChatGPT.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Τετραγωνική ρίζα & απόλυτη τιμή». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Square roots & absolute value\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "functions.vertex-value-confusion": [
@@ -1193,11 +1193,11 @@ const LEARNING_PATHS = {
       "toolId": "wolfram-alpha"
     },
     {
-      "titleEl": "Δείξε ότι το κατάλαβες",
-      "titleEn": "Prove you've got it",
-      "descriptionEl": "Φτιάξε μόνος/η μια νέα άσκηση για «Μέγιστο/ελάχιστο συνάρτησης» και λύσε την χωρίς βοήθεια. Αν θες, έλεγξε τη λύση σου με ChatGPT.",
-      "descriptionEn": "Make up a brand-new exercise on \"Function max/min\" and solve it without help. If you want, check your solution with ChatGPT.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Μέγιστο/ελάχιστο συνάρτησης». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Function max/min\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "functions.inequality-no-sign-flip": [
@@ -1216,11 +1216,11 @@ const LEARNING_PATHS = {
       "toolId": "wolfram-alpha"
     },
     {
-      "titleEl": "Δείξε ότι το κατάλαβες",
-      "titleEn": "Prove you've got it",
-      "descriptionEl": "Φτιάξε μόνος/η μια νέα άσκηση για «Ανισώσεις» και λύσε την χωρίς βοήθεια. Αν θες, έλεγξε τη λύση σου με ChatGPT.",
-      "descriptionEn": "Make up a brand-new exercise on \"Inequalities\" and solve it without help. If you want, check your solution with ChatGPT.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Ανισώσεις». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Inequalities\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "physics-lyk.motion-implies-force": [
@@ -1347,11 +1347,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Ρώτα το ChatGPT: «Ποιες ιστορικές πηγές στηρίζουν ή αναιρούν αυτό που θυμάμαι για “Εκπαίδευση επί Τουρκοκρατίας”;» Ζήτησέ του να σου εξηγήσει, όχι απλώς να σου δώσει την απάντηση.",
-      "descriptionEn": "Ask ChatGPT: \"What historical sources support or challenge what I remember about 'Education under Ottoman rule'?\" Ask it to walk you through the reasoning, not just hand you the answer.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Ποιες ιστορικές πηγές στηρίζουν ή αναιρούν αυτό που θυμάμαι για “Εκπαίδευση επί Τουρκοκρατίας”;». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"What historical sources support or challenge what I remember about 'Education under Ottoman rule'?\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Ξαναγράψε τι θυμάσαι",
@@ -1370,11 +1370,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Ρώτα το ChatGPT: «Ποιες ιστορικές πηγές στηρίζουν ή αναιρούν αυτό που θυμάμαι για “Μικρασιατική Καταστροφή”;» Ζήτησέ του να σου εξηγήσει, όχι απλώς να σου δώσει την απάντηση.",
-      "descriptionEn": "Ask ChatGPT: \"What historical sources support or challenge what I remember about 'The Asia Minor Catastrophe'?\" Ask it to walk you through the reasoning, not just hand you the answer.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Ποιες ιστορικές πηγές στηρίζουν ή αναιρούν αυτό που θυμάμαι για “Μικρασιατική Καταστροφή”;». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"What historical sources support or challenge what I remember about 'The Asia Minor Catastrophe'?\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Ξαναγράψε τι θυμάσαι",
@@ -1393,11 +1393,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Ρώτα το ChatGPT: «Ποιες ιστορικές πηγές στηρίζουν ή αναιρούν αυτό που θυμάμαι για “Συνθήκη της Λωζάνης”;» Ζήτησέ του να σου εξηγήσει, όχι απλώς να σου δώσει την απάντηση.",
-      "descriptionEn": "Ask ChatGPT: \"What historical sources support or challenge what I remember about 'Treaty of Lausanne'?\" Ask it to walk you through the reasoning, not just hand you the answer.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Ποιες ιστορικές πηγές στηρίζουν ή αναιρούν αυτό που θυμάμαι για “Συνθήκη της Λωζάνης”;». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"What historical sources support or challenge what I remember about 'Treaty of Lausanne'?\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Ξαναγράψε τι θυμάσαι",
@@ -1416,11 +1416,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Ρώτα το ChatGPT: «Ποιες ιστορικές πηγές στηρίζουν ή αναιρούν αυτό που θυμάμαι για “Πληθυσμοί Μικράς Ασίας”;» Ζήτησέ του να σου εξηγήσει, όχι απλώς να σου δώσει την απάντηση.",
-      "descriptionEn": "Ask ChatGPT: \"What historical sources support or challenge what I remember about 'Asia Minor populations'?\" Ask it to walk you through the reasoning, not just hand you the answer.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Ποιες ιστορικές πηγές στηρίζουν ή αναιρούν αυτό που θυμάμαι για “Πληθυσμοί Μικράς Ασίας”;». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"What historical sources support or challenge what I remember about 'Asia Minor populations'?\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Ξαναγράψε τι θυμάσαι",
@@ -1554,11 +1554,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Διάταξη ρητών αριθμών» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Ordering rational numbers\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Διάταξη ρητών αριθμών». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Ordering rational numbers\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -1577,11 +1577,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Απόλυτη τιμή» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Absolute value\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Απόλυτη τιμή». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Absolute value\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -1600,11 +1600,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «ΜΚΔ vs ΕΚΠ» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"GCD vs LCM\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «ΜΚΔ vs ΕΚΠ». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"GCD vs LCM\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -1623,11 +1623,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Εισαγωγή σε αναλογίες» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Introduction to proportions\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Εισαγωγή σε αναλογίες». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Introduction to proportions\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -1692,11 +1692,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Εφαρμογή Πυθαγορείου θεωρήματος» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Applying the Pythagorean theorem\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Εφαρμογή Πυθαγορείου θεωρήματος». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Applying the Pythagorean theorem\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Έλεγξε με το Wolfram Alpha",
@@ -1715,11 +1715,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Βασική εξίσωση 1ου βαθμού» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Basic first-degree equation\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Βασική εξίσωση 1ου βαθμού». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Basic first-degree equation\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Έλεγξε με το Wolfram Alpha",
@@ -1738,11 +1738,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Μέρη του λόγου» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Parts of speech\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Μέρη του λόγου». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Parts of speech\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -1761,11 +1761,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Αναζήτησε τη διάκριση «αντικειμενική και υποκειμενική στάση στην αφήγηση» και σύγκρινε τα παραδείγματα με όσα σημείωσες, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Look up the distinction between objective and subjective stance in narration and compare the examples with your own notes, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «αντικειμενική και υποκειμενική στάση στην αφήγηση». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the relevant topic in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -1784,11 +1784,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Βασικό επιχειρηματολογικό κείμενο» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Basic argumentative writing\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Βασικό επιχειρηματολογικό κείμενο». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Basic argumentative writing\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -1807,11 +1807,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Έγκλιση ρήματος» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Verb mood\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Έγκλιση ρήματος». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Verb mood\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -1830,18 +1830,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Λειτουργία πρόλογου δοκιμίου» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Function of an essay introduction\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Λειτουργία πρόλογου δοκιμίου». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Function of an essay introduction\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Επικόλλησε τον πρόλογό σου στο ChatGPT και ρώτα: «Ο πρόλογός μου απλώς εισάγει το θέμα ή αναλύει ήδη πολύ; Πες μου γιατί, μη μου τον ξαναγράψεις.»",
-      "descriptionEn": "Paste your introduction into ChatGPT and ask: \"Does my intro just introduce the topic, or does it already analyze too much? Tell me why, don't rewrite it for me.\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Ο πρόλογός μου απλώς εισάγει το θέμα ή αναλύει ήδη πολύ; Πες μου γιατί, μη μου τον ξαναγράψεις.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Does my intro just introduce the topic, or does it already analyze too much? Tell me why, don't rewrite it for me.\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "glossa-b-gym.text-types-purpose": [
@@ -1853,18 +1853,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Σκοπός κειμενικού είδους» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Purpose of a text type\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Σκοπός κειμενικού είδους». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Purpose of a text type\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Γράψε δύο προτάσεις σε λάθος ύφος για ένα κειμενικό είδος (π.χ. πολύ επίσημο ύφος σε προσωπικό ημερολόγιο) και ρώτα το ChatGPT: «Ταιριάζει αυτό το ύφος σε αυτό το είδος κειμένου; Γιατί όχι;»",
-      "descriptionEn": "Write two sentences in the wrong style for a text type (e.g. very formal style in a personal diary) and ask ChatGPT: \"Does this style fit this text type? Why not?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Ταιριάζει αυτό το ύφος σε αυτό το είδος κειμένου; Γιατί όχι;». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Does this style fit this text type? Why not?\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "glossa-b-gym.argument-vs-evidence": [
@@ -1876,18 +1876,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Επιχείρημα vs Τεκμήριο» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Argument vs Evidence\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Επιχείρημα vs Τεκμήριο». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Argument vs Evidence\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Γράψε μόνος/η ένα επιχείρημα με ένα τεκμήριο πάνω σε θέμα της επιλογής σου, και ρώτα το ChatGPT: «Ποιο κομμάτι είναι το επιχείρημα και ποιο το τεκμήριο εδώ; Έγραψα σωστά και τα δύο;»",
-      "descriptionEn": "Write your own argument with one piece of evidence on a topic of your choice, and ask ChatGPT: \"Which part is the argument and which is the evidence here? Did I write both correctly?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Ποιο κομμάτι είναι το επιχείρημα και ποιο το τεκμήριο εδώ; Έγραψα σωστά και τα δύο;». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Which part is the argument and which is the evidence here? Did I write both correctly?\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "glossa-b-gym.summary-vs-opinion": [
@@ -1899,18 +1899,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Περίληψη vs Σχόλιο» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Summary vs Commentary\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Περίληψη vs Σχόλιο». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Summary vs Commentary\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Επικόλλησε την περίληψη και το σχόλιό σου στο ChatGPT και ρώτα: «Η περίληψή μου έχει μέσα προσωπική γνώμη κατά λάθος; Πες μου πού, μη μου την ξαναγράψεις.»",
-      "descriptionEn": "Paste your summary and your comment into ChatGPT and ask: \"Does my summary accidentally include personal opinion? Tell me where, don't rewrite it for me.\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Η περίληψή μου έχει μέσα προσωπική γνώμη κατά λάθος; Πες μου πού, μη μου την ξαναγράψεις.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Does my summary accidentally include personal opinion? Tell me where, don't rewrite it for me.\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "physics-g-gym.ohms-law": [
@@ -1922,11 +1922,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Άνοιξε το ChatGPT και πες: «Δυσκολεύομαι στο \"Νόμος του Ωμ\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.» Δούλεψε μαζί του 2 νέα παραδείγματα με αυτόν τον τρόπο.",
-      "descriptionEn": "Open ChatGPT and say: \"I'm struggling with 'Ohm's Law'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" Work through 2 new examples this way.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δυσκολεύομαι στο \"Νόμος του Ωμ\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"I'm struggling with 'Ohm's Law'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Έλεγξε με το Wolfram Alpha",
@@ -1945,11 +1945,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Άνοιξε το ChatGPT και πες: «Δυσκολεύομαι στο \"Τύπος ταχύτητας\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.» Δούλεψε μαζί του 2 νέα παραδείγματα με αυτόν τον τρόπο.",
-      "descriptionEn": "Open ChatGPT and say: \"I'm struggling with 'Speed formula'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" Work through 2 new examples this way.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δυσκολεύομαι στο \"Τύπος ταχύτητας\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"I'm struggling with 'Speed formula'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Έλεγξε με το Wolfram Alpha",
@@ -1968,11 +1968,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Άνοιξε το ChatGPT και πες: «Δυσκολεύομαι στο \"Μετατροπή ενέργειας\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.» Δούλεψε μαζί του 2 νέα παραδείγματα με αυτόν τον τρόπο.",
-      "descriptionEn": "Open ChatGPT and say: \"I'm struggling with 'Energy transformation'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" Work through 2 new examples this way.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δυσκολεύομαι στο \"Μετατροπή ενέργειας\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"I'm struggling with 'Energy transformation'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Έλεγξε με το Wolfram Alpha",
@@ -1991,12 +1991,12 @@ const LEARNING_PATHS = {
     "toolId": null
   },
   {
-    "titleEl": "Έλεγξε με καθοδήγηση",
-    "titleEn": "Check with guidance",
-    "descriptionEl": "Χρησιμοποίησε την AI Βοήθεια ή το ChatGPT και ζήτησε να σου δώσει τρία νέα μείγματα ένα-ένα, ώστε εσύ να τα χαρακτηρίσεις ομογενή ή ετερογενή και να εξηγήσεις γιατί.",
-    "descriptionEn": "Use AI Help or ChatGPT and ask for three new mixtures one at a time, so you classify each as homogeneous or heterogeneous and explain why.",
-    "toolId": "chatgpt"
-  },
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες το σχετικό θέμα στο σχολικό βιβλίο. Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the relevant topic in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
+    },
   {
     "titleEl": "Δείξε ότι το κατάλαβες",
     "titleEn": "Prove you've got it",
@@ -2014,12 +2014,12 @@ const LEARNING_PATHS = {
     "toolId": null
   },
   {
-    "titleEl": "Έλεγξε με καθοδήγηση",
-    "titleEn": "Check with guidance",
-    "descriptionEl": "Ζήτησε από την AI Βοήθεια να ελέγξει τη λογική σου χωρίς να δώσει αμέσως απάντηση: «Για 5% w/v σκέφτηκα 5 g σε 100 mL. Κάνε μου μία ερώτηση για να ελέγξω αν το κατάλαβα».",
-    "descriptionEn": "Ask AI Help to check your reasoning without giving the answer immediately: “For 5% w/v I thought 5 g in 100 mL. Ask me one question to check my understanding.”",
-    "toolId": "chatgpt"
-  },
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Για 5% w/v σκέφτηκα 5 g σε 100 mL. Κάνε μου μία ερώτηση για να ελέγξω αν το κατάλαβα». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the relevant topic in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
+    },
   {
     "titleEl": "Δείξε ότι το κατάλαβες",
     "titleEn": "Prove you've got it",
@@ -2037,12 +2037,12 @@ const LEARNING_PATHS = {
     "toolId": null
   },
   {
-    "titleEl": "Έλεγξε με καθοδήγηση",
-    "titleEn": "Check with guidance",
-    "descriptionEl": "Δώσε τις κατηγορίες σου στην AI Βοήθεια και ζήτησε να σε διορθώσει μόνο με ερώτηση, όχι με έτοιμη ταξινόμηση.",
-    "descriptionEn": "Give your classifications to AI Help and ask it to correct you only by asking a question, not by handing over the classification.",
-    "toolId": "chatgpt"
-  },
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες το σχετικό θέμα στο σχολικό βιβλίο. Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the relevant topic in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
+    },
   {
     "titleEl": "Δείξε ότι το κατάλαβες",
     "titleEn": "Prove you've got it",
@@ -2060,12 +2060,12 @@ const LEARNING_PATHS = {
     "toolId": null
   },
   {
-    "titleEl": "Έλεγξε με καθοδήγηση",
-    "titleEn": "Check with guidance",
-    "descriptionEl": "Ζήτησε από την AI Βοήθεια δύο απλές χημικές εξισώσεις από το επίπεδο της Β΄ Γυμνασίου και αναγνώρισε εσύ τα αντιδρώντα και τα προϊόντα πριν δεις έλεγχο.",
-    "descriptionEn": "Ask AI Help for two simple chemical equations at 8th-grade level and identify the reactants and products yourself before checking.",
-    "toolId": "chatgpt"
-  },
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες το σχετικό θέμα στο σχολικό βιβλίο. Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the relevant topic in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
+    },
   {
     "titleEl": "Δείξε ότι το κατάλαβες",
     "titleEn": "Prove you've got it",
@@ -2083,12 +2083,12 @@ const LEARNING_PATHS = {
     "toolId": null
   },
   {
-    "titleEl": "Έλεγξε με καθοδήγηση",
-    "titleEn": "Check with guidance",
-    "descriptionEl": "Ζήτησε από την AI Βοήθεια τρία παραδείγματα θέσης ένα-ένα και χαρακτήρισέ τα εσύ «σχετική» ή «γεωγραφική», εξηγώντας το κριτήριό σου.",
-    "descriptionEn": "Ask AI Help for three location examples one at a time and classify each as relative or geographic, explaining your criterion.",
-    "toolId": "chatgpt"
-  },
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «σχετική». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the relevant topic in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
+    },
   {
     "titleEl": "Δείξε ότι το κατάλαβες",
     "titleEn": "Prove you've got it",
@@ -2106,12 +2106,12 @@ const LEARNING_PATHS = {
     "toolId": null
   },
   {
-    "titleEl": "Έλεγξε με καθοδήγηση",
-    "titleEn": "Check with guidance",
-    "descriptionEl": "Πες στην AI Βοήθεια τη δική σου εξήγηση για τη σεισμικότητα της Ελλάδας και ζήτησε μόνο μία ερώτηση ελέγχου, όχι έτοιμη απάντηση.",
-    "descriptionEn": "Give AI Help your explanation for Greece's seismicity and ask for only one checking question, not a ready answer.",
-    "toolId": "chatgpt"
-  },
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες το σχετικό θέμα στο σχολικό βιβλίο. Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the relevant topic in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
+    },
   {
     "titleEl": "Δείξε ότι το κατάλαβες",
     "titleEn": "Prove you've got it",
@@ -2129,12 +2129,12 @@ const LEARNING_PATHS = {
     "toolId": null
   },
   {
-    "titleEl": "Έλεγξε με καθοδήγηση",
-    "titleEn": "Check with guidance",
-    "descriptionEl": "Ζήτησε από την AI Βοήθεια να σου δείξει έναν απλό νοητικό χάρτη των συνδέσεων της Μεσογείου και έλεγξε αν η δική σου ταξινόμηση ταιριάζει.",
-    "descriptionEn": "Ask AI Help for a simple mental map of Mediterranean connections and check whether your classification matches.",
-    "toolId": "chatgpt"
-  },
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες το σχετικό θέμα στο σχολικό βιβλίο. Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the relevant topic in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
+    },
   {
     "titleEl": "Δείξε ότι το κατάλαβες",
     "titleEn": "Prove you've got it",
@@ -2152,12 +2152,12 @@ const LEARNING_PATHS = {
     "toolId": null
   },
   {
-    "titleEl": "Έλεγξε με καθοδήγηση",
-    "titleEn": "Check with guidance",
-    "descriptionEl": "Ζήτησε από την AI Βοήθεια τρία νέα επαγγέλματα, ένα για κάθε τομέα, αλλά χωρίς να σου πει την κατηγορία. Κάνε εσύ την κατάταξη.",
-    "descriptionEn": "Ask AI Help for three new occupations, one from each sector, without revealing the category. Classify them yourself.",
-    "toolId": "chatgpt"
-  },
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες το σχετικό θέμα στο σχολικό βιβλίο. Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the relevant topic in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
+    },
   {
     "titleEl": "Δείξε ότι το κατάλαβες",
     "titleEn": "Prove you've got it",
@@ -2175,12 +2175,12 @@ const LEARNING_PATHS = {
     "toolId": null
   },
   {
-    "titleEl": "Δούλεψέ το με καθοδήγηση",
-    "titleEn": "Work through it with guidance",
-    "descriptionEl": "Δώσε στην AI Βοήθεια τη δική σου ερμηνεία και ζήτησε: «Κάνε μου μία ερώτηση που θα με αναγκάσει να τη στηρίξω με μία συγκεκριμένη εικόνα του κειμένου. Μη μου δώσεις έτοιμη ερμηνεία.»",
-    "descriptionEn": "Give AI Help your interpretation and ask: “Ask me one question that makes me support it with a specific image from the text. Do not give me a ready interpretation.”",
-    "toolId": "chatgpt"
-  },
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Κάνε μου μία ερώτηση που θα με αναγκάσει να τη στηρίξω με μία συγκεκριμένη εικόνα του κειμένου. Μη μου δώσεις έτοιμη ερμηνεία.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the relevant topic in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
+    },
   {
     "titleEl": "Δείξε ότι το κατάλαβες",
     "titleEn": "Prove you've got it",
@@ -2198,12 +2198,12 @@ const LEARNING_PATHS = {
     "toolId": null
   },
   {
-    "titleEl": "Δούλεψέ το με καθοδήγηση",
-    "titleEn": "Work through it with guidance",
-    "descriptionEl": "Ζήτησε από την AI Βοήθεια να σου κάνει μία-μία ερωτήσεις για τα χαρακτηριστικά της ημερολογιακής μορφής στο συγκεκριμένο απόσπασμα, χωρίς να σου δίνει την απάντηση.",
-    "descriptionEn": "Ask AI Help to quiz you one question at a time on the diary-form features of this specific excerpt, without giving you the answer.",
-    "toolId": "chatgpt"
-  },
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες το σχετικό θέμα στο σχολικό βιβλίο. Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the relevant topic in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
+    },
   {
     "titleEl": "Δείξε ότι το κατάλαβες",
     "titleEn": "Prove you've got it",
@@ -2221,12 +2221,12 @@ const LEARNING_PATHS = {
     "toolId": null
   },
   {
-    "titleEl": "Δούλεψέ το με καθοδήγηση",
-    "titleEn": "Work through it with guidance",
-    "descriptionEl": "Πες στην AI Βοήθεια τον δικό σου ορισμό για το «ημέρωμα» και ζήτησε μία ερώτηση ή ένα αντιπαράδειγμα που θα σε βοηθήσει να τον ελέγξεις, όχι έτοιμη απάντηση.",
-    "descriptionEn": "Tell AI Help your own definition of 'taming' and ask for one question or counterexample that helps you test it, not a ready answer.",
-    "toolId": "chatgpt"
-  },
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «ημέρωμα». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the relevant topic in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
+    },
   {
     "titleEl": "Δείξε ότι το κατάλαβες",
     "titleEn": "Prove you've got it",
@@ -2244,12 +2244,12 @@ const LEARNING_PATHS = {
     "toolId": null
   },
   {
-    "titleEl": "Δούλεψέ το με καθοδήγηση",
-    "titleEn": "Work through it with guidance",
-    "descriptionEl": "Ζήτησε από την AI Βοήθεια μία σωκρατική ερώτηση που να σε βοηθήσει να συνδέσεις το ιστορικό γεγονός των Θερμοπυλών με το συμβολικό νόημα του ποιήματος, χωρίς να σου πει το συμπέρασμα.",
-    "descriptionEn": "Ask AI Help for one Socratic question that helps you connect the historical Thermopylae event with the poem's symbolic meaning, without stating the conclusion.",
-    "toolId": "chatgpt"
-  },
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες το σχετικό θέμα στο σχολικό βιβλίο. Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the relevant topic in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
+    },
   {
     "titleEl": "Δείξε ότι το κατάλαβες",
     "titleEn": "Prove you've got it",
@@ -2267,11 +2267,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Άνοιξε το ChatGPT και πες: «Δυσκολεύομαι στο \"Στοιχείο vs Ένωση\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.» Δούλεψε μαζί του 2 νέα παραδείγματα με αυτόν τον τρόπο.",
-      "descriptionEn": "Open ChatGPT and say: \"I'm struggling with 'Element vs Compound'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" Work through 2 new examples this way.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δυσκολεύομαι στο \"Στοιχείο vs Ένωση\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"I'm struggling with 'Element vs Compound'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Έλεγξε με το Wolfram Alpha",
@@ -2290,11 +2290,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Άνοιξε το ChatGPT και πες: «Δυσκολεύομαι στο \"Μείγμα vs Ένωση\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.» Δούλεψε μαζί του 2 νέα παραδείγματα με αυτόν τον τρόπο.",
-      "descriptionEn": "Open ChatGPT and say: \"I'm struggling with 'Mixture vs Compound'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" Work through 2 new examples this way.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δυσκολεύομαι στο \"Μείγμα vs Ένωση\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"I'm struggling with 'Mixture vs Compound'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Έλεγξε με το Wolfram Alpha",
@@ -2313,11 +2313,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Άνοιξε το ChatGPT και πες: «Δυσκολεύομαι στο \"Δομή του ατόμου\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.» Δούλεψε μαζί του 2 νέα παραδείγματα με αυτόν τον τρόπο.",
-      "descriptionEn": "Open ChatGPT and say: \"I'm struggling with 'Structure of the atom'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" Work through 2 new examples this way.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δυσκολεύομαι στο \"Δομή του ατόμου\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"I'm struggling with 'Structure of the atom'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Έλεγξε με το Wolfram Alpha",
@@ -2336,11 +2336,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Πολιτισμοί Εποχής Χαλκού» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Bronze Age civilizations\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Πολιτισμοί Εποχής Χαλκού». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Bronze Age civilizations\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -2359,11 +2359,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Πορεία προς τη δημοκρατία» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Path toward democracy\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Πορεία προς τη δημοκρατία». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Path toward democracy\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -2382,11 +2382,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Πελοποννησιακός Πόλεμος» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Peloponnesian War\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Πελοποννησιακός Πόλεμος». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Peloponnesian War\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -2405,11 +2405,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Έργο Μεγάλου Αλεξάνδρου» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Alexander the Great's legacy\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Έργο Μεγάλου Αλεξάνδρου». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Alexander the Great's legacy\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -2428,18 +2428,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Ελληνιστικός πολιτισμός» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Hellenistic culture\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Ελληνιστικός πολιτισμός». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Hellenistic culture\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT τι κατάλαβες για \"Ελληνιστικός πολιτισμός\" και ρώτα: «Μου λείπει κάτι σημαντικό; Πες μου τι, μη μου το εξηγήσεις εσύ.»",
-      "descriptionEn": "Explain to ChatGPT what you understood about \"Hellenistic culture\" and ask: \"Am I missing something important? Tell me what, don't explain it for me.\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Μου λείπει κάτι σημαντικό; Πες μου τι, μη μου το εξηγήσεις εσύ.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Hellenistic culture\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "istoria-b-gym.rome-greece-conquest": [
@@ -2451,18 +2451,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Ρωμαϊκή κατάκτηση της Ελλάδας» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Roman conquest of Greece\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Ρωμαϊκή κατάκτηση της Ελλάδας». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Roman conquest of Greece\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT τι κατάλαβες για \"Ρωμαϊκή κατάκτηση της Ελλάδας\" και ρώτα: «Μου λείπει κάτι σημαντικό; Πες μου τι, μη μου το εξηγήσεις εσύ.»",
-      "descriptionEn": "Explain to ChatGPT what you understood about \"Roman conquest of Greece\" and ask: \"Am I missing something important? Tell me what, don't explain it for me.\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Μου λείπει κάτι σημαντικό; Πες μου τι, μη μου το εξηγήσεις εσύ.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Roman conquest of Greece\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "istoria-b-gym.byzantium-transition": [
@@ -2474,18 +2474,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Μετάβαση στο Βυζάντιο» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Transition to Byzantium\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Μετάβαση στο Βυζάντιο». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Transition to Byzantium\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT τι κατάλαβες για \"Μετάβαση στο Βυζάντιο\" και ρώτα: «Μου λείπει κάτι σημαντικό; Πες μου τι, μη μου το εξηγήσεις εσύ.»",
-      "descriptionEn": "Explain to ChatGPT what you understood about \"Transition to Byzantium\" and ask: \"Am I missing something important? Tell me what, don't explain it for me.\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Μου λείπει κάτι σημαντικό; Πες μου τι, μη μου το εξηγήσεις εσύ.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Transition to Byzantium\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "istoria-b-gym.medieval-feudalism": [
@@ -2497,18 +2497,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Φεουδαρχία στη Δυτική Ευρώπη» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Feudalism in Western Europe\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Φεουδαρχία στη Δυτική Ευρώπη». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Feudalism in Western Europe\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT τι κατάλαβες για \"Φεουδαρχία στη Δυτική Ευρώπη\" και ρώτα: «Μου λείπει κάτι σημαντικό; Πες μου τι, μη μου το εξηγήσεις εσύ.»",
-      "descriptionEn": "Explain to ChatGPT what you understood about \"Feudalism in Western Europe\" and ask: \"Am I missing something important? Tell me what, don't explain it for me.\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Μου λείπει κάτι σημαντικό; Πες μου τι, μη μου το εξηγήσεις εσύ.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Feudalism in Western Europe\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "efl-a-gym.present-cont-vs-simple": [
@@ -2612,11 +2612,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Άνοιξε το ChatGPT και πες: «Δυσκολεύομαι στο \"Εισαγωγή στον Present Perfect\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.» Δούλεψε μαζί του 2 νέα παραδείγματα με αυτόν τον τρόπο.",
-      "descriptionEn": "Open ChatGPT and say: \"I'm struggling with 'Introduction to Present Perfect'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" Work through 2 new examples this way.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δυσκολεύομαι στο \"Εισαγωγή στον Present Perfect\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"I'm struggling with 'Introduction to Present Perfect'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Έλεγξε με το Gemini",
@@ -2635,11 +2635,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Άνοιξε το ChatGPT και πες: «Δυσκολεύομαι στο \"Must vs Should\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.» Δούλεψε μαζί του 2 νέα παραδείγματα με αυτόν τον τρόπο.",
-      "descriptionEn": "Open ChatGPT and say: \"I'm struggling with 'Must vs Should'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" Work through 2 new examples this way.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δυσκολεύομαι στο \"Must vs Should\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"I'm struggling with 'Must vs Should'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Έλεγξε με το Gemini",
@@ -2658,11 +2658,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Άνοιξε το ChatGPT και πες: «Δυσκολεύομαι στο \"Εισαγωγή στην παθητική φωνή\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.» Δούλεψε μαζί του 2 νέα παραδείγματα με αυτόν τον τρόπο.",
-      "descriptionEn": "Open ChatGPT and say: \"I'm struggling with 'Introduction to the passive voice'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" Work through 2 new examples this way.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δυσκολεύομαι στο \"Εισαγωγή στην παθητική φωνή\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"I'm struggling with 'Introduction to the passive voice'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Έλεγξε με το Gemini",
@@ -2681,11 +2681,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Άνοιξε το ChatGPT και πες: «Δυσκολεύομαι στο \"Αναφορικές προτάσεις\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.» Δούλεψε μαζί του 2 νέα παραδείγματα με αυτόν τον τρόπο.",
-      "descriptionEn": "Open ChatGPT and say: \"I'm struggling with 'Relative clauses'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" Work through 2 new examples this way.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δυσκολεύομαι στο \"Αναφορικές προτάσεις\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"I'm struggling with 'Relative clauses'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Έλεγξε με το Gemini",
@@ -2704,11 +2704,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Φυτικό vs ζωικό κύτταρο» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Plant vs animal cell\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Φυτικό vs ζωικό κύτταρο». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Plant vs animal cell\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -2727,11 +2727,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Θρέψη μονοκύτταρων οργανισμών» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Nutrition in unicellular organisms\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Θρέψη μονοκύτταρων οργανισμών». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Nutrition in unicellular organisms\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -2750,11 +2750,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Προσαρμογές οργανισμών» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Adaptations of organisms\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Προσαρμογές οργανισμών». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Adaptations of organisms\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -2773,11 +2773,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Πέψη σε φυτά vs ζώα» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Digestion in plants vs animals\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Πέψη σε φυτά vs ζώα». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Digestion in plants vs animals\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -2796,11 +2796,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Λειτουργία κυτταρικής μεμβράνης» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Function of the cell membrane\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Λειτουργία κυτταρικής μεμβράνης». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Function of the cell membrane\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -2824,12 +2824,12 @@ const LEARNING_PATHS = {
     "toolId": null
   },
   {
-    "titleEl": "Έλεγξε με την AI Βοήθεια",
-    "titleEn": "Check with AI Help",
-    "descriptionEl": "Άνοιξε την AI Βοήθεια στην αντίστοιχη επίσημη ενότητα του σχολικού βιβλίου και εξήγησε τι κατάλαβες για «Μυοσκελετικό σύστημα». Ζήτησε υπόδειξη ή ερώτηση ελέγχου, όχι έτοιμη λύση.",
-    "descriptionEn": "Open AI Help on the matching official textbook section and explain what you understood about \"Μυοσκελετικό σύστημα\". Ask for a hint or checking question, not a ready-made answer.",
-    "toolId": "chatgpt"
-  },
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Μυοσκελετικό σύστημα». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Μυοσκελετικό σύστημα\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
+    },
   {
     "titleEl": "Δείξε ότι το κατάλαβες",
     "titleEn": "Prove you've got it",
@@ -2847,12 +2847,12 @@ const LEARNING_PATHS = {
     "toolId": null
   },
   {
-    "titleEl": "Έλεγξε με την AI Βοήθεια",
-    "titleEn": "Check with AI Help",
-    "descriptionEl": "Άνοιξε την AI Βοήθεια στην αντίστοιχη επίσημη ενότητα του σχολικού βιβλίου και εξήγησε τι κατάλαβες για «Αναπαραγωγή στα φυτά». Ζήτησε υπόδειξη ή ερώτηση ελέγχου, όχι έτοιμη λύση.",
-    "descriptionEn": "Open AI Help on the matching official textbook section and explain what you understood about \"Αναπαραγωγή στα φυτά\". Ask for a hint or checking question, not a ready-made answer.",
-    "toolId": "chatgpt"
-  },
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Αναπαραγωγή στα φυτά». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Αναπαραγωγή στα φυτά\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
+    },
   {
     "titleEl": "Δείξε ότι το κατάλαβες",
     "titleEn": "Prove you've got it",
@@ -2870,12 +2870,12 @@ const LEARNING_PATHS = {
     "toolId": null
   },
   {
-    "titleEl": "Έλεγξε με την AI Βοήθεια",
-    "titleEn": "Check with AI Help",
-    "descriptionEl": "Άνοιξε την AI Βοήθεια στην αντίστοιχη επίσημη ενότητα του σχολικού βιβλίου και εξήγησε τι κατάλαβες για «Ομοιόσταση». Ζήτησε υπόδειξη ή ερώτηση ελέγχου, όχι έτοιμη λύση.",
-    "descriptionEn": "Open AI Help on the matching official textbook section and explain what you understood about \"Ομοιόσταση\". Ask for a hint or checking question, not a ready-made answer.",
-    "toolId": "chatgpt"
-  },
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Ομοιόσταση». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Ομοιόσταση\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
+    },
   {
     "titleEl": "Δείξε ότι το κατάλαβες",
     "titleEn": "Prove you've got it",
@@ -2893,12 +2893,12 @@ const LEARNING_PATHS = {
     "toolId": null
   },
   {
-    "titleEl": "Έλεγξε με την AI Βοήθεια",
-    "titleEn": "Check with AI Help",
-    "descriptionEl": "Άνοιξε την AI Βοήθεια στην αντίστοιχη επίσημη ενότητα του σχολικού βιβλίου και εξήγησε τι κατάλαβες για «Αμυντικοί μηχανισμοί». Ζήτησε υπόδειξη ή ερώτηση ελέγχου, όχι έτοιμη λύση.",
-    "descriptionEn": "Open AI Help on the matching official textbook section and explain what you understood about \"Αμυντικοί μηχανισμοί\". Ask for a hint or checking question, not a ready-made answer.",
-    "toolId": "chatgpt"
-  },
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Αμυντικοί μηχανισμοί». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Αμυντικοί μηχανισμοί\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
+    },
   {
     "titleEl": "Δείξε ότι το κατάλαβες",
     "titleEn": "Prove you've got it",
@@ -2916,11 +2916,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Άνοιξε το ChatGPT και πες: «Δυσκολεύομαι στο \"Θέση του DNA\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.» Δούλεψε μαζί του 2 νέα παραδείγματα με αυτόν τον τρόπο.",
-      "descriptionEn": "Open ChatGPT and say: \"I'm struggling with 'Location of DNA'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" Work through 2 new examples this way.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δυσκολεύομαι στο \"Θέση του DNA\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"I'm struggling with 'Location of DNA'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -2939,11 +2939,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Άνοιξε το ChatGPT και πες: «Δυσκολεύομαι στο \"Κληρονομικότητα από τους γονείς\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.» Δούλεψε μαζί του 2 νέα παραδείγματα με αυτόν τον τρόπο.",
-      "descriptionEn": "Open ChatGPT and say: \"I'm struggling with 'Inheritance from parents'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" Work through 2 new examples this way.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δυσκολεύομαι στο \"Κληρονομικότητα από τους γονείς\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"I'm struggling with 'Inheritance from parents'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -2962,11 +2962,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Άνοιξε το ChatGPT και πες: «Δυσκολεύομαι στο \"Έννοια βιοποικιλότητας\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.» Δούλεψε μαζί του 2 νέα παραδείγματα με αυτόν τον τρόπο.",
-      "descriptionEn": "Open ChatGPT and say: \"I'm struggling with 'Concept of biodiversity'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" Work through 2 new examples this way.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δυσκολεύομαι στο \"Έννοια βιοποικιλότητας\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"I'm struggling with 'Concept of biodiversity'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -2985,11 +2985,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Άνοιξε το ChatGPT και πες: «Δυσκολεύομαι στο \"Αιτία εξαφάνισης είδους\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.» Δούλεψε μαζί του 2 νέα παραδείγματα με αυτόν τον τρόπο.",
-      "descriptionEn": "Open ChatGPT and say: \"I'm struggling with 'Cause of species extinction'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" Work through 2 new examples this way.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δυσκολεύομαι στο \"Αιτία εξαφάνισης είδους\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"I'm struggling with 'Cause of species extinction'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -3008,11 +3008,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Άνοιξε το ChatGPT και πες: «Δυσκολεύομαι στο \"Σκοπός αναπαραγωγής\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.» Δούλεψε μαζί του 2 νέα παραδείγματα με αυτόν τον τρόπο.",
-      "descriptionEn": "Open ChatGPT and say: \"I'm struggling with 'Purpose of reproduction'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" Work through 2 new examples this way.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δυσκολεύομαι στο \"Σκοπός αναπαραγωγής\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"I'm struggling with 'Purpose of reproduction'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -3031,11 +3031,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Άνοιξε το ChatGPT και πες: «Δυσκολεύομαι στο \"Θεματική πρόταση\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.» Δούλεψε μαζί του πάνω σε αυτό.",
-      "descriptionEn": "Open ChatGPT and say: \"I'm struggling with 'Topic sentence'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" Work on this together.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δυσκολεύομαι στο \"Θεματική πρόταση\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"I'm struggling with 'Topic sentence'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Ξαναδιάβασε και έλεγξε",
@@ -3054,11 +3054,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Άνοιξε το ChatGPT και πες: «Δυσκολεύομαι στο \"Τρόποι ανάπτυξης παραγράφου\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.» Δούλεψε μαζί του πάνω σε αυτό.",
-      "descriptionEn": "Open ChatGPT and say: \"I'm struggling with 'Paragraph development methods'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" Work on this together.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δυσκολεύομαι στο \"Τρόποι ανάπτυξης παραγράφου\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"I'm struggling with 'Paragraph development methods'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Ξαναδιάβασε και έλεγξε",
@@ -3077,11 +3077,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Άνοιξε το ChatGPT και πες: «Δυσκολεύομαι στο \"Ενότητα & συνοχή παραγράφου\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.» Δούλεψε μαζί του πάνω σε αυτό.",
-      "descriptionEn": "Open ChatGPT and say: \"I'm struggling with 'Paragraph unity & coherence'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" Work on this together.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δυσκολεύομαι στο \"Ενότητα & συνοχή παραγράφου\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"I'm struggling with 'Paragraph unity & coherence'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Ξαναδιάβασε και έλεγξε",
@@ -3100,11 +3100,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Άνοιξε το ChatGPT και πες: «Δυσκολεύομαι στο \"Όριο λέξεων περίληψης\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.» Δούλεψε μαζί του πάνω σε αυτό.",
-      "descriptionEn": "Open ChatGPT and say: \"I'm struggling with 'Summary word limit'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" Work on this together.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δυσκολεύομαι στο \"Όριο λέξεων περίληψης\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"I'm struggling with 'Summary word limit'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Ξαναδιάβασε και έλεγξε",
@@ -3123,11 +3123,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Άνοιξε το ChatGPT και πες: «Δυσκολεύομαι στο \"Τρόποι πειθούς\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.» Δούλεψε μαζί του πάνω σε αυτό.",
-      "descriptionEn": "Open ChatGPT and say: \"I'm struggling with 'Modes of persuasion'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" Work on this together.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δυσκολεύομαι στο \"Τρόποι πειθούς\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"I'm struggling with 'Modes of persuasion'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Ξαναδιάβασε και έλεγξε",
@@ -3146,11 +3146,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Άνοιξε το ChatGPT και πες: «Δυσκολεύομαι στο \"Αντίκρουση αντίθετης άποψης\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.» Δούλεψε μαζί του πάνω σε αυτό.",
-      "descriptionEn": "Open ChatGPT and say: \"I'm struggling with 'Addressing the counter-view'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" Work on this together.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δυσκολεύομαι στο \"Αντίκρουση αντίθετης άποψης\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"I'm struggling with 'Addressing the counter-view'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Ξαναδιάβασε και έλεγξε",
@@ -3169,11 +3169,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Άνοιξε το ChatGPT και πες: «Δυσκολεύομαι στο \"Ισορροπία δοκιμίου\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.» Δούλεψε μαζί του πάνω σε αυτό.",
-      "descriptionEn": "Open ChatGPT and say: \"I'm struggling with 'Essay balance'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" Work on this together.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δυσκολεύομαι στο \"Ισορροπία δοκιμίου\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"I'm struggling with 'Essay balance'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Ξαναδιάβασε και έλεγξε",
@@ -3192,11 +3192,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Άνοιξε το ChatGPT και πες: «Δυσκολεύομαι στο \"Συγκεκριμένα τεκμήρια\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.» Δούλεψε μαζί του πάνω σε αυτό.",
-      "descriptionEn": "Open ChatGPT and say: \"I'm struggling with 'Concrete evidence'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" Work on this together.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δυσκολεύομαι στο \"Συγκεκριμένα τεκμήρια\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"I'm struggling with 'Concrete evidence'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Ξαναδιάβασε και έλεγξε",
@@ -3307,11 +3307,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Άνοιξε το ChatGPT και πες: «Δυσκολεύομαι στο \"Η πόλη-κράτος\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.» Δούλεψε μαζί του πάνω σε αυτό. Αν το σχολείο σου συμμετέχει στο πιλοτικό πρόγραμμα ChatGPT Edu, μπορείς να το χρησιμοποιήσεις με τον ίδιο τρόπο.",
-      "descriptionEn": "Open ChatGPT and say: \"I'm struggling with 'The city-state'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" Work on this together. If your school participates in the ChatGPT Edu pilot program, you can use it the same way.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δυσκολεύομαι στο \"Η πόλη-κράτος\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"I'm struggling with 'The city-state'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -3330,18 +3330,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Άνοιξε το ChatGPT και πες: «Δυσκολεύομαι στο \"Αιτίες Περσικών Πολέμων\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.» Δούλεψε μαζί του πάνω σε αυτό. Αν το σχολείο σου συμμετέχει στο πιλοτικό πρόγραμμα ChatGPT Edu, μπορείς να το χρησιμοποιήσεις με τον ίδιο τρόπο.",
-      "descriptionEn": "Open ChatGPT and say: \"I'm struggling with 'Causes of the Persian Wars'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" Work on this together. If your school participates in the ChatGPT Edu pilot program, you can use it the same way.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δυσκολεύομαι στο \"Αιτίες Περσικών Πολέμων\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"I'm struggling with 'Causes of the Persian Wars'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ρώτα το Perplexity για «Αιτίες Περσικών Πολέμων» και δες τις πηγές κάτω από την απάντηση. Σύγκρινε αν αυτό που έγραψες στο πρώτο βήμα ταιριάζει με τεκμηριωμένες πηγές, όχι μόνο με τη μνήμη σου.",
-      "descriptionEn": "Ask Perplexity about \"Causes of the Persian Wars\" and check the sources under the answer. Compare whether what you wrote in step one matches documented sources, not just your memory.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Αιτίες Περσικών Πολέμων». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Causes of the Persian Wars\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "istoria-a-lyk.alexander-empire-unity": [
@@ -3353,18 +3353,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Άνοιξε το ChatGPT και πες: «Δυσκολεύομαι στο \"Διάδοχοι Αλεξάνδρου\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.» Δούλεψε μαζί του πάνω σε αυτό. Αν το σχολείο σου συμμετέχει στο πιλοτικό πρόγραμμα ChatGPT Edu, μπορείς να το χρησιμοποιήσεις με τον ίδιο τρόπο.",
-      "descriptionEn": "Open ChatGPT and say: \"I'm struggling with 'Alexander's Successors'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" Work on this together. If your school participates in the ChatGPT Edu pilot program, you can use it the same way.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δυσκολεύομαι στο \"Διάδοχοι Αλεξάνδρου\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"I'm struggling with 'Alexander's Successors'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ρώτα το Perplexity για «Διάδοχοι Αλεξάνδρου» και δες τις πηγές κάτω από την απάντηση. Σύγκρινε αν αυτό που έγραψες στο πρώτο βήμα ταιριάζει με τεκμηριωμένες πηγές, όχι μόνο με τη μνήμη σου.",
-      "descriptionEn": "Ask Perplexity about \"Alexander's Successors\" and check the sources under the answer. Compare whether what you wrote in step one matches documented sources, not just your memory.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Διάδοχοι Αλεξάνδρου». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Alexander's Successors\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "istoria-a-lyk.direct-democracy-athens": [
@@ -3376,11 +3376,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Άνοιξε το ChatGPT και πες: «Δυσκολεύομαι στο \"Άμεση δημοκρατία\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.» Δούλεψε μαζί του πάνω σε αυτό. Αν το σχολείο σου συμμετέχει στο πιλοτικό πρόγραμμα ChatGPT Edu, μπορείς να το χρησιμοποιήσεις με τον ίδιο τρόπο.",
-      "descriptionEn": "Open ChatGPT and say: \"I'm struggling with 'Direct democracy'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" Work on this together. If your school participates in the ChatGPT Edu pilot program, you can use it the same way.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δυσκολεύομαι στο \"Άμεση δημοκρατία\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"I'm struggling with 'Direct democracy'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -3399,11 +3399,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Άνοιξε το ChatGPT και πες: «Δυσκολεύομαι στο \"Βυζάντιο ως συνέχεια της Ρώμης\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.» Δούλεψε μαζί του πάνω σε αυτό. Αν το σχολείο σου συμμετέχει στο πιλοτικό πρόγραμμα ChatGPT Edu, μπορείς να το χρησιμοποιήσεις με τον ίδιο τρόπο.",
-      "descriptionEn": "Open ChatGPT and say: \"I'm struggling with 'Byzantium as Rome's continuation'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" Work on this together. If your school participates in the ChatGPT Edu pilot program, you can use it the same way.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δυσκολεύομαι στο \"Βυζάντιο ως συνέχεια της Ρώμης\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"I'm struggling with 'Byzantium as Rome's continuation'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -3422,18 +3422,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Άνοιξε το ChatGPT και πες: «Δυσκολεύομαι στο \"Άλωση της Κωνσταντινούπολης\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.» Δούλεψε μαζί του πάνω σε αυτό. Αν το σχολείο σου συμμετέχει στο πιλοτικό πρόγραμμα ChatGPT Edu, μπορείς να το χρησιμοποιήσεις με τον ίδιο τρόπο.",
-      "descriptionEn": "Open ChatGPT and say: \"I'm struggling with 'Fall of Constantinople'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" Work on this together. If your school participates in the ChatGPT Edu pilot program, you can use it the same way.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δυσκολεύομαι στο \"Άλωση της Κωνσταντινούπολης\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"I'm struggling with 'Fall of Constantinople'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ρώτα το Perplexity για «Άλωση της Κωνσταντινούπολης» και δες τις πηγές κάτω από την απάντηση. Σύγκρινε αν αυτό που έγραψες στο πρώτο βήμα ταιριάζει με τεκμηριωμένες πηγές, όχι μόνο με τη μνήμη σου.",
-      "descriptionEn": "Ask Perplexity about \"Fall of Constantinople\" and check the sources under the answer. Compare whether what you wrote in step one matches documented sources, not just your memory.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Άλωση της Κωνσταντινούπολης». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Fall of Constantinople\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "istoria-b-lyk.renaissance-cause": [
@@ -3445,18 +3445,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Άνοιξε το ChatGPT και πες: «Δυσκολεύομαι στο \"Αιτίες Αναγέννησης\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.» Δούλεψε μαζί του πάνω σε αυτό. Αν το σχολείο σου συμμετέχει στο πιλοτικό πρόγραμμα ChatGPT Edu, μπορείς να το χρησιμοποιήσεις με τον ίδιο τρόπο.",
-      "descriptionEn": "Open ChatGPT and say: \"I'm struggling with 'Causes of the Renaissance'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" Work on this together. If your school participates in the ChatGPT Edu pilot program, you can use it the same way.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δυσκολεύομαι στο \"Αιτίες Αναγέννησης\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"I'm struggling with 'Causes of the Renaissance'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ρώτα το Perplexity για «Αιτίες Αναγέννησης» και δες τις πηγές κάτω από την απάντηση. Σύγκρινε αν αυτό που έγραψες στο πρώτο βήμα ταιριάζει με τεκμηριωμένες πηγές, όχι μόνο με τη μνήμη σου.",
-      "descriptionEn": "Ask Perplexity about \"Causes of the Renaissance\" and check the sources under the answer. Compare whether what you wrote in step one matches documented sources, not just your memory.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Αιτίες Αναγέννησης». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Causes of the Renaissance\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "istoria-b-lyk.ottoman-administration": [
@@ -3468,18 +3468,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Άνοιξε το ChatGPT και πες: «Δυσκολεύομαι στο \"Οθωμανική διοίκηση Ελλήνων\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.» Δούλεψε μαζί του πάνω σε αυτό. Αν το σχολείο σου συμμετέχει στο πιλοτικό πρόγραμμα ChatGPT Edu, μπορείς να το χρησιμοποιήσεις με τον ίδιο τρόπο.",
-      "descriptionEn": "Open ChatGPT and say: \"I'm struggling with 'Ottoman rule over Greeks'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" Work on this together. If your school participates in the ChatGPT Edu pilot program, you can use it the same way.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δυσκολεύομαι στο \"Οθωμανική διοίκηση Ελλήνων\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"I'm struggling with 'Ottoman rule over Greeks'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ρώτα το Perplexity για «Οθωμανική διοίκηση Ελλήνων» και δες τις πηγές κάτω από την απάντηση. Σύγκρινε αν αυτό που έγραψες στο πρώτο βήμα ταιριάζει με τεκμηριωμένες πηγές, όχι μόνο με τη μνήμη σου.",
-      "descriptionEn": "Ask Perplexity about \"Ottoman rule over Greeks\" and check the sources under the answer. Compare whether what you wrote in step one matches documented sources, not just your memory.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Οθωμανική διοίκηση Ελλήνων». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Ottoman rule over Greeks\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "efl-c-lyk.mixed-conditionals": [
@@ -3606,11 +3606,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Άνοιξε το ChatGPT και πες: «Δυσκολεύομαι στο \"Ομοιόσταση\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.» Δούλεψε μαζί του πάνω σε αυτό.",
-      "descriptionEn": "Open ChatGPT and say: \"I'm struggling with 'Homeostasis'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" Work on this together.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δυσκολεύομαι στο \"Ομοιόσταση\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"I'm struggling with 'Homeostasis'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -3629,11 +3629,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Άνοιξε το ChatGPT και πες: «Δυσκολεύομαι στο \"Ρόλος ερυθρών αιμοσφαιρίων\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.» Δούλεψε μαζί του πάνω σε αυτό.",
-      "descriptionEn": "Open ChatGPT and say: \"I'm struggling with 'Role of red blood cells'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" Work on this together.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δυσκολεύομαι στο \"Ρόλος ερυθρών αιμοσφαιρίων\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"I'm struggling with 'Role of red blood cells'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -3652,11 +3652,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Άνοιξε το ChatGPT και πες: «Δυσκολεύομαι στο \"Ανοσοποιητικό σύστημα\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.» Δούλεψε μαζί του πάνω σε αυτό.",
-      "descriptionEn": "Open ChatGPT and say: \"I'm struggling with 'Immune system'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" Work on this together.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δυσκολεύομαι στο \"Ανοσοποιητικό σύστημα\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"I'm struggling with 'Immune system'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -3675,11 +3675,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Άνοιξε το ChatGPT και πες: «Δυσκολεύομαι στο \"Λειτουργία μιτοχονδρίου\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.» Δούλεψε μαζί του πάνω σε αυτό.",
-      "descriptionEn": "Open ChatGPT and say: \"I'm struggling with 'Function of the mitochondrion'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" Work on this together.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δυσκολεύομαι στο \"Λειτουργία μιτοχονδρίου\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"I'm struggling with 'Function of the mitochondrion'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -3698,11 +3698,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το ChatGPT",
-      "titleEn": "Ask ChatGPT",
-      "descriptionEl": "Άνοιξε το ChatGPT και πες: «Δυσκολεύομαι στο \"Σκοπός πέψης\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.» Δούλεψε μαζί του πάνω σε αυτό.",
-      "descriptionEn": "Open ChatGPT and say: \"I'm struggling with 'Purpose of digestion'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" Work on this together.",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δυσκολεύομαι στο \"Σκοπός πέψης\". Κάνε μου ερωτήσεις για να καταλάβω μόνος/η, μη μου δώσεις έτοιμη απάντηση.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"I'm struggling with 'Purpose of digestion'. Ask me questions so I can figure it out myself, don't just hand me the answer.\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -3721,11 +3721,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Σύγκριση αριθμών έως 20» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Comparing numbers to 20\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Σύγκριση αριθμών έως 20». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Comparing numbers to 20\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -3744,11 +3744,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Πρόσθεση με πέρασμα δεκάδας» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Addition crossing ten\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Πρόσθεση με πέρασμα δεκάδας». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Addition crossing ten\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -3767,11 +3767,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Έννοια της αφαίρεσης» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Meaning of subtraction\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Έννοια της αφαίρεσης». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Meaning of subtraction\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -3790,11 +3790,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Βασικά γεωμετρικά σχήματα» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Basic geometric shapes\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Βασικά γεωμετρικά σχήματα». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Basic geometric shapes\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Έλεγξε με το GeoGebra",
@@ -3813,18 +3813,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Τακτικοί αριθμοί» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Ordinal numbers\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Τακτικοί αριθμοί». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Ordinal numbers\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Τακτικοί αριθμοί» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Ordinal numbers\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Τακτικοί αριθμοί». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Ordinal numbers\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "math-a-dim.length-comparison": [
@@ -3836,18 +3836,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Σύγκριση μήκους» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Comparing length\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Σύγκριση μήκους». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Comparing length\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Σύγκριση μήκους» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Comparing length\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Σύγκριση μήκους». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Comparing length\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "math-a-dim.subtraction-crossing-ten": [
@@ -3859,11 +3859,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Αφαίρεση με πέρασμα δεκάδας» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Subtraction crossing ten\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Αφαίρεση με πέρασμα δεκάδας». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Subtraction crossing ten\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -3882,18 +3882,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Αναγνώριση νομισμάτων» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Coin recognition\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Αναγνώριση νομισμάτων». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Coin recognition\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Αναγνώριση νομισμάτων» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Coin recognition\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Αναγνώριση νομισμάτων». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Coin recognition\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "math-b-dim.place-value-tens-ones": [
@@ -3905,11 +3905,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Δεκάδες & μονάδες» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Tens & ones\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δεκάδες & μονάδες». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Tens & ones\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -3928,11 +3928,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Πολλαπλασιασμός ως πρόσθεση» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Multiplication as repeated addition\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Πολλαπλασιασμός ως πρόσθεση». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Multiplication as repeated addition\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -3951,11 +3951,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Ώρα στη μισή» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Telling time to the half hour\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Ώρα στη μισή». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Telling time to the half hour\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -3974,11 +3974,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Μέτρημα χρημάτων» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Counting money\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Μέτρημα χρημάτων». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Counting money\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -3997,11 +3997,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Πρόσθεση διψήφιων χωρίς κρατούμενο» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Two-digit addition without carrying\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Πρόσθεση διψήφιων χωρίς κρατούμενο». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Two-digit addition without carrying\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -4020,11 +4020,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Αφαίρεση διψήφιων με δανεικό» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Two-digit subtraction with borrowing\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Αφαίρεση διψήφιων με δανεικό». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Two-digit subtraction with borrowing\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -4043,18 +4043,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Ζυγοί και μονοί αριθμοί» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Even and odd numbers\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Ζυγοί και μονοί αριθμοί». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Even and odd numbers\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Ζυγοί και μονοί αριθμοί» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Even and odd numbers\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Ζυγοί και μονοί αριθμοί». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Even and odd numbers\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "math-b-dim.simple-graph-reading": [
@@ -4066,11 +4066,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Ανάγνωση απλού ραβδογράμματος» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Reading a simple bar graph\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Ανάγνωση απλού ραβδογράμματος». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Reading a simple bar graph\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Έλεγξε με το GeoGebra",
@@ -4089,11 +4089,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Προπαίδεια» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Times tables\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Προπαίδεια». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Times tables\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -4112,11 +4112,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Έννοια της διαίρεσης» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Meaning of division\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Έννοια της διαίρεσης». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Meaning of division\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -4135,11 +4135,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Μονάδες μέτρησης μήκους» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Units of length\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Μονάδες μέτρησης μήκους». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Units of length\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -4158,11 +4158,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Ώρα σε τέταρτα» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Telling time in quarters\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Ώρα σε τέταρτα». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Telling time in quarters\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -4181,11 +4181,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Πολλαπλασιασμός διψήφιου επί μονοψήφιο» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Two-digit by one-digit multiplication\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Πολλαπλασιασμός διψήφιου επί μονοψήφιο». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Two-digit by one-digit multiplication\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -4204,18 +4204,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Μονάδες βάρους» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Units of weight\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Μονάδες βάρους». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Units of weight\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Μονάδες βάρους» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Units of weight\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Μονάδες βάρους». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Units of weight\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "math-c-dim.remainder-meaning": [
@@ -4227,11 +4227,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Έννοια του υπολοίπου» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Meaning of the remainder\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Έννοια του υπολοίπου». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Meaning of the remainder\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -4250,11 +4250,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Αναγνώριση απλού κλάσματος» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Recognizing simple fractions\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Αναγνώριση απλού κλάσματος». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Recognizing simple fractions\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Έλεγξε με το GeoGebra",
@@ -4273,11 +4273,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Πρόσθεση κλασμάτων ίδιου παρονομαστή» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Adding fractions with the same denominator\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Πρόσθεση κλασμάτων ίδιου παρονομαστή». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Adding fractions with the same denominator\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -4296,11 +4296,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Εισαγωγή στους δεκαδικούς» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Introduction to decimals\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Εισαγωγή στους δεκαδικούς». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Introduction to decimals\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -4319,11 +4319,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Έννοια της περιμέτρου» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Meaning of perimeter\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Έννοια της περιμέτρου». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Meaning of perimeter\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Έλεγξε με το GeoGebra",
@@ -4342,11 +4342,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Ρωμαϊκοί αριθμοί» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Roman numerals\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Ρωμαϊκοί αριθμοί». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Roman numerals\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -4365,11 +4365,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Απλοποίηση κλάσματος» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Simplifying a fraction\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Απλοποίηση κλάσματος». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Simplifying a fraction\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -4388,11 +4388,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Σύγκριση δεκαδικών» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Comparing decimals\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Σύγκριση δεκαδικών». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Comparing decimals\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -4411,11 +4411,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Βασική έννοια εμβαδού» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Basic concept of area\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Βασική έννοια εμβαδού». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Basic concept of area\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Έλεγξε με το GeoGebra",
@@ -4434,11 +4434,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Πολλαπλασιασμός με 10 και 100» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Multiplying by 10 and 100\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Πολλαπλασιασμός με 10 και 100». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Multiplying by 10 and 100\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -4457,11 +4457,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Πολλαπλασιασμός κλάσματος με ακέραιο» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Multiplying a fraction by a whole number\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Πολλαπλασιασμός κλάσματος με ακέραιο». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Multiplying a fraction by a whole number\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -4480,11 +4480,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Έννοια του μέσου όρου» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Concept of average\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Έννοια του μέσου όρου». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Concept of average\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -4503,11 +4503,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Όγκος με κύβους μονάδας» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Volume using unit cubes\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Όγκος με κύβους μονάδας». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Volume using unit cubes\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Έλεγξε με το GeoGebra",
@@ -4526,18 +4526,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Εισαγωγή σε αρνητικούς αριθμούς» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Introduction to negative numbers\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Εισαγωγή σε αρνητικούς αριθμούς». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Introduction to negative numbers\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Εισαγωγή σε αρνητικούς αριθμούς» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Introduction to negative numbers\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Εισαγωγή σε αρνητικούς αριθμούς». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Introduction to negative numbers\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "math-st-dim.decimal-multiplication": [
@@ -4549,11 +4549,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Πολλαπλασιασμός δεκαδικών» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Multiplying decimals\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Πολλαπλασιασμός δεκαδικών». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Multiplying decimals\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -4572,11 +4572,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Ποσοστά έκπτωσης» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Discount percentages\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Ποσοστά έκπτωσης». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Discount percentages\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -4595,11 +4595,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Αναλογίες» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Ratios and proportions\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Αναλογίες». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Ratios and proportions\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -4618,11 +4618,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Μονάδες όγκου/χωρητικότητας» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Units of volume/capacity\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Μονάδες όγκου/χωρητικότητας». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Units of volume/capacity\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -4641,11 +4641,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Ποσοστό αύξησης» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Percent increase\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Ποσοστό αύξησης». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Percent increase\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -4664,11 +4664,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Σχέση ταχύτητας-απόστασης-χρόνου» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Speed-distance-time relationship\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Σχέση ταχύτητας-απόστασης-χρόνου». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Speed-distance-time relationship\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Έλεγξε με το Wolfram Alpha",
@@ -4687,11 +4687,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Βασικές πράξεις με αρνητικούς» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Basic operations with negative numbers\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Βασικές πράξεις με αρνητικούς». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Basic operations with negative numbers\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Έλεγξε με το Wolfram Alpha",
@@ -4710,11 +4710,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Βασική πιθανότητα» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Basic probability\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Βασική πιθανότητα». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Basic probability\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Έλεγξε με το Wolfram Alpha",
@@ -4733,18 +4733,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Παρόμοια γράμματα» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Similar-looking letters\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Παρόμοια γράμματα». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Similar-looking letters\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Παρόμοια γράμματα» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Similar-looking letters\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Παρόμοια γράμματα». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Similar-looking letters\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "glossa-a-dim.sentence-boundary": [
@@ -4756,18 +4756,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Όρια πρότασης» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Sentence boundaries\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Όρια πρότασης». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Sentence boundaries\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Όρια πρότασης» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Sentence boundaries\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Όρια πρότασης». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Sentence boundaries\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "glossa-a-dim.plural-formation": [
@@ -4779,18 +4779,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Σχηματισμός πληθυντικού» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Forming plurals\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Σχηματισμός πληθυντικού». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Forming plurals\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Σχηματισμός πληθυντικού» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Forming plurals\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Σχηματισμός πληθυντικού». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Forming plurals\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "glossa-a-dim.word-order-basic": [
@@ -4802,18 +4802,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Σειρά λέξεων σε πρόταση» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Basic word order\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Σειρά λέξεων σε πρόταση». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Basic word order\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Σειρά λέξεων σε πρόταση» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Basic word order\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Σειρά λέξεων σε πρόταση». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Basic word order\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "glossa-a-dim.rhyming-words": [
@@ -4825,18 +4825,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Ομοιοκαταληξία» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Rhyming words\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Ομοιοκαταληξία». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Rhyming words\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Ομοιοκαταληξία» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Rhyming words\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Ομοιοκαταληξία». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Rhyming words\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "glossa-a-dim.singular-plural-verb": [
@@ -4848,18 +4848,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Συμφωνία ρήματος-υποκειμένου (ενικός/πληθυντικός)» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Verb-subject agreement (singular/plural)\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Συμφωνία ρήματος-υποκειμένου (ενικός/πληθυντικός)». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Verb-subject agreement (singular/plural)\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Συμφωνία ρήματος-υποκειμένου (ενικός/πληθυντικός)» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Verb-subject agreement (singular/plural)\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Συμφωνία ρήματος-υποκειμένου (ενικός/πληθυντικός)». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Verb-subject agreement (singular/plural)\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "glossa-a-dim.question-mark-usage": [
@@ -4871,18 +4871,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Χρήση ερωτηματικού» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Using the question mark\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Χρήση ερωτηματικού». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Using the question mark\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Χρήση ερωτηματικού» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Using the question mark\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Χρήση ερωτηματικού». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Using the question mark\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "glossa-a-dim.opposite-words-basic": [
@@ -4894,18 +4894,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Απλά αντίθετα» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Basic opposites\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Απλά αντίθετα». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Basic opposites\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Απλά αντίθετα» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Basic opposites\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Απλά αντίθετα». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Basic opposites\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "glossa-b-dim.punctuation-question-exclamation": [
@@ -4917,18 +4917,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Ερωτηματικό vs Θαυμαστικό» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Question mark vs Exclamation mark\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Ερωτηματικό vs Θαυμαστικό». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Question mark vs Exclamation mark\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Ερωτηματικό vs Θαυμαστικό» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Question mark vs Exclamation mark\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Ερωτηματικό vs Θαυμαστικό». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Question mark vs Exclamation mark\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "glossa-b-dim.story-sequence": [
@@ -4940,18 +4940,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Σειρά γεγονότων ιστορίας» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Story sequence\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Σειρά γεγονότων ιστορίας». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Story sequence\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Σειρά γεγονότων ιστορίας» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Story sequence\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Σειρά γεγονότων ιστορίας». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Story sequence\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "glossa-b-dim.simple-past-tense": [
@@ -4963,18 +4963,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Αόριστος χρόνος ρημάτων» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Simple past tense\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Αόριστος χρόνος ρημάτων». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Simple past tense\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Αόριστος χρόνος ρημάτων» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Simple past tense\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Αόριστος χρόνος ρημάτων». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Simple past tense\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "glossa-b-dim.synonym-basic": [
@@ -4986,18 +4986,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Συνώνυμα & αντίθετα» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Synonyms & antonyms\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Συνώνυμα & αντίθετα». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Synonyms & antonyms\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Συνώνυμα & αντίθετα» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Synonyms & antonyms\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Συνώνυμα & αντίθετα». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Synonyms & antonyms\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "glossa-b-dim.capital-letter-proper-nouns": [
@@ -5009,18 +5009,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Κεφαλαίο σε κύρια ονόματα» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Capital letters for proper nouns\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Κεφαλαίο σε κύρια ονόματα». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Capital letters for proper nouns\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Κεφαλαίο σε κύρια ονόματα» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Capital letters for proper nouns\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Κεφαλαίο σε κύρια ονόματα». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Capital letters for proper nouns\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "glossa-b-dim.compound-word-basic": [
@@ -5032,18 +5032,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Απλές σύνθετες λέξεις» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Basic compound words\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Απλές σύνθετες λέξεις». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Basic compound words\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Απλές σύνθετες λέξεις» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Basic compound words\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Απλές σύνθετες λέξεις». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Basic compound words\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "glossa-b-dim.sentence-vs-fragment": [
@@ -5055,18 +5055,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Πλήρης πρόταση vs απόσπασμα» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Complete sentence vs fragment\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Πλήρης πρόταση vs απόσπασμα». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Complete sentence vs fragment\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Πλήρης πρόταση vs απόσπασμα» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Complete sentence vs fragment\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Πλήρης πρόταση vs απόσπασμα». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Complete sentence vs fragment\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "glossa-b-dim.dialogue-punctuation": [
@@ -5078,18 +5078,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Στίξη διαλόγου» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Dialogue punctuation\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Στίξη διαλόγου». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Dialogue punctuation\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Στίξη διαλόγου» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Dialogue punctuation\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Στίξη διαλόγου». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Dialogue punctuation\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "glossa-c-dim.description-paragraph": [
@@ -5101,18 +5101,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Περιγραφική παράγραφος» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Descriptive paragraph\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Περιγραφική παράγραφος». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Descriptive paragraph\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Περιγραφική παράγραφος» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Descriptive paragraph\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Περιγραφική παράγραφος». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Descriptive paragraph\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "glossa-c-dim.iota-vowel-spelling": [
@@ -5124,18 +5124,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Ορθογραφία ι/η/υ» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Spelling ι/η/υ\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Ορθογραφία ι/η/υ». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Spelling ι/η/υ\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Ορθογραφία ι/η/υ» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Spelling ι/η/υ\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Ορθογραφία ι/η/υ». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Spelling ι/η/υ\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "glossa-c-dim.pronoun-reference": [
@@ -5147,18 +5147,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Αντωνυμίες αναφοράς» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Referential pronouns\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Αντωνυμίες αναφοράς». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Referential pronouns\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Αντωνυμίες αναφοράς» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Referential pronouns\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Αντωνυμίες αναφοράς». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Referential pronouns\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "glossa-c-dim.adjective-agreement": [
@@ -5170,18 +5170,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Συμφωνία επιθέτου-ουσιαστικού» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Adjective-noun agreement\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Συμφωνία επιθέτου-ουσιαστικού». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Adjective-noun agreement\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Συμφωνία επιθέτου-ουσιαστικού» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Adjective-noun agreement\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Συμφωνία επιθέτου-ουσιαστικού». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Adjective-noun agreement\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "glossa-c-dim.verb-tense-consistency": [
@@ -5193,18 +5193,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Συνέπεια χρόνου στην αφήγηση» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Tense consistency in narration\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Συνέπεια χρόνου στην αφήγηση». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Tense consistency in narration\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Συνέπεια χρόνου στην αφήγηση» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Tense consistency in narration\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Συνέπεια χρόνου στην αφήγηση». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Tense consistency in narration\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "glossa-c-dim.comma-in-list": [
@@ -5216,18 +5216,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Κόμμα σε απαρίθμηση» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Comma in a list\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Κόμμα σε απαρίθμηση». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Comma in a list\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Κόμμα σε απαρίθμηση» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Comma in a list\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Κόμμα σε απαρίθμηση». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Comma in a list\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "glossa-c-dim.homophone-basic": [
@@ -5239,18 +5239,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Απλές ομόηχες λέξεις» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Basic homophones\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Απλές ομόηχες λέξεις». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Basic homophones\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Απλές ομόηχες λέξεις» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Basic homophones\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Απλές ομόηχες λέξεις». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Basic homophones\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "glossa-c-dim.title-choice": [
@@ -5262,18 +5262,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Επιλογή κατάλληλου τίτλου» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Choosing a fitting title\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Επιλογή κατάλληλου τίτλου». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Choosing a fitting title\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Επιλογή κατάλληλου τίτλου» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Choosing a fitting title\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Επιλογή κατάλληλου τίτλου». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Choosing a fitting title\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "glossa-d-dim.paragraph-structure": [
@@ -5285,18 +5285,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Δομή αφηγηματικής παραγράφου» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Narrative paragraph structure\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δομή αφηγηματικής παραγράφου». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Narrative paragraph structure\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Δομή αφηγηματικής παραγράφου» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Narrative paragraph structure\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δομή αφηγηματικής παραγράφου». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Narrative paragraph structure\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "glossa-d-dim.future-tense": [
@@ -5308,18 +5308,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Μέλλοντας χρόνος» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Future tense\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Μέλλοντας χρόνος». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Future tense\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Μέλλοντας χρόνος» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Future tense\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Μέλλοντας χρόνος». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Future tense\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "glossa-d-dim.adjective-vs-adverb": [
@@ -5331,18 +5331,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Επίθετο vs Επίρρημα» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Adjective vs Adverb\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Επίθετο vs Επίρρημα». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Adjective vs Adverb\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Επίθετο vs Επίρρημα» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Adjective vs Adverb\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Επίθετο vs Επίρρημα». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Adjective vs Adverb\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "glossa-d-dim.direct-indirect-speech": [
@@ -5354,18 +5354,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Ευθύς vs Πλάγιος λόγος» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Direct vs Indirect speech\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Ευθύς vs Πλάγιος λόγος». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Direct vs Indirect speech\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Ευθύς vs Πλάγιος λόγος» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Direct vs Indirect speech\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Ευθύς vs Πλάγιος λόγος». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Direct vs Indirect speech\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "glossa-d-dim.subject-predicate": [
@@ -5377,18 +5377,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Υποκείμενο και κατηγόρημα» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Subject and predicate\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Υποκείμενο και κατηγόρημα». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Subject and predicate\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Υποκείμενο και κατηγόρημα» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Subject and predicate\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Υποκείμενο και κατηγόρημα». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Subject and predicate\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "glossa-d-dim.paragraph-main-idea": [
@@ -5400,18 +5400,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Κύρια ιδέα παραγράφου» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Main idea of a paragraph\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Κύρια ιδέα παραγράφου». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Main idea of a paragraph\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Κύρια ιδέα παραγράφου» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Main idea of a paragraph\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Κύρια ιδέα παραγράφου». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Main idea of a paragraph\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "glossa-d-dim.conjunction-choice": [
@@ -5423,18 +5423,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Επιλογή κατάλληλου συνδέσμου» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Choosing the right conjunction\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Επιλογή κατάλληλου συνδέσμου». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Choosing the right conjunction\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Επιλογή κατάλληλου συνδέσμου» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Choosing the right conjunction\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Επιλογή κατάλληλου συνδέσμου». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Choosing the right conjunction\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "glossa-d-dim.formal-informal-greeting": [
@@ -5446,18 +5446,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Επίσημος vs ανεπίσημος χαιρετισμός» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Formal vs informal greeting\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Επίσημος vs ανεπίσημος χαιρετισμός». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Formal vs informal greeting\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Επίσημος vs ανεπίσημος χαιρετισμός» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Formal vs informal greeting\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Επίσημος vs ανεπίσημος χαιρετισμός». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Formal vs informal greeting\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "glossa-e-dim.simile-metaphor-basic": [
@@ -5469,18 +5469,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Απλή παρομοίωση» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Basic simile\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Απλή παρομοίωση». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Basic simile\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Απλή παρομοίωση» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Basic simile\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Απλή παρομοίωση». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Basic simile\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "glossa-e-dim.cause-effect-connector": [
@@ -5492,18 +5492,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Σύνδεσμοι αιτίας-αποτελέσματος» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Cause-effect connectors\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Σύνδεσμοι αιτίας-αποτελέσματος». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Cause-effect connectors\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Σύνδεσμοι αιτίας-αποτελέσματος» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Cause-effect connectors\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Σύνδεσμοι αιτίας-αποτελέσματος». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Cause-effect connectors\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "glossa-e-dim.formal-letter-structure": [
@@ -5515,18 +5515,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Δομή επίσημης επιστολής» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Formal letter structure\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δομή επίσημης επιστολής». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Formal letter structure\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Δομή επίσημης επιστολής» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Formal letter structure\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δομή επίσημης επιστολής». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Formal letter structure\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "glossa-e-dim.adjective-degree": [
@@ -5538,18 +5538,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Βαθμοί επιθέτου» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Degrees of adjectives\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Βαθμοί επιθέτου». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Degrees of adjectives\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Βαθμοί επιθέτου» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Degrees of adjectives\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Βαθμοί επιθέτου». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Degrees of adjectives\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "glossa-st-dim.participle-recognition": [
@@ -5561,18 +5561,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Αναγνώριση μετοχής» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Recognizing participles\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Αναγνώριση μετοχής». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Recognizing participles\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Αναγνώριση μετοχής» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Recognizing participles\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Αναγνώριση μετοχής». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Recognizing participles\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "glossa-st-dim.compound-sentence-connectors": [
@@ -5584,18 +5584,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Σύνδεσμοι σύνθετης πρότασης» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Compound sentence connectors\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Σύνδεσμοι σύνθετης πρότασης». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Compound sentence connectors\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Σύνδεσμοι σύνθετης πρότασης» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Compound sentence connectors\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Σύνδεσμοι σύνθετης πρότασης». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Compound sentence connectors\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "glossa-st-dim.literary-text-interpretation": [
@@ -5607,18 +5607,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Ερμηνεία λογοτεχνικού κειμένου» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Interpreting a literary text\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Ερμηνεία λογοτεχνικού κειμένου». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Interpreting a literary text\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Ερμηνεία λογοτεχνικού κειμένου» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Interpreting a literary text\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Ερμηνεία λογοτεχνικού κειμένου». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Interpreting a literary text\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "glossa-st-dim.paragraph-connectors-flow": [
@@ -5630,18 +5630,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Συνοχή ανάμεσα σε παραγράφους» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Flow between paragraphs\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Συνοχή ανάμεσα σε παραγράφους». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Flow between paragraphs\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Συνοχή ανάμεσα σε παραγράφους» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Flow between paragraphs\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Συνοχή ανάμεσα σε παραγράφους». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Flow between paragraphs\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "glossa-st-dim.passive-voice-basic": [
@@ -5653,18 +5653,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Βασική αναγνώριση παθητικής φωνής» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Basic passive voice recognition\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Βασική αναγνώριση παθητικής φωνής». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Basic passive voice recognition\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Βασική αναγνώριση παθητικής φωνής» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Basic passive voice recognition\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Βασική αναγνώριση παθητικής φωνής». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Basic passive voice recognition\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "glossa-st-dim.text-purpose-identification": [
@@ -5676,18 +5676,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Αναγνώριση σκοπού κειμένου» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Identifying a text's purpose\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Αναγνώριση σκοπού κειμένου». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Identifying a text's purpose\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Αναγνώριση σκοπού κειμένου» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Identifying a text's purpose\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Αναγνώριση σκοπού κειμένου». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Identifying a text's purpose\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "glossa-st-dim.register-formal-informal": [
@@ -5699,18 +5699,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Επίσημο vs ανεπίσημο ύφος» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Formal vs informal register\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Επίσημο vs ανεπίσημο ύφος». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Formal vs informal register\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Επίσημο vs ανεπίσημο ύφος» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Formal vs informal register\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Επίσημο vs ανεπίσημο ύφος». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Formal vs informal register\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "glossa-st-dim.conclusion-quality": [
@@ -5722,18 +5722,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Ποιότητα επιλόγου» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Quality of a conclusion\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Ποιότητα επιλόγου». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Quality of a conclusion\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Ποιότητα επιλόγου» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Quality of a conclusion\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Ποιότητα επιλόγου». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Quality of a conclusion\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "efl-c-dim.colors-vocab": [
@@ -6044,11 +6044,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Μύθος vs Ιστορία» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Myth vs History\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Μύθος vs Ιστορία». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Myth vs History\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -6067,11 +6067,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Άθλοι του Ηρακλή» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Labors of Heracles\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Άθλοι του Ηρακλή». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Labors of Heracles\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -6090,11 +6090,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Αιτία Τρωικού Πολέμου» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Cause of the Trojan War\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Αιτία Τρωικού Πολέμου». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Cause of the Trojan War\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -6113,11 +6113,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Το ταξίδι του Οδυσσέα» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Odysseus's journey\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Το ταξίδι του Οδυσσέα». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Odysseus's journey\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -6136,11 +6136,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Μινωικός πολιτισμός» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Minoan civilization\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Μινωικός πολιτισμός». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Minoan civilization\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -6159,11 +6159,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Μυκηναίοι/Αχαιοί» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Mycenaeans/Achaeans\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Μυκηναίοι/Αχαιοί». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Mycenaeans/Achaeans\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -6182,11 +6182,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Γέννηση της πόλης-κράτους» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Rise of the city-state\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Γέννηση της πόλης-κράτους». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Rise of the city-state\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -6205,11 +6205,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Καταγωγή Ολυμπιακών Αγώνων» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Origin of the Olympic Games\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Καταγωγή Ολυμπιακών Αγώνων». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Origin of the Olympic Games\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -6228,11 +6228,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Έτος Ελληνικής Επανάστασης» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Year of the Greek Revolution\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Έτος Ελληνικής Επανάστασης». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Year of the Greek Revolution\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -6251,11 +6251,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Ο Καποδίστριας» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Kapodistrias\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Ο Καποδίστριας». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Kapodistrias\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -6274,11 +6274,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Ναυμαχία του Ναβαρίνου» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Battle of Navarino\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Ναυμαχία του Ναβαρίνου». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Battle of Navarino\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -6297,11 +6297,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Δημιουργία ελληνικού κράτους» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Formation of the Greek state\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δημιουργία ελληνικού κράτους». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Formation of the Greek state\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -6320,18 +6320,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Ανοιχτό vs κλειστό κύκλωμα» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Open vs closed circuit\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Ανοιχτό vs κλειστό κύκλωμα». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Open vs closed circuit\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Ανοιχτό vs κλειστό κύκλωμα» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Open vs closed circuit\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Ανοιχτό vs κλειστό κύκλωμα». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Open vs closed circuit\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "science-st-dim.digestive-system-order": [
@@ -6343,18 +6343,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Σειρά πεπτικού συστήματος» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Order of the digestive system\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Σειρά πεπτικού συστήματος». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Order of the digestive system\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Σειρά πεπτικού συστήματος» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Order of the digestive system\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Σειρά πεπτικού συστήματος». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Order of the digestive system\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "science-st-dim.renewable-vs-nonrenewable": [
@@ -6366,18 +6366,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Ανανεώσιμες vs μη ανανεώσιμες πηγές» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Renewable vs non-renewable energy\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Ανανεώσιμες vs μη ανανεώσιμες πηγές». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Renewable vs non-renewable energy\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Ανανεώσιμες vs μη ανανεώσιμες πηγές» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Renewable vs non-renewable energy\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Ανανεώσιμες vs μη ανανεώσιμες πηγές». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Renewable vs non-renewable energy\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "science-st-dim.states-of-matter-change": [
@@ -6389,18 +6389,18 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Perplexity",
-      "titleEn": "Check with Perplexity",
-      "descriptionEl": "Ψάξε το θέμα «Αλλαγές κατάστασης ύλης» στο Perplexity και δες τι λένε οι πηγές που παραθέτει. Σύγκρινε με αυτό που έγραψες μόνος/η, χωρίς να αντιγράψεις έτοιμη απάντηση.",
-      "descriptionEn": "Search for \"Changes of state\" on Perplexity and see what the cited sources say. Compare it with what you wrote yourself, without copying a ready-made answer.",
-      "toolId": "perplexity"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Αλλαγές κατάστασης ύλης». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Changes of state\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το ChatGPT",
-      "titleEn": "Check with ChatGPT",
-      "descriptionEl": "Εξήγησε στο ChatGPT (μέσω γονιού) τι κατάλαβες για «Αλλαγές κατάστασης ύλης» και ρώτα: «Είναι σωστό αυτό που κατάλαβα; Τι μου λείπει;»",
-      "descriptionEn": "Explain to ChatGPT (with a parent) what you understood about \"Changes of state\" and ask: \"Is what I understood correct? What am I missing?\"",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Αλλαγές κατάστασης ύλης». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the topic \"Changes of state\" in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     }
   ],
   "physics-b-lyk.circular-motion-tangent-velocity": [
@@ -6527,11 +6527,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Δούλεψέ το με καθοδήγηση",
-      "titleEn": "Work through it with guidance",
-      "descriptionEl": "Χρησιμοποίησε την AI Βοήθεια ή το ChatGPT και πες: «Δυσκολεύομαι στο Ειδική και μη ειδική άμυνα. Κάνε μου μία ερώτηση τη φορά και μη μου δώσεις έτοιμη λύση.»",
-      "descriptionEn": "Use AI Help or ChatGPT and say: “I’m struggling with Specific and non-specific immunity. Ask me one question at a time and do not give me the finished answer.”",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δυσκολεύομαι στο Ειδική και μη ειδική άμυνα. Κάνε μου μία ερώτηση τη φορά και μη μου δώσεις έτοιμη λύση.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the relevant topic in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -6550,11 +6550,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Δούλεψέ το με καθοδήγηση",
-      "titleEn": "Work through it with guidance",
-      "descriptionEl": "Χρησιμοποίησε την AI Βοήθεια ή το ChatGPT και πες: «Δυσκολεύομαι στο Εμβολιασμός και ανοσολογική μνήμη. Κάνε μου μία ερώτηση τη φορά και μη μου δώσεις έτοιμη λύση.»",
-      "descriptionEn": "Use AI Help or ChatGPT and say: “I’m struggling with Vaccination and immune memory. Ask me one question at a time and do not give me the finished answer.”",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δυσκολεύομαι στο Εμβολιασμός και ανοσολογική μνήμη. Κάνε μου μία ερώτηση τη φορά και μη μου δώσεις έτοιμη λύση.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the relevant topic in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -6573,11 +6573,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Δούλεψέ το με καθοδήγηση",
-      "titleEn": "Work through it with guidance",
-      "descriptionEl": "Χρησιμοποίησε την AI Βοήθεια ή το ChatGPT και πες: «Δυσκολεύομαι στο Παραγωγοί σε ένα οικοσύστημα. Κάνε μου μία ερώτηση τη φορά και μη μου δώσεις έτοιμη λύση.»",
-      "descriptionEn": "Use AI Help or ChatGPT and say: “I’m struggling with Producers in an ecosystem. Ask me one question at a time and do not give me the finished answer.”",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δυσκολεύομαι στο Παραγωγοί σε ένα οικοσύστημα. Κάνε μου μία ερώτηση τη φορά και μη μου δώσεις έτοιμη λύση.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the relevant topic in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -6596,11 +6596,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Δούλεψέ το με καθοδήγηση",
-      "titleEn": "Work through it with guidance",
-      "descriptionEl": "Χρησιμοποίησε την AI Βοήθεια ή το ChatGPT και πες: «Δυσκολεύομαι στο Ροή ενέργειας στα τροφικά επίπεδα. Κάνε μου μία ερώτηση τη φορά και μη μου δώσεις έτοιμη λύση.»",
-      "descriptionEn": "Use AI Help or ChatGPT and say: “I’m struggling with Energy flow across trophic levels. Ask me one question at a time and do not give me the finished answer.”",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δυσκολεύομαι στο Ροή ενέργειας στα τροφικά επίπεδα. Κάνε μου μία ερώτηση τη φορά και μη μου δώσεις έτοιμη λύση.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the relevant topic in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -6619,11 +6619,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Δούλεψέ το με καθοδήγηση",
-      "titleEn": "Work through it with guidance",
-      "descriptionEl": "Χρησιμοποίησε την AI Βοήθεια ή το ChatGPT και πες: «Δυσκολεύομαι στο Φυσική επιλογή σε πληθυσμούς. Κάνε μου μία ερώτηση τη φορά και μη μου δώσεις έτοιμη λύση.»",
-      "descriptionEn": "Use AI Help or ChatGPT and say: “I’m struggling with Natural selection in populations. Ask me one question at a time and do not give me the finished answer.”",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δυσκολεύομαι στο Φυσική επιλογή σε πληθυσμούς. Κάνε μου μία ερώτηση τη φορά και μη μου δώσεις έτοιμη λύση.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the relevant topic in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -6642,11 +6642,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Δούλεψέ το με καθοδήγηση",
-      "titleEn": "Work through it with guidance",
-      "descriptionEl": "Χρησιμοποίησε την AI Βοήθεια ή το ChatGPT και πες: «Δυσκολεύομαι στο DNA ως γενετικό υλικό. Κάνε μου μία ερώτηση τη φορά και μη μου δώσεις έτοιμη λύση.»",
-      "descriptionEn": "Use AI Help or ChatGPT and say: “I’m struggling with DNA as genetic material. Ask me one question at a time and do not give me the finished answer.”",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δυσκολεύομαι στο DNA ως γενετικό υλικό. Κάνε μου μία ερώτηση τη φορά και μη μου δώσεις έτοιμη λύση.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the relevant topic in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -6665,11 +6665,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Δούλεψέ το με καθοδήγηση",
-      "titleEn": "Work through it with guidance",
-      "descriptionEl": "Χρησιμοποίησε την AI Βοήθεια ή το ChatGPT και πες: «Δυσκολεύομαι στο Μεταγραφή και μετάφραση. Κάνε μου μία ερώτηση τη φορά και μη μου δώσεις έτοιμη λύση.»",
-      "descriptionEn": "Use AI Help or ChatGPT and say: “I’m struggling with Transcription and translation. Ask me one question at a time and do not give me the finished answer.”",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δυσκολεύομαι στο Μεταγραφή και μετάφραση. Κάνε μου μία ερώτηση τη φορά και μη μου δώσεις έτοιμη λύση.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the relevant topic in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -6688,11 +6688,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Δούλεψέ το με καθοδήγηση",
-      "titleEn": "Work through it with guidance",
-      "descriptionEl": "Χρησιμοποίησε την AI Βοήθεια ή το ChatGPT και πες: «Δυσκολεύομαι στο Ομόζυγος και ετερόζυγος γονότυπος. Κάνε μου μία ερώτηση τη φορά και μη μου δώσεις έτοιμη λύση.»",
-      "descriptionEn": "Use AI Help or ChatGPT and say: “I’m struggling with Homozygous and heterozygous genotype. Ask me one question at a time and do not give me the finished answer.”",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δυσκολεύομαι στο Ομόζυγος και ετερόζυγος γονότυπος. Κάνε μου μία ερώτηση τη φορά και μη μου δώσεις έτοιμη λύση.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the relevant topic in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -6711,11 +6711,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Δούλεψέ το με καθοδήγηση",
-      "titleEn": "Work through it with guidance",
-      "descriptionEl": "Χρησιμοποίησε την AI Βοήθεια ή το ChatGPT και πες: «Δυσκολεύομαι στο Μεταλλάξεις και γενετικό υλικό. Κάνε μου μία ερώτηση τη φορά και μη μου δώσεις έτοιμη λύση.»",
-      "descriptionEn": "Use AI Help or ChatGPT and say: “I’m struggling with Mutations and genetic material. Ask me one question at a time and do not give me the finished answer.”",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δυσκολεύομαι στο Μεταλλάξεις και γενετικό υλικό. Κάνε μου μία ερώτηση τη φορά και μη μου δώσεις έτοιμη λύση.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the relevant topic in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",
@@ -6734,11 +6734,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Δούλεψέ το με καθοδήγηση",
-      "titleEn": "Work through it with guidance",
-      "descriptionEl": "Χρησιμοποίησε την AI Βοήθεια ή το ChatGPT και πες: «Δυσκολεύομαι στο Ανασυνδυασμένο DNA. Κάνε μου μία ερώτηση τη φορά και μη μου δώσεις έτοιμη λύση.»",
-      "descriptionEn": "Use AI Help or ChatGPT and say: “I’m struggling with Recombinant DNA. Ask me one question at a time and do not give me the finished answer.”",
-      "toolId": "chatgpt"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check against the textbook",
+      "descriptionEl": "Βρες στο σχολικό βιβλίο το θέμα «Δυσκολεύομαι στο Ανασυνδυασμένο DNA. Κάνε μου μία ερώτηση τη φορά και μη μου δώσεις έτοιμη λύση.». Σύγκρινε τη δική σου προσπάθεια με την εξήγηση ή το παράδειγμα και σημείωσε ένα σημείο που χρειάζεται διευκρίνιση. Ρώτησε εκπαιδευτικό ή γονέα αν χρειάζεσαι βοήθεια.",
+      "descriptionEn": "Find the relevant topic in your textbook. Compare your attempt with its explanation or example, and note one point that needs clarification. Ask a teacher or parent if you need help.",
+      "toolId": null
     },
     {
       "titleEl": "Δείξε ότι το κατάλαβες",

@@ -1,3 +1,4 @@
+const { protectAiRequest } = require('../ai-request-security');
 function browserRequestAllowed(req) {
   const headers = req?.headers || {};
   const fetchSite = String(headers['sec-fetch-site'] || headers['Sec-Fetch-Site'] || '').toLowerCase();
@@ -22,6 +23,7 @@ const { resolvePreschoolCurriculum } = require('../preschool-curriculum-mapper')
 const { generateChat, getAiStatus } = require('../ai-provider-router');
 
 module.exports = async function handler(req, res) {
+  if (!(await protectAiRequest(req, res, 'preschool-activity'))) return;
   const aiStatus = getAiStatus();
   const model = aiStatus.model || 'openai/gpt-oss-120b';
 

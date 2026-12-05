@@ -19,15 +19,6 @@
     "en": "AI study workspace grounded in your sources: cited chat, study guides, flashcards and quizzes. New interactive learning overviews are rolling out gradually.",
     "reviewed": "2026-09-24"
    },
-   "chatgpt": {
-    "name": "ChatGPT",
-    "url": "https://chatgpt.com",
-    "minAge": 13,
-    "parentAccountRequired": false,
-    "el": "AI βοηθός γενικής χρήσης. Για σχολική μελέτη σε κατάλληλες ηλικίες προτίμησε το Study Mode, ώστε η συζήτηση να δουλεύει περισσότερο με ερωτήσεις, βήματα και έλεγχο κατανόησης αντί για έτοιμη απάντηση.",
-    "en": "General-purpose AI assistant. For school study at appropriate ages, prefer Study Mode so the conversation uses questions, steps and understanding checks rather than simply handing over an answer.",
-    "reviewed": "2026-09-24"
-   },
    "quizlet": {
     "name": "Quizlet",
     "url": "https://quizlet.com",
@@ -157,17 +148,17 @@
   };
   const ACTIONS = {
     audio: ["notebooklm", "immersive-reader", "astra-ai"],
-    explain: ["notebooklm", "chatgpt"],
-    quickreview: ["notebooklm", "chatgpt", "astra-ai"],
+    explain: ["notebooklm"],
+    quickreview: ["notebooklm", "astra-ai"],
     flashcards: ["quizlet", "anki", "astra-ai"],
-    quiz: ["quizlet", "chatgpt", "astra-ai"],
+    quiz: ["quizlet", "astra-ai"],
     truefalse: ["quizlet", "astra-ai"],
-    oral: ["astra-ai", "chatgpt"],
-    written: ["astra-ai", "chatgpt"],
-    weakspots: ["chatgpt", "quizlet", "astra-ai"],
-    plan: ["astra-ai", "chatgpt", "notebooklm"],
+    oral: ["astra-ai"],
+    written: ["astra-ai"],
+    weakspots: ["quizlet", "astra-ai"],
+    plan: ["astra-ai", "notebooklm"],
   };
-  const FALLBACK = ["chatgpt", "astra-ai"];
+  const FALLBACK = ["astra-ai"];
   // Subject → the catalog's tool for that kind of work (matched on the subject id and its label).
   const SUBJECT_RULES = [
     [/archaia|αρχαι|ancient|latin|λατιν/, []], // classical languages: no catalog tool fits

@@ -94,6 +94,10 @@
         aiPaths: ["Ξέρεις πότε το AI κάνει λάθος;", "AI Διαδρομές: σωστή και ασφαλής χρήση", "Ξεκίνα μια AI Διαδρομή →"],
         video: ["Δημιούργησε εκπαιδευτικό βίντεο", "Από την ύλη ή δικό σου κείμενο/PDF, με ελληνική αφήγηση και υπότιτλους", "Δοκίμασέ το →"]
       },
+      literacyTitle: "Γραμματισμός στην Τεχνητή Νοημοσύνη",
+      literacyFramework: "Ευρωπαϊκό πλαίσιο EU–OECD AI Literacy",
+      literacyDesc: "19 ικανότητες και εκπαιδευτικές δραστηριότητες για υπεύθυνη, κριτική και δημιουργική χρήση της ΤΝ.",
+      literacyLink: "Δες την αντιστοίχιση →",
       trustTitle: "Πώς δουλεύει",
       aiTechSummary: "ⓘ Ποιο AI χρησιμοποιείται;",
       aiTechText: "GPT-OSS 120B μέσω Cloudflare Workers AI, με Groq ως εφεδρικό πάροχο. Το Puter είναι προαιρετική εναλλακτική.",
@@ -162,6 +166,10 @@
         aiPaths: ["Can you tell when AI is wrong?", "AI Paths: using AI wisely and safely", "Start an AI Path →"],
         video: ["Create an educational video", "From the curriculum or your own text/PDF, with Greek narration and subtitles", "Try it →"]
       },
+      literacyTitle: "AI literacy",
+      literacyFramework: "EU–OECD AI Literacy Framework",
+      literacyDesc: "19 competences and learning activities for responsible, critical and creative use of AI.",
+      literacyLink: "Explore the crosswalk →",
       trustTitle: "How it works",
       aiTechSummary: "ⓘ Which AI is used?",
       aiTechText: "GPT-OSS 120B via Cloudflare Workers AI, with Groq as the fallback provider. Puter is an optional alternative.",
@@ -455,12 +463,21 @@
       </ul>`;
   }
 
+  function literacyMarkup(){
+    const c = currentCopy();
+    const href = isEnglish() ? "/en/ai-literacy.html" : "/ai-literacy.html";
+    return `<a class="home-v11-literacy__card" href="${href}">
+      <span class="home-v11-literacy__icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 3 3 7l9 4 9-4-9-4Z"/><path d="M6 9v5c3 3 9 3 12 0V9M21 7v7"/><path d="m8 19 2 2 5-5"/></svg></span>
+      <span class="home-v11-literacy__copy"><span class="home-v11-literacy__framework">${escapeHtml(c.literacyFramework)}</span><h2 id="homeV11LiteracyTitle">${escapeHtml(c.literacyTitle)}</h2><span class="home-v11-literacy__desc">${escapeHtml(c.literacyDesc)}</span></span>
+      <span class="home-v11-literacy__link">${escapeHtml(c.literacyLink)}</span></a>`;
+  }
+
   function trustMarkup(){
     const c = currentCopy();
     return `<h2 class="home-v9-visually-hidden">${escapeHtml(c.trustTitle)}</h2>
       <details class="home-v8-ai__tech" id="homeV8AiTechDetails">
         <summary>${escapeHtml(c.aiTechSummary)}</summary>
-        <p>${escapeHtml(c.aiTechText)} <a href="/ai-transparency.html">${escapeHtml(c.aiTechLink)}</a></p>
+        <p><span data-ai-provider-status>${document.documentElement.lang==="en"?"Checking configuration…":"Έλεγχος ρύθμισης…"}</span> <a href="/ai-transparency.html">${escapeHtml(c.aiTechLink)}</a></p>
       </details>`;
   }
 
@@ -503,7 +520,9 @@
     if(eng && eng.closest("#homeV11Paths")) eng.remove();
     const paths = ensureSection(shell, "homeV11Paths", "home-v11-section home-v11-paths", "homeV11PathsTitle", pathsMarkup());
     ensureEngSection(paths.querySelector("#homeV11EngSlot"), eng);
-    ensureSection(shell, "homeV9More", "home-v11-section home-v9-more home-v11-more", "homeV9MoreTitle", moreMarkup());
+    const more = ensureSection(shell, "homeV9More", "home-v11-section home-v9-more home-v11-more", "homeV9MoreTitle", moreMarkup());
+    const literacy = ensureSection(shell, "homeV11Literacy", "home-v11-literacy", "homeV11LiteracyTitle", literacyMarkup());
+    if(literacy.nextElementSibling !== more) shell.insertBefore(literacy, more);
     const trust = ensureSection(shell, "homeV11Trust", "home-v11-trust", "", trustMarkup());
     const notGuide = document.querySelector("#zoneSelectView .not-guide-box");
     if(notGuide && notGuide.parentElement !== trust) trust.insertBefore(notGuide, trust.firstChild.nextSibling);

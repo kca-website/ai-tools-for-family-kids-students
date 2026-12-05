@@ -108,7 +108,7 @@ assert.match(study, /if\(interactiveTotal&&specialAdaptations\(\)\)interactiveTo
 assert.match(study, /function specialAdaptations\(\)\{return \$\('zone'\)\.value==='special'\|\|/);
 assert.doesNotMatch(study, /\$\('standardStudyFields'\)\.classList\.toggle\('hidden',special\)/, "special no longer redirects away");
 const summary = fs.readFileSync(new URL("../api/source-summary.js", import.meta.url), "utf8");
-assert.match(summary, /const simple = SPECIAL_SECTIONS\.has\(sid\);/);
+assert.match(summary, /const simple = SPECIAL_SECTIONS\.has\(sid\) \|\| \(explanation && req\.body\?\.readingStyle === 'plain'\);/);
 assert.match(summary, /\.\.\.\(simple \? \{ learner: 'special-education-v3' \} : \{\}\)/);
 
 // UAT fixes: Ε.Α.Ε. lessons use the normal official text, tolerant (still verbatim) evidence matching,

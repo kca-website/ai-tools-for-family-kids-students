@@ -1614,3 +1614,17 @@ html.home-v11 .home-v11-steps li span{display:grid;place-items:center;flex:0 0 2
 /* v11.4: EPAL pathway hint */
 html.home-v11 .home-v11-question__hint--epal{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:12px;background:#FFFFFF;border:1.5px solid #1D5D8C;color:#123E5E;font-weight:700;}
 html.home-v11 .home-v11-question__hint--epal::before{content:"";width:8px;height:8px;border-radius:50%;background:#1D5D8C;flex:0 0 8px;}
+
+/* EU–OECD learning crosswalk: standalone, compact educational feature. */
+html.home-v11 #homeV11Literacy{margin:28px 0 0;min-width:0;}
+html.home-v11 .home-v11-literacy__card{display:grid;grid-template-columns:48px minmax(0,1fr) auto;align-items:center;gap:14px 18px;padding:18px 20px;box-sizing:border-box;border:1px solid #D2E0EC;border-radius:16px;background:#F2F7FC;color:#17202B!important;text-decoration:none!important;}
+html.home-v11 .home-v11-literacy__card:hover{border-color:#1D5D8C;background:#EAF3FA;}
+html.home-v11 .home-v11-literacy__card:focus-visible{outline:3px solid #1D5D8C;outline-offset:3px;}
+html.home-v11 .home-v11-literacy__icon{display:grid;place-items:center;width:48px;height:48px;border-radius:12px;background:#DCEBF7;color:#1D5D8C;}
+html.home-v11 .home-v11-literacy__copy{display:flex;flex-direction:column;gap:4px;min-width:0;text-align:left;overflow-wrap:anywhere;}
+html.home-v11 .home-v11-literacy__framework{font-size:.77rem;line-height:1.35;font-weight:650;color:#38536B;}
+html.home-v11 .home-v11-literacy__copy h2{margin:0;font:800 1.03rem/1.35 var(--ui-sans, Commissioner, system-ui, sans-serif);color:#17202B;}
+html.home-v11 .home-v11-literacy__desc{font-size:.86rem;line-height:1.45;color:#475263;}
+html.home-v11 .home-v11-literacy__link{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 13px;border:1px solid #A8C3D9;border-radius:10px;background:#FFFFFF;color:#123E5E;font-weight:750;font-size:.86rem;text-align:center;}
+@media(max-width:680px){html.home-v11 .home-v11-literacy__card{grid-template-columns:40px minmax(0,1fr);gap:10px 12px;padding:14px;}html.home-v11 .home-v11-literacy__icon{width:40px;height:40px;}html.home-v11 .home-v11-literacy__link{grid-column:2;justify-self:start;}html.home-v11 #homeV11Literacy{margin-top:24px;}}
+@media(max-width:340px){html.home-v11 .home-v11-literacy__link{grid-column:1/-1;justify-self:stretch;}}

@@ -4,6 +4,8 @@ window.AITOOLSKIDS_SITE_META = Object.freeze({
   toolCatalogAuditDate: "2026-09-28",
   toolCatalogAuditLabelEl: "Τελευταίος πλήρης έλεγχος καταλόγου εργαλείων: 28 Σεπτεμβρίου 2026",
   toolCatalogAuditLabelEn: "Last full tool-catalog review: 28 September 2026",
+  independentSafetyReviewDate: "2026-12-05",
+  aiLiteracyCrosswalkDate: "2026-12-05",
   signLanguageConceptCount: 167,
   canonicalToolCount: 43,
   publicAgeRange: "4–18"

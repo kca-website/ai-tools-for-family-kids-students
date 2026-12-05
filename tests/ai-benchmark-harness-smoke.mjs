@@ -8,7 +8,9 @@ import { execFileSync } from 'node:child_process';
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const out = fs.mkdtempSync(path.join(os.tmpdir(), 'ai-bench-'));
-const env = { ...process.env };
+const env = { ...process.env, AI_API_IP_PER_MINUTE: '1000', AI_API_GLOBAL_PER_MINUTE: '1000', AI_API_GLOBAL_DAILY_LIMIT: '3000', AI_API_GLOBAL_MONTHLY_LIMIT: '30000' };
+// Offline mock replays 64 cases in one process. Production limits are unchanged.
+for (const key of ['VERCEL_ENV','AI_RATE_LIMIT_REQUIRED','AI_API_DISABLED','UPSTASH_REDIS_REST_URL','UPSTASH_REDIS_REST_TOKEN','AI_RATE_LIMIT_SECRET']) delete env[key];
 delete env.CLOUDFLARE_LLM_ACCOUNT_ID;
 delete env.CLOUDFLARE_LLM_AI_TOKEN;
 delete env.GROQ_API_KEY;

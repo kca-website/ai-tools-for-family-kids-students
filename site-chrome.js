@@ -30,7 +30,7 @@
       footerText: "Ανεξάρτητο έργο. Δεν αποτελεί επίσημο προϊόν ή συνεργασία κανενός παρόχου AI. Οι λειτουργίες AI είναι προαιρετικές και τεκμηριώνονται στη Διαφάνεια AI.",
       privacy: "Πολιτική Απορρήτου", accessibility: "Προσβασιμότητα εργαλείων", transparency: "Διαφάνεια AI", school: "Χρήση AI στο σχολείο", guides: "Οδηγοί ανά βαθμίδα και μάθημα", about: "Ποιοι είμαστε / FAQ",
       privacyHref: "/privacy-policy.html", accessibilityHref: "/accessibility.html", transparencyHref: "/ai-transparency.html", schoolHref: "/school-ai-use.html", guidesHref: "/ai-ergaleia-gia-mathites.html", aboutHref: "/about.html",
-      methodology: "Πώς επιλέγουμε & ελέγχουμε τα εργαλεία", report: "Βρήκες λάθος ή παλιωμένη πληροφορία; ↗",
+      literacy: "Αντιστοίχιση EU–OECD AI Literacy", literacyHref: "/ai-literacy.html", methodology: "Πώς επιλέγουμε & ελέγχουμε τα εργαλεία", report: "Βρήκες λάθος ή παλιωμένη πληροφορία; ↗",
       thanks: "Ευχαριστίες στο", thanksNote: "για τη δωρεάν τεχνογνωσία και το αφιέρωμα."
     },
     en: {
@@ -40,7 +40,7 @@
       footerText: "Independent project. It is not an official product or partnership of any AI provider. AI features are optional and documented in AI Transparency.",
       privacy: "Privacy Policy", accessibility: "Tool accessibility", transparency: "AI transparency", school: "AI use at school", guides: "Guides by level and subject", about: "About us / FAQ",
       privacyHref: "/en/privacy-policy.html", accessibilityHref: "/en/accessibility.html", transparencyHref: "/en/ai-transparency.html", schoolHref: "/en/school-ai-use.html", guidesHref: "/en/ai-tools-for-students.html", aboutHref: "/en/about.html",
-      methodology: "How we select & verify tools", report: "Report outdated information ↗",
+      literacy: "EU–OECD AI Literacy crosswalk", literacyHref: "/en/ai-literacy.html", methodology: "How we select & verify tools", report: "Report outdated information ↗",
       thanks: "Thanks to", thanksNote: "for the free know-how and the feature."
     }
   };
@@ -411,7 +411,7 @@
           <p class="chrome-footer__brand">${robotMark()}aitools4kids.gr<a class="fb-link" href="https://www.facebook.com/profile.php?id=61594298925270" target="_blank" rel="noopener noreferrer" aria-label="Facebook · Aitools4kids" title="Facebook"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.25h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07z"/></svg></a></p>
           <p data-chrome="footerText"></p>
           ${audit ? '<p class="chrome-footer__audit" data-chrome-audit></p>' : ""}
-          <p class="chrome-footer__extra"><a href="/methodology.html" data-chrome="methodology"></a> · <a href="/report-error.html" data-chrome="report"></a></p>
+          <p class="chrome-footer__extra"><a href="/methodology.html" data-chrome="methodology"></a> · <a href="/ai-literacy.html" data-chrome="literacy" data-chrome-href="literacyHref"></a> · <a href="/report-error.html" data-chrome="report"></a></p>
         </div>
         <nav class="chrome-footer__links" data-chrome-aria="footerLabel">
           <a href="/privacy-policy.html" data-chrome="privacy" data-chrome-href="privacyHref"></a>

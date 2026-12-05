@@ -1,3 +1,4 @@
+const { protectAiRequest } = require('../ai-request-security');
 const { generateChat, getAiStatus } = require('../ai-provider-router');
 const { checkAnswer, MAX_ANSWER_CHARS, MAX_SOURCE_CHARS } = require('../ai-answer-check');
 
@@ -16,6 +17,7 @@ function createHandler(dependencies = {}) {
   const status = dependencies.status || getAiStatus;
   const resolve = dependencies.resolve || ((...args) => require('./schoolbook-source').resolveOfficialSchoolbookSource(...args));
   return async function handler(req, res) {
+  if (!(await protectAiRequest(req, res, 'check-ai-answer'))) return;
     res.setHeader('Cache-Control', 'no-store');
     if (req.method !== 'POST') { res.setHeader('Allow', 'POST'); return res.status(405).json({ error: 'method_not_allowed' }); }
     if (!browserRequestAllowed(req)) return res.status(403).json({ error: 'cross_site_request_blocked' });

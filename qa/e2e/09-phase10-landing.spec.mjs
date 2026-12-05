@@ -106,3 +106,18 @@ test.describe('phase 10 landing pages', () => {
     expect(failures).toEqual([]);
   });
 });
+
+
+test('AI literacy has its own responsive homepage feature, separate from the disclaimer',async({page})=>{
+  await page.goto('/');
+  const feature=page.locator('#homeV11Literacy');
+  await expect(feature).toBeVisible();
+  await expect(feature.locator('a')).toHaveAttribute('href','/ai-literacy.html');
+  await expect(page.locator('#homeV11Trust a[href*="ai-literacy"]')).toHaveCount(0);
+  expect(await feature.evaluate(el=>el.nextElementSibling?.id)).toBe('homeV9More');
+  expect(await feature.evaluate(el=>{const r=el.getBoundingClientRect();return r.left>=-1&&r.right<=innerWidth+1&&el.scrollWidth<=el.clientWidth+1;})).toBeTruthy();
+  await page.locator('#langEn').click();
+  await expect(feature.locator('a')).toHaveAttribute('href','/en/ai-literacy.html');
+  await expect(feature.locator('h2')).toHaveText('AI literacy');
+  await expect(page.locator('#homeV11Literacy')).toHaveCount(1);
+});

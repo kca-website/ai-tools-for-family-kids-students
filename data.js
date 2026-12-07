@@ -1233,6 +1233,243 @@ const TOOLS = {
     "freeUseLabelEl": "Δωρεάν με όρια · μη εμπορικά",
     "freeUseLabelEn": "Free with limits · non-commercial"
   },
+  "dwrean-voice-studio": {
+    "id": "dwrean-voice-studio",
+    "name": "dwrean Voice Studio",
+    "url": "https://github.com/dwrean-net/dwrean-voice-studio",
+    "category": "creative",
+    "logo": null,
+    "minAge": 18,
+    "minAgeNote": "18+ ως σύσταση του οδηγού: εγκατάσταση και χειρισμός από ενήλικα. Δεν είναι όρος της άδειας MIT.",
+    "minAgeNoteEn": "18+ guide recommendation: installation and operation by an adult, not a condition of the MIT licence.",
+    "shortDescEl": "Ελληνική αφήγηση κειμένων σε MP3 ή WAV σε υπολογιστή Windows.",
+    "shortDescEn": "Greek text-to-speech narration to MP3 or WAV on Windows.",
+    "isAi": true,
+    "isGreek": true,
+    "lastReviewed": "2026-12-07",
+    "lastReviewedEl": "7 Δεκεμβρίου 2026",
+    "lastReviewedEn": "7 December 2026",
+    "auditSource": "https://github.com/dwrean-net/dwrean-voice-studio",
+    "nutritionSources": [
+      "https://github.com/dwrean-net/dwrean-voice-studio",
+      "https://github.com/dwrean-net/dwrean-voice-studio/blob/main/LICENSE",
+      "https://github.com/dwrean-net/dwrean-voice-studio/blob/main/docs/PRIVACY.el.md",
+      "https://github.com/dwrean-net/dwrean-voice-studio/blob/main/THIRD_PARTY_NOTICES.md"
+    ],
+    "nutritionFacts": {
+      "costEl": "Δωρεάν χωρίς συνδρομή, λογαριασμό ή API. Ο κώδικας έχει άδεια MIT· τα μοντέλα και οι εξαρτήσεις έχουν χωριστές άδειες. Windows 10/11 x64, προτείνονται 8 GB RAM και 3 GB χώρου.",
+      "costEn": "Free without subscription, account or API. Code is MIT licensed; models and dependencies have separate licences. Windows 10/11 x64; 8 GB RAM and 3 GB disk space recommended.",
+      "accountEl": "Χωρίς λογαριασμό· σύνδεση για αρχική προετοιμασία",
+      "accountEn": "No account; internet for initial setup",
+      "greekEl": "Ελληνικό περιβάλλον και ομιλία",
+      "greekEn": "Greek interface and speech"
+    },
+    "freeUseLabelEl": "Δωρεάν τοπικά",
+    "freeUseLabelEn": "Free locally",
+    "discoverySource": "https://www.dwrean.net/2026/12/dwrean-voice-studio-greek-text-to-speech.html"
+  },
+  "audacity-openvino": {
+    "id": "audacity-openvino",
+    "name": "Audacity + OpenVINO",
+    "url": "https://www.audacityteam.org/download/openvino/",
+    "category": "creative",
+    "logo": null,
+    "minAge": 18,
+    "minAgeNote": "18+ ως σύσταση για εγκατάσταση και χειρισμό των πρόσθετων από ενήλικα.",
+    "minAgeNoteEn": "18+ recommendation for adult installation and operation of plugins.",
+    "shortDescEl": "Επεξεργασία ήχου, μείωση θορύβου και απομαγνητοφώνηση με συμβατά πρόσθετα AI.",
+    "shortDescEn": "Audio editing, noise reduction and transcription with compatible AI plugins.",
+    "isAi": true,
+    "isGreek": false,
+    "lastReviewed": "2026-12-07",
+    "lastReviewedEl": "7 Δεκεμβρίου 2026",
+    "lastReviewedEn": "7 December 2026",
+    "auditSource": "https://www.audacityteam.org/download/openvino/",
+    "nutritionSources": [
+      "https://www.audacityteam.org/download/openvino/",
+      "https://www.audacityteam.org/legal/privacy-notice/",
+      "https://www.audacityteam.org/"
+    ],
+    "nutritionFacts": {
+      "costEl": "Δωρεάν Audacity (GPL) και πρόσθετα AI OpenVINO. Δεν χρειάζεται συνδρομή για τοπική επεξεργασία. Οι ξεχωριστές online υπηρεσίες δεν περιλαμβάνονται στην πρόταση.",
+      "costEn": "Free Audacity (GPL) and OpenVINO AI plugins. No subscription for local processing. Separate online services are not part of this recommendation.",
+      "accountEl": "Χωρίς λογαριασμό για τοπική επεξεργασία",
+      "accountEn": "No account for local editing",
+      "greekEl": "Δοκίμασε ελληνική απομαγνητοφώνηση και διόρθωσε το κείμενο",
+      "greekEn": "Test Greek transcription and correct the text"
+    },
+    "freeUseLabelEl": "Δωρεάν τοπικά",
+    "freeUseLabelEn": "Free locally",
+    "discoverySource": "https://www.dwrean.net/2026/09/dorean-katharismos-ixou-me-ai.html"
+  },
+  "stellarium": {
+    "id": "stellarium",
+    "name": "Stellarium (desktop)",
+    "url": "https://stellarium.org/el/",
+    "category": "learning-tool",
+    "logo": null,
+    "minAge": 9,
+    "minAgeNote": "9+ παιδαγωγική σύσταση, με ενήλικα για εγκατάσταση και καθοδήγηση στο Δημοτικό. Δεν αποτελεί όρο άδειας.",
+    "minAgeNoteEn": "9+ educational recommendation, with adult installation and guidance in primary school. Not a licence condition.",
+    "shortDescEl": "Ψηφιακό πλανητάριο για παρατήρηση του ουρανού και της κίνησης των ουράνιων σωμάτων.",
+    "shortDescEn": "Desktop planetarium for observing the sky and celestial motion.",
+    "isAi": false,
+    "isGreek": false,
+    "lastReviewed": "2026-12-07",
+    "lastReviewedEl": "7 Δεκεμβρίου 2026",
+    "lastReviewedEn": "7 December 2026",
+    "auditSource": "https://stellarium.org/el/",
+    "nutritionSources": [
+      "https://stellarium.org/el/",
+      "https://github.com/Stellarium/stellarium/wiki/FAQ",
+      "https://stellarium.com/terms-of-use/"
+    ],
+    "nutritionFacts": {
+      "costEl": "Η έκδοση υπολογιστή είναι δωρεάν λογισμικό GPL. Η εφαρμογή κινητού είναι διαφορετική έκδοση με προαιρετικές πληρωμένες λειτουργίες· δεν προτείνουμε αγορά.",
+      "costEn": "The desktop version is free GPL software. Mobile is a separate version with optional paid features; no purchase recommended.",
+      "accountEl": "Χωρίς λογαριασμό για βασική χρήση υπολογιστή",
+      "accountEn": "No account for basic desktop use",
+      "greekEl": "Ελληνική επίσημη σελίδα· έλεγξε τη γλώσσα της εγκατάστασης",
+      "greekEn": "Official Greek page; check installed language"
+    },
+    "freeUseLabelEl": "Δωρεάν υπολογιστή",
+    "freeUseLabelEn": "Free desktop",
+    "discoverySource": "https://www.dwrean.net/2009/07/stellarium-0102.html"
+  },
+  "avogadro": {
+    "id": "avogadro",
+    "name": "Avogadro",
+    "url": "https://avogadro.cc/",
+    "category": "learning-tool",
+    "logo": null,
+    "minAge": 13,
+    "minAgeNote": "13+ παιδαγωγική σύσταση για Γυμνάσιο και Λύκειο· δεν είναι όρος της άδειας. Εγκατάσταση με ενήλικα.",
+    "minAgeNoteEn": "13+ educational recommendation for secondary school, not a licence condition. Adult-assisted installation.",
+    "shortDescEl": "Κατασκευή και τρισδιάστατη προβολή μοριακών μοντέλων για Χημεία.",
+    "shortDescEn": "Build and view three-dimensional molecular models for chemistry.",
+    "isAi": false,
+    "isGreek": false,
+    "lastReviewed": "2026-12-07",
+    "lastReviewedEl": "7 Δεκεμβρίου 2026",
+    "lastReviewedEn": "7 December 2026",
+    "auditSource": "https://avogadro.cc/",
+    "nutritionSources": [
+      "https://avogadro.cc/",
+      "https://avogadro.cc/install/"
+    ],
+    "nutritionFacts": {
+      "costEl": "Δωρεάν λογισμικό ανοικτού κώδικα με άδεια BSD 3-clause. Δεν χρειάζεται συνδρομή για την τοπική εφαρμογή.",
+      "costEn": "Free open-source software under the BSD 3-clause licence. No subscription for the local app.",
+      "accountEl": "Χωρίς λογαριασμό για βασική τοπική χρήση",
+      "accountEn": "No account for basic local use",
+      "greekEl": "Η οπτική χρήση δεν απαιτεί ελληνικό κείμενο· δεν επιβεβαιώθηκε ελληνική διεπαφή",
+      "greekEn": "Visual use does not require Greek text; Greek interface not verified"
+    },
+    "freeUseLabelEl": "Δωρεάν υπολογιστή",
+    "freeUseLabelEn": "Free desktop",
+    "discoverySource": "https://www.dwrean.net/2025/07/ta-kalitera-dorean-kai-open-source-programmata-part4.html?m=1"
+  },
+  "openboard": {
+    "id": "openboard",
+    "name": "OpenBoard",
+    "url": "https://www.openboard.ch/en",
+    "category": "learning-tool",
+    "logo": null,
+    "minAge": 18,
+    "minAgeNote": "18+ ως σύσταση για προετοιμασία και χειρισμό από γονέα ή εκπαιδευτικό. Οι μαθητές συμμετέχουν στην καθοδηγούμενη δραστηριότητα.",
+    "minAgeNoteEn": "18+ recommendation for parent/teacher preparation and operation. Pupils take part in the guided activity.",
+    "shortDescEl": "Διαδραστικός πίνακας για παρουσίαση, σχεδίαση και σημειώσεις πάνω σε εκπαιδευτικό υλικό.",
+    "shortDescEn": "Interactive whiteboard for presenting, drawing and annotating teaching material.",
+    "isAi": false,
+    "isGreek": false,
+    "lastReviewed": "2026-12-07",
+    "lastReviewedEl": "7 Δεκεμβρίου 2026",
+    "lastReviewedEn": "7 December 2026",
+    "auditSource": "https://www.openboard.ch/en",
+    "nutritionSources": [
+      "https://www.openboard.ch/en",
+      "https://github.com/OpenBoard-org/OpenBoard"
+    ],
+    "nutritionFacts": {
+      "costEl": "Δωρεάν εφαρμογή ανοικτού κώδικα GPLv3 για υπολογιστή, χωρίς υποχρεωτική συνδρομή.",
+      "costEn": "Free GPLv3 open-source desktop application, without a required subscription.",
+      "accountEl": "Χωρίς λογαριασμό για βασική τοπική χρήση",
+      "accountEn": "No account for basic local use",
+      "greekEl": "Δεν επιβεβαιώθηκε πλήρης ελληνική διεπαφή· μπορείς να δοκιμάσεις ελληνικές σημειώσεις",
+      "greekEn": "Full Greek interface not verified; test Greek annotations"
+    },
+    "freeUseLabelEl": "Δωρεάν υπολογιστή",
+    "freeUseLabelEn": "Free desktop",
+    "discoverySource": "https://www.dwrean.net/2025/02/openboard.html"
+  },
+  "tux-paint": {
+    "id": "tux-paint",
+    "name": "Tux Paint",
+    "url": "https://tuxpaint.org/?lang=el_GR",
+    "category": "creative",
+    "logo": null,
+    "minAge": 3,
+    "minAgeNote": "3–12 ετών: ηλικιακό κοινό που αναφέρει ο δημιουργός, όχι περιορισμός άδειας. Εγκατάσταση από ενήλικα· καθοδήγηση για μικρότερα παιδιά.",
+    "minAgeNoteEn": "Ages 3–12: intended audience stated by the developer, not a licence restriction. Adult installation and guidance for younger children.",
+    "shortDescEl": "Τοπική ζωγραφική με πινέλα, σφραγίδες και εφέ για παιδιά.",
+    "shortDescEn": "Local drawing with brushes, stamps and effects for children.",
+    "isAi": false,
+    "isGreek": false,
+    "lastReviewed": "2026-12-07",
+    "lastReviewedEl": "7 Δεκεμβρίου 2026",
+    "lastReviewedEn": "7 December 2026",
+    "auditSource": "https://tuxpaint.org/?lang=el_GR",
+    "nutritionSources": [
+      "https://tuxpaint.org/?lang=el_GR",
+      "https://tuxpaint.org/download/",
+      "https://tuxpaint.org/docs/en/html/README.html"
+    ],
+    "nutritionFacts": {
+      "costEl": "Δωρεάν, χωρίς διαφημίσεις, ανοικτού κώδικα (GPL). Προτείνουμε την επίσημη έκδοση υπολογιστή· δεν απαιτείται αγορά εφαρμογής.",
+      "costEn": "Free, ad-free, open source (GPL). We recommend the official desktop version; no app purchase required.",
+      "accountEl": "Χωρίς λογαριασμό· λειτουργεί τοπικά",
+      "accountEn": "No account; runs locally",
+      "greekEl": "Επίσημη ελληνική σελίδα και ελληνική μετάφραση",
+      "greekEn": "Official Greek page and Greek translation"
+    },
+    "freeUseLabelEl": "Δωρεάν υπολογιστή",
+    "freeUseLabelEn": "Free desktop",
+    "discoverySource": "https://www.dwrean.net/2025/07/ta-kalitera-dorean-kai-open-source-programmata-part4.html?m=1"
+  },
+  "crossword-labs": {
+    "id": "crossword-labs",
+    "name": "Crossword Labs",
+    "url": "https://crosswordlabs.com/",
+    "category": "learning-tool",
+    "logo": null,
+    "minAge": 18,
+    "minAgeNote": "Ο πάροχος απαγορεύει εγγραφή κάτω των 13. Ο οδηγός προτείνει 18+ για δημιουργία/εκτύπωση από ενήλικα και επίλυση στο χαρτί από παιδιά.",
+    "minAgeNoteEn": "The provider prohibits registration under 13. The guide recommends 18+ for adult creation/printing, with children solving on paper.",
+    "shortDescEl": "Δημιουργία και εκτύπωση σταυρολέξων με λέξεις και ορισμούς που εισάγει ο ενήλικας.",
+    "shortDescEn": "Create and print crosswords with words and clues supplied by an adult.",
+    "isAi": false,
+    "isGreek": false,
+    "lastReviewed": "2026-12-07",
+    "lastReviewedEl": "7 Δεκεμβρίου 2026",
+    "lastReviewedEn": "7 December 2026",
+    "auditSource": "https://crosswordlabs.com/about",
+    "nutritionSources": [
+      "https://crosswordlabs.com/about",
+      "https://crosswordlabs.com/legal",
+      "https://crosswordlabs.com/"
+    ],
+    "nutritionFacts": {
+      "costEl": "Δωρεάν δημιουργία και εκτύπωση δημόσιου σταυρολέξου χωρίς εγγραφή. Ιδιωτικότητα/πρόσθετες επιλογές συνδέονται με προαιρετική πληρωμένη ιδιότητα μέλους. Μην αγοράζεις συνδρομή.",
+      "costEn": "Free creation and printing of public crosswords without registration. Privacy/additional options are tied to optional paid membership. Do not buy membership.",
+      "accountEl": "Χωρίς εγγραφή για δημόσιο σταυρόλεξο",
+      "accountEn": "No registration for a public crossword",
+      "greekEl": "Η ελληνική γραφή χρειάζεται δοκιμή πριν την εκτύπωση",
+      "greekEn": "Test Greek text before printing"
+    },
+    "freeUseLabelEl": "Δωρεάν δημόσια σταυρόλεξα",
+    "freeUseLabelEn": "Free public crosswords",
+    "discoverySource": "https://www.dwrean.net/2025/10/online-crosswordlabs.html"
+  },
 };
 
 /**
@@ -1446,6 +1683,60 @@ const PATHS = {
           "cautionEl": "18+ υποχρεωτικό όριο των όρων ElevenLabs για τον ΕΟΧ. Δεν επιτρέπεται άμεση χρήση από ανηλίκους ούτε με συναίνεση γονέα. Μην κλωνοποιείς φωνές μαθητών ή άλλων προσώπων. Μην χρησιμοποιείς το δωρεάν αποτέλεσμα εμπορικά.",
           "cautionEn": "18+ mandatory under ElevenLabs EEA terms. No direct use by minors even with guardian consent. Do not clone student or other people's voices. Do not use free output commercially."
         },
+        {
+          "toolId": "dwrean-voice-studio",
+          "useCaseEl": "Ελληνική αφήγηση κειμένων σε MP3 ή WAV σε υπολογιστή Windows.",
+          "useCaseEn": "Greek text-to-speech narration to MP3 or WAV on Windows.",
+          "howToEl": "Ο εκπαιδευτικός μπορεί να μετατρέψει δικό του σύντομο κείμενο σε αφήγηση. Έλεγξε αριθμούς, ονόματα και προφορά πριν το δώσεις στους μαθητές.",
+          "howToEn": "A teacher can turn a short original text into narration. Check numbers, names and pronunciation before sharing with pupils.",
+          "cautionEl": "18+ ως σύσταση του οδηγού: εγκατάσταση και χειρισμός από ενήλικα. Δεν είναι όρος της άδειας MIT. Το εκτελέσιμο δεν έχει ψηφιακή υπογραφή. Χρησιμοποίησε μόνο την επίσημη πηγή, έλεγξε SHA-256 και έγκριση διαχειριστή πριν από εγκατάσταση. Ο δημιουργός δηλώνει τοπική επεξεργασία χωρίς τηλεμετρία· κείμενα, ήχος και logs αποθηκεύονται χωρίς κρυπτογράφηση. Μην εισάγεις προσωπικά δεδομένα. Δεν πραγματοποιήθηκε ανεξάρτητος έλεγχος του εκτελέσιμου.",
+          "cautionEn": "18+ guide recommendation: installation and operation by an adult, not a condition of the MIT licence. The executable is unsigned. Use only the official source, verify SHA-256 and obtain administrator approval before installation. The author reports local processing without telemetry; text, audio and logs are stored unencrypted. Do not enter personal data. No independent executable audit was performed."
+        },
+        {
+          "toolId": "audacity-openvino",
+          "useCaseEl": "Επεξεργασία ήχου, μείωση θορύβου και απομαγνητοφώνηση με συμβατά πρόσθετα AI.",
+          "useCaseEn": "Audio editing, noise reduction and transcription with compatible AI plugins.",
+          "howToEl": "Ηχογράφησε δική σου αφήγηση, δοκίμασε μείωση θορύβου και έλεγξε την απομαγνητοφώνηση πριν τη χρησιμοποιήσεις ως υπότιτλους.",
+          "howToEn": "Record your own narration, try noise suppression and check the transcript before using it as captions.",
+          "cautionEl": "18+ ως σύσταση για εγκατάσταση και χειρισμό των πρόσθετων από ενήλικα. Έλεγξε τη συμβατότητα της έκδοσης Audacity και του πρόσθετου πριν από εγκατάσταση· η επίσημη σελίδα προειδοποιεί για ασυμβατότητα με νεότερες εκδόσεις. Χρησιμοποίησε τοπική αποθήκευση, όχι cloud sharing. Έλεγξε τις επιλογές ενημερώσεων και αναφορών σφαλμάτων. Μην ανεβάζεις φωνές μαθητών.",
+          "cautionEn": "18+ recommendation for adult installation and operation of plugins. Check Audacity/plugin version compatibility before installation; the official page warns of incompatibility with newer versions. Save locally rather than in the cloud. Review update and crash-report settings. Do not upload student voices."
+        },
+        {
+          "toolId": "stellarium",
+          "useCaseEl": "Ψηφιακό πλανητάριο για παρατήρηση του ουρανού και της κίνησης των ουράνιων σωμάτων.",
+          "useCaseEn": "Desktop planetarium for observing the sky and celestial motion.",
+          "howToEl": "Επίλεξε μια πόλη και δύο ώρες της ίδιας νύχτας. Σύγκρινε τη θέση της Σελήνης και των αστερισμών και εξήγησε τι παρατηρείς.",
+          "howToEn": "Choose a city and two times on the same night. Compare the Moon and constellations and explain what you notice.",
+          "cautionEl": "9+ παιδαγωγική σύσταση, με ενήλικα για εγκατάσταση και καθοδήγηση στο Δημοτικό. Δεν αποτελεί όρο άδειας. Είναι προσομοίωση, όχι πραγματική εικόνα του ουρανού. Προτίμησε χειροκίνητη επιλογή πόλης αντί ακριβούς τοποθεσίας. Ο ενήλικας κατεβάζει την έκδοση υπολογιστή από την επίσημη σελίδα.",
+          "cautionEn": "9+ educational recommendation, with adult installation and guidance in primary school. Not a licence condition. This is a simulation, not a live image of the sky. Choose a city manually rather than sharing precise location. An adult downloads the desktop version from the official site."
+        },
+        {
+          "toolId": "openboard",
+          "useCaseEl": "Διαδραστικός πίνακας για παρουσίαση, σχεδίαση και σημειώσεις πάνω σε εκπαιδευτικό υλικό.",
+          "useCaseEn": "Interactive whiteboard for presenting, drawing and annotating teaching material.",
+          "howToEl": "Άνοιξε ένα επιτρεπόμενο εκπαιδευτικό PDF, σημείωσε βασικά σημεία και ζήτησε από τους μαθητές να εξηγήσουν τις συνδέσεις.",
+          "howToEn": "Open a permitted educational PDF, annotate key points and ask pupils to explain the connections.",
+          "cautionEl": "18+ ως σύσταση για προετοιμασία και χειρισμό από γονέα ή εκπαιδευτικό. Οι μαθητές συμμετέχουν στην καθοδηγούμενη δραστηριότητα. Μην εμφανίζεις προσωπικά στοιχεία μαθητών. Χρησιμοποίησε τοπικά αρχεία και έλεγξε ξεχωριστά εξωτερικές ιστοσελίδες πριν τις προβάλλεις.",
+          "cautionEn": "18+ recommendation for parent/teacher preparation and operation. Pupils take part in the guided activity. Do not display pupil personal information. Use local files and check external websites before showing them."
+        },
+        {
+          "toolId": "tux-paint",
+          "useCaseEl": "Τοπική ζωγραφική με πινέλα, σφραγίδες και εφέ για παιδιά.",
+          "useCaseEn": "Local drawing with brushes, stamps and effects for children.",
+          "howToEl": "Δημιούργησε μια εικόνα με τρία σχήματα ή ζωγράφισε μια σκηνή από την ιστορία που διάβασες. Περιέγραψε την εικόνα με δικά σου λόγια.",
+          "howToEn": "Make a picture using three shapes or draw a scene from a story you read. Describe the picture in your own words.",
+          "cautionEl": "3–12 ετών: ηλικιακό κοινό που αναφέρει ο δημιουργός, όχι περιορισμός άδειας. Εγκατάσταση από ενήλικα· καθοδήγηση για μικρότερα παιδιά. Είναι εργαλείο ζωγραφικής, όχι γενετική AI. Ο ενήλικας επιλέγει την επίσημη έκδοση και ρυθμίζει τον ήχο και το μέγεθος οθόνης για το παιδί.",
+          "cautionEn": "Ages 3–12: intended audience stated by the developer, not a licence restriction. Adult installation and guidance for younger children. It is a drawing tool, not generative AI. An adult selects the official version and adjusts sound and screen size for the child."
+        },
+        {
+          "toolId": "crossword-labs",
+          "useCaseEl": "Δημιουργία και εκτύπωση σταυρολέξων με λέξεις και ορισμούς που εισάγει ο ενήλικας.",
+          "useCaseEn": "Create and print crosswords with words and clues supplied by an adult.",
+          "howToEl": "Γράψε 8–10 όρους από το μάθημα και δικούς σου σύντομους ορισμούς, εκτύπωσε το σταυρόλεξο και δώσε το στο παιδί.",
+          "howToEn": "Enter 8–10 terms from the lesson with your own short clues, print the crossword and give it to the child.",
+          "cautionEl": "Ο πάροχος απαγορεύει εγγραφή κάτω των 13. Ο οδηγός προτείνει 18+ για δημιουργία/εκτύπωση από ενήλικα και επίλυση στο χαρτί από παιδιά. Τα δωρεάν σταυρόλεξα είναι δημόσια. Μην εισάγεις προσωπικά ή εμπιστευτικά δεδομένα, ονόματα ή υλικό χωρίς δικαιώματα· οι όροι προβλέπουν ευρεία άδεια χρήσης του περιεχομένου και διαβίβαση στις ΗΠΑ. Δεν προτείνεται αναζήτηση άγνωστων δημόσιων σταυρολέξων από παιδιά.",
+          "cautionEn": "The provider prohibits registration under 13. The guide recommends 18+ for adult creation/printing, with children solving on paper. Free crosswords are public. Do not enter personal/confidential data, names or material without rights; the terms grant a broad content licence and allow transfers to the US. Children should not browse unknown public puzzles."
+        },
       ],
     },
     student: {
@@ -1534,6 +1825,15 @@ const PATHS = {
           howToEn: "Search the topic you are studying, choose one image/object/virtual visit, then explain what you learned in your own words.",
           cautionEl: "Μην θεωρείς κάθε σελίδα μέρος της εξεταστέας ύλης· το σχολικό βιβλίο είναι η βάση.",
           cautionEn: "Do not assume every page is part of your syllabus; the textbook remains the base.",
+        },
+        {
+          "toolId": "tux-paint",
+          "useCaseEl": "Τοπική ζωγραφική με πινέλα, σφραγίδες και εφέ για παιδιά.",
+          "useCaseEn": "Local drawing with brushes, stamps and effects for children.",
+          "howToEl": "Δημιούργησε μια εικόνα με τρία σχήματα ή ζωγράφισε μια σκηνή από την ιστορία που διάβασες. Περιέγραψε την εικόνα με δικά σου λόγια.",
+          "howToEn": "Make a picture using three shapes or draw a scene from a story you read. Describe the picture in your own words.",
+          "cautionEl": "3–12 ετών: ηλικιακό κοινό που αναφέρει ο δημιουργός, όχι περιορισμός άδειας. Εγκατάσταση από ενήλικα· καθοδήγηση για μικρότερα παιδιά. Είναι εργαλείο ζωγραφικής, όχι γενετική AI. Ο ενήλικας επιλέγει την επίσημη έκδοση και ρυθμίζει τον ήχο και το μέγεθος οθόνης για το παιδί.",
+          "cautionEn": "Ages 3–12: intended audience stated by the developer, not a licence restriction. Adult installation and guidance for younger children. It is a drawing tool, not generative AI. An adult selects the official version and adjusts sound and screen size for the child."
         },
       ],
     },
@@ -1815,6 +2115,60 @@ const PATHS = {
           "cautionEl": "18+ υποχρεωτικό όριο των όρων ElevenLabs για τον ΕΟΧ. Δεν επιτρέπεται άμεση χρήση από ανηλίκους ούτε με συναίνεση γονέα. Μην κλωνοποιείς φωνές μαθητών ή άλλων προσώπων. Μην χρησιμοποιείς το δωρεάν αποτέλεσμα εμπορικά.",
           "cautionEn": "18+ mandatory under ElevenLabs EEA terms. No direct use by minors even with guardian consent. Do not clone student or other people's voices. Do not use free output commercially."
         },
+        {
+          "toolId": "dwrean-voice-studio",
+          "useCaseEl": "Ελληνική αφήγηση κειμένων σε MP3 ή WAV σε υπολογιστή Windows.",
+          "useCaseEn": "Greek text-to-speech narration to MP3 or WAV on Windows.",
+          "howToEl": "Ο εκπαιδευτικός μπορεί να μετατρέψει δικό του σύντομο κείμενο σε αφήγηση. Έλεγξε αριθμούς, ονόματα και προφορά πριν το δώσεις στους μαθητές.",
+          "howToEn": "A teacher can turn a short original text into narration. Check numbers, names and pronunciation before sharing with pupils.",
+          "cautionEl": "18+ ως σύσταση του οδηγού: εγκατάσταση και χειρισμός από ενήλικα. Δεν είναι όρος της άδειας MIT. Το εκτελέσιμο δεν έχει ψηφιακή υπογραφή. Χρησιμοποίησε μόνο την επίσημη πηγή, έλεγξε SHA-256 και έγκριση διαχειριστή πριν από εγκατάσταση. Ο δημιουργός δηλώνει τοπική επεξεργασία χωρίς τηλεμετρία· κείμενα, ήχος και logs αποθηκεύονται χωρίς κρυπτογράφηση. Μην εισάγεις προσωπικά δεδομένα. Δεν πραγματοποιήθηκε ανεξάρτητος έλεγχος του εκτελέσιμου.",
+          "cautionEn": "18+ guide recommendation: installation and operation by an adult, not a condition of the MIT licence. The executable is unsigned. Use only the official source, verify SHA-256 and obtain administrator approval before installation. The author reports local processing without telemetry; text, audio and logs are stored unencrypted. Do not enter personal data. No independent executable audit was performed."
+        },
+        {
+          "toolId": "audacity-openvino",
+          "useCaseEl": "Επεξεργασία ήχου, μείωση θορύβου και απομαγνητοφώνηση με συμβατά πρόσθετα AI.",
+          "useCaseEn": "Audio editing, noise reduction and transcription with compatible AI plugins.",
+          "howToEl": "Ηχογράφησε δική σου αφήγηση, δοκίμασε μείωση θορύβου και έλεγξε την απομαγνητοφώνηση πριν τη χρησιμοποιήσεις ως υπότιτλους.",
+          "howToEn": "Record your own narration, try noise suppression and check the transcript before using it as captions.",
+          "cautionEl": "18+ ως σύσταση για εγκατάσταση και χειρισμό των πρόσθετων από ενήλικα. Έλεγξε τη συμβατότητα της έκδοσης Audacity και του πρόσθετου πριν από εγκατάσταση· η επίσημη σελίδα προειδοποιεί για ασυμβατότητα με νεότερες εκδόσεις. Χρησιμοποίησε τοπική αποθήκευση, όχι cloud sharing. Έλεγξε τις επιλογές ενημερώσεων και αναφορών σφαλμάτων. Μην ανεβάζεις φωνές μαθητών.",
+          "cautionEn": "18+ recommendation for adult installation and operation of plugins. Check Audacity/plugin version compatibility before installation; the official page warns of incompatibility with newer versions. Save locally rather than in the cloud. Review update and crash-report settings. Do not upload student voices."
+        },
+        {
+          "toolId": "stellarium",
+          "useCaseEl": "Ψηφιακό πλανητάριο για παρατήρηση του ουρανού και της κίνησης των ουράνιων σωμάτων.",
+          "useCaseEn": "Desktop planetarium for observing the sky and celestial motion.",
+          "howToEl": "Επίλεξε μια πόλη και δύο ώρες της ίδιας νύχτας. Σύγκρινε τη θέση της Σελήνης και των αστερισμών και εξήγησε τι παρατηρείς.",
+          "howToEn": "Choose a city and two times on the same night. Compare the Moon and constellations and explain what you notice.",
+          "cautionEl": "9+ παιδαγωγική σύσταση, με ενήλικα για εγκατάσταση και καθοδήγηση στο Δημοτικό. Δεν αποτελεί όρο άδειας. Είναι προσομοίωση, όχι πραγματική εικόνα του ουρανού. Προτίμησε χειροκίνητη επιλογή πόλης αντί ακριβούς τοποθεσίας. Ο ενήλικας κατεβάζει την έκδοση υπολογιστή από την επίσημη σελίδα.",
+          "cautionEn": "9+ educational recommendation, with adult installation and guidance in primary school. Not a licence condition. This is a simulation, not a live image of the sky. Choose a city manually rather than sharing precise location. An adult downloads the desktop version from the official site."
+        },
+        {
+          "toolId": "avogadro",
+          "useCaseEl": "Κατασκευή και τρισδιάστατη προβολή μοριακών μοντέλων για Χημεία.",
+          "useCaseEn": "Build and view three-dimensional molecular models for chemistry.",
+          "howToEl": "Κατασκεύασε H₂O και CO₂, περιστρέψε τα μοντέλα και σύγκρινε τη γεωμετρία τους με το σχολικό βιβλίο.",
+          "howToEn": "Build H₂O and CO₂, rotate the models and compare their geometry with your textbook.",
+          "cautionEl": "13+ παιδαγωγική σύσταση για Γυμνάσιο και Λύκειο· δεν είναι όρος της άδειας. Εγκατάσταση με ενήλικα. Το μοντέλο δεν είναι πειραματική απόδειξη. Έλεγξε δεσμούς και γεωμετρία με το βιβλίο ή τον εκπαιδευτικό. Μην εγκαθιστάς άγνωστα πρόσθετα.",
+          "cautionEn": "13+ educational recommendation for secondary school, not a licence condition. Adult-assisted installation. A model is not experimental evidence. Check bonds and geometry against the textbook or teacher. Do not install unknown plugins."
+        },
+        {
+          "toolId": "openboard",
+          "useCaseEl": "Διαδραστικός πίνακας για παρουσίαση, σχεδίαση και σημειώσεις πάνω σε εκπαιδευτικό υλικό.",
+          "useCaseEn": "Interactive whiteboard for presenting, drawing and annotating teaching material.",
+          "howToEl": "Άνοιξε ένα επιτρεπόμενο εκπαιδευτικό PDF, σημείωσε βασικά σημεία και ζήτησε από τους μαθητές να εξηγήσουν τις συνδέσεις.",
+          "howToEn": "Open a permitted educational PDF, annotate key points and ask pupils to explain the connections.",
+          "cautionEl": "18+ ως σύσταση για προετοιμασία και χειρισμό από γονέα ή εκπαιδευτικό. Οι μαθητές συμμετέχουν στην καθοδηγούμενη δραστηριότητα. Μην εμφανίζεις προσωπικά στοιχεία μαθητών. Χρησιμοποίησε τοπικά αρχεία και έλεγξε ξεχωριστά εξωτερικές ιστοσελίδες πριν τις προβάλλεις.",
+          "cautionEn": "18+ recommendation for parent/teacher preparation and operation. Pupils take part in the guided activity. Do not display pupil personal information. Use local files and check external websites before showing them."
+        },
+        {
+          "toolId": "crossword-labs",
+          "useCaseEl": "Δημιουργία και εκτύπωση σταυρολέξων με λέξεις και ορισμούς που εισάγει ο ενήλικας.",
+          "useCaseEn": "Create and print crosswords with words and clues supplied by an adult.",
+          "howToEl": "Γράψε 8–10 όρους από το μάθημα και δικούς σου σύντομους ορισμούς, εκτύπωσε το σταυρόλεξο και δώσε το στο παιδί.",
+          "howToEn": "Enter 8–10 terms from the lesson with your own short clues, print the crossword and give it to the child.",
+          "cautionEl": "Ο πάροχος απαγορεύει εγγραφή κάτω των 13. Ο οδηγός προτείνει 18+ για δημιουργία/εκτύπωση από ενήλικα και επίλυση στο χαρτί από παιδιά. Τα δωρεάν σταυρόλεξα είναι δημόσια. Μην εισάγεις προσωπικά ή εμπιστευτικά δεδομένα, ονόματα ή υλικό χωρίς δικαιώματα· οι όροι προβλέπουν ευρεία άδεια χρήσης του περιεχομένου και διαβίβαση στις ΗΠΑ. Δεν προτείνεται αναζήτηση άγνωστων δημόσιων σταυρολέξων από παιδιά.",
+          "cautionEn": "The provider prohibits registration under 13. The guide recommends 18+ for adult creation/printing, with children solving on paper. Free crosswords are public. Do not enter personal/confidential data, names or material without rights; the terms grant a broad content licence and allow transfers to the US. Children should not browse unknown public puzzles."
+        },
       ],
     },
     student: {
@@ -2037,6 +2391,24 @@ const PATHS = {
           howToEn: "Search the topic you are studying, choose one image/object/virtual visit, then explain what you learned in your own words.",
           cautionEl: "Μην θεωρείς κάθε σελίδα μέρος της εξεταστέας ύλης· το σχολικό βιβλίο είναι η βάση.",
           cautionEn: "Do not assume every page is part of your syllabus; the textbook remains the base.",
+        },
+        {
+          "toolId": "stellarium",
+          "useCaseEl": "Ψηφιακό πλανητάριο για παρατήρηση του ουρανού και της κίνησης των ουράνιων σωμάτων.",
+          "useCaseEn": "Desktop planetarium for observing the sky and celestial motion.",
+          "howToEl": "Επίλεξε μια πόλη και δύο ώρες της ίδιας νύχτας. Σύγκρινε τη θέση της Σελήνης και των αστερισμών και εξήγησε τι παρατηρείς.",
+          "howToEn": "Choose a city and two times on the same night. Compare the Moon and constellations and explain what you notice.",
+          "cautionEl": "9+ παιδαγωγική σύσταση, με ενήλικα για εγκατάσταση και καθοδήγηση στο Δημοτικό. Δεν αποτελεί όρο άδειας. Είναι προσομοίωση, όχι πραγματική εικόνα του ουρανού. Προτίμησε χειροκίνητη επιλογή πόλης αντί ακριβούς τοποθεσίας. Ο ενήλικας κατεβάζει την έκδοση υπολογιστή από την επίσημη σελίδα.",
+          "cautionEn": "9+ educational recommendation, with adult installation and guidance in primary school. Not a licence condition. This is a simulation, not a live image of the sky. Choose a city manually rather than sharing precise location. An adult downloads the desktop version from the official site."
+        },
+        {
+          "toolId": "avogadro",
+          "useCaseEl": "Κατασκευή και τρισδιάστατη προβολή μοριακών μοντέλων για Χημεία.",
+          "useCaseEn": "Build and view three-dimensional molecular models for chemistry.",
+          "howToEl": "Κατασκεύασε H₂O και CO₂, περιστρέψε τα μοντέλα και σύγκρινε τη γεωμετρία τους με το σχολικό βιβλίο.",
+          "howToEn": "Build H₂O and CO₂, rotate the models and compare their geometry with your textbook.",
+          "cautionEl": "13+ παιδαγωγική σύσταση για Γυμνάσιο και Λύκειο· δεν είναι όρος της άδειας. Εγκατάσταση με ενήλικα. Το μοντέλο δεν είναι πειραματική απόδειξη. Έλεγξε δεσμούς και γεωμετρία με το βιβλίο ή τον εκπαιδευτικό. Μην εγκαθιστάς άγνωστα πρόσθετα.",
+          "cautionEn": "13+ educational recommendation for secondary school, not a licence condition. Adult-assisted installation. A model is not experimental evidence. Check bonds and geometry against the textbook or teacher. Do not install unknown plugins."
         },
       ],
     },
@@ -2392,6 +2764,60 @@ const PATHS = {
           "cautionEl": "18+ υποχρεωτικό όριο των όρων ElevenLabs για τον ΕΟΧ. Δεν επιτρέπεται άμεση χρήση από ανηλίκους ούτε με συναίνεση γονέα. Μην κλωνοποιείς φωνές μαθητών ή άλλων προσώπων. Μην χρησιμοποιείς το δωρεάν αποτέλεσμα εμπορικά.",
           "cautionEn": "18+ mandatory under ElevenLabs EEA terms. No direct use by minors even with guardian consent. Do not clone student or other people's voices. Do not use free output commercially."
         },
+        {
+          "toolId": "dwrean-voice-studio",
+          "useCaseEl": "Ελληνική αφήγηση κειμένων σε MP3 ή WAV σε υπολογιστή Windows.",
+          "useCaseEn": "Greek text-to-speech narration to MP3 or WAV on Windows.",
+          "howToEl": "Ο εκπαιδευτικός μπορεί να μετατρέψει δικό του σύντομο κείμενο σε αφήγηση. Έλεγξε αριθμούς, ονόματα και προφορά πριν το δώσεις στους μαθητές.",
+          "howToEn": "A teacher can turn a short original text into narration. Check numbers, names and pronunciation before sharing with pupils.",
+          "cautionEl": "18+ ως σύσταση του οδηγού: εγκατάσταση και χειρισμός από ενήλικα. Δεν είναι όρος της άδειας MIT. Το εκτελέσιμο δεν έχει ψηφιακή υπογραφή. Χρησιμοποίησε μόνο την επίσημη πηγή, έλεγξε SHA-256 και έγκριση διαχειριστή πριν από εγκατάσταση. Ο δημιουργός δηλώνει τοπική επεξεργασία χωρίς τηλεμετρία· κείμενα, ήχος και logs αποθηκεύονται χωρίς κρυπτογράφηση. Μην εισάγεις προσωπικά δεδομένα. Δεν πραγματοποιήθηκε ανεξάρτητος έλεγχος του εκτελέσιμου.",
+          "cautionEn": "18+ guide recommendation: installation and operation by an adult, not a condition of the MIT licence. The executable is unsigned. Use only the official source, verify SHA-256 and obtain administrator approval before installation. The author reports local processing without telemetry; text, audio and logs are stored unencrypted. Do not enter personal data. No independent executable audit was performed."
+        },
+        {
+          "toolId": "audacity-openvino",
+          "useCaseEl": "Επεξεργασία ήχου, μείωση θορύβου και απομαγνητοφώνηση με συμβατά πρόσθετα AI.",
+          "useCaseEn": "Audio editing, noise reduction and transcription with compatible AI plugins.",
+          "howToEl": "Ηχογράφησε δική σου αφήγηση, δοκίμασε μείωση θορύβου και έλεγξε την απομαγνητοφώνηση πριν τη χρησιμοποιήσεις ως υπότιτλους.",
+          "howToEn": "Record your own narration, try noise suppression and check the transcript before using it as captions.",
+          "cautionEl": "18+ ως σύσταση για εγκατάσταση και χειρισμό των πρόσθετων από ενήλικα. Έλεγξε τη συμβατότητα της έκδοσης Audacity και του πρόσθετου πριν από εγκατάσταση· η επίσημη σελίδα προειδοποιεί για ασυμβατότητα με νεότερες εκδόσεις. Χρησιμοποίησε τοπική αποθήκευση, όχι cloud sharing. Έλεγξε τις επιλογές ενημερώσεων και αναφορών σφαλμάτων. Μην ανεβάζεις φωνές μαθητών.",
+          "cautionEn": "18+ recommendation for adult installation and operation of plugins. Check Audacity/plugin version compatibility before installation; the official page warns of incompatibility with newer versions. Save locally rather than in the cloud. Review update and crash-report settings. Do not upload student voices."
+        },
+        {
+          "toolId": "stellarium",
+          "useCaseEl": "Ψηφιακό πλανητάριο για παρατήρηση του ουρανού και της κίνησης των ουράνιων σωμάτων.",
+          "useCaseEn": "Desktop planetarium for observing the sky and celestial motion.",
+          "howToEl": "Επίλεξε μια πόλη και δύο ώρες της ίδιας νύχτας. Σύγκρινε τη θέση της Σελήνης και των αστερισμών και εξήγησε τι παρατηρείς.",
+          "howToEn": "Choose a city and two times on the same night. Compare the Moon and constellations and explain what you notice.",
+          "cautionEl": "9+ παιδαγωγική σύσταση, με ενήλικα για εγκατάσταση και καθοδήγηση στο Δημοτικό. Δεν αποτελεί όρο άδειας. Είναι προσομοίωση, όχι πραγματική εικόνα του ουρανού. Προτίμησε χειροκίνητη επιλογή πόλης αντί ακριβούς τοποθεσίας. Ο ενήλικας κατεβάζει την έκδοση υπολογιστή από την επίσημη σελίδα.",
+          "cautionEn": "9+ educational recommendation, with adult installation and guidance in primary school. Not a licence condition. This is a simulation, not a live image of the sky. Choose a city manually rather than sharing precise location. An adult downloads the desktop version from the official site."
+        },
+        {
+          "toolId": "avogadro",
+          "useCaseEl": "Κατασκευή και τρισδιάστατη προβολή μοριακών μοντέλων για Χημεία.",
+          "useCaseEn": "Build and view three-dimensional molecular models for chemistry.",
+          "howToEl": "Κατασκεύασε H₂O και CO₂, περιστρέψε τα μοντέλα και σύγκρινε τη γεωμετρία τους με το σχολικό βιβλίο.",
+          "howToEn": "Build H₂O and CO₂, rotate the models and compare their geometry with your textbook.",
+          "cautionEl": "13+ παιδαγωγική σύσταση για Γυμνάσιο και Λύκειο· δεν είναι όρος της άδειας. Εγκατάσταση με ενήλικα. Το μοντέλο δεν είναι πειραματική απόδειξη. Έλεγξε δεσμούς και γεωμετρία με το βιβλίο ή τον εκπαιδευτικό. Μην εγκαθιστάς άγνωστα πρόσθετα.",
+          "cautionEn": "13+ educational recommendation for secondary school, not a licence condition. Adult-assisted installation. A model is not experimental evidence. Check bonds and geometry against the textbook or teacher. Do not install unknown plugins."
+        },
+        {
+          "toolId": "openboard",
+          "useCaseEl": "Διαδραστικός πίνακας για παρουσίαση, σχεδίαση και σημειώσεις πάνω σε εκπαιδευτικό υλικό.",
+          "useCaseEn": "Interactive whiteboard for presenting, drawing and annotating teaching material.",
+          "howToEl": "Άνοιξε ένα επιτρεπόμενο εκπαιδευτικό PDF, σημείωσε βασικά σημεία και ζήτησε από τους μαθητές να εξηγήσουν τις συνδέσεις.",
+          "howToEn": "Open a permitted educational PDF, annotate key points and ask pupils to explain the connections.",
+          "cautionEl": "18+ ως σύσταση για προετοιμασία και χειρισμό από γονέα ή εκπαιδευτικό. Οι μαθητές συμμετέχουν στην καθοδηγούμενη δραστηριότητα. Μην εμφανίζεις προσωπικά στοιχεία μαθητών. Χρησιμοποίησε τοπικά αρχεία και έλεγξε ξεχωριστά εξωτερικές ιστοσελίδες πριν τις προβάλλεις.",
+          "cautionEn": "18+ recommendation for parent/teacher preparation and operation. Pupils take part in the guided activity. Do not display pupil personal information. Use local files and check external websites before showing them."
+        },
+        {
+          "toolId": "crossword-labs",
+          "useCaseEl": "Δημιουργία και εκτύπωση σταυρολέξων με λέξεις και ορισμούς που εισάγει ο ενήλικας.",
+          "useCaseEn": "Create and print crosswords with words and clues supplied by an adult.",
+          "howToEl": "Γράψε 8–10 όρους από το μάθημα και δικούς σου σύντομους ορισμούς, εκτύπωσε το σταυρόλεξο και δώσε το στο παιδί.",
+          "howToEn": "Enter 8–10 terms from the lesson with your own short clues, print the crossword and give it to the child.",
+          "cautionEl": "Ο πάροχος απαγορεύει εγγραφή κάτω των 13. Ο οδηγός προτείνει 18+ για δημιουργία/εκτύπωση από ενήλικα και επίλυση στο χαρτί από παιδιά. Τα δωρεάν σταυρόλεξα είναι δημόσια. Μην εισάγεις προσωπικά ή εμπιστευτικά δεδομένα, ονόματα ή υλικό χωρίς δικαιώματα· οι όροι προβλέπουν ευρεία άδεια χρήσης του περιεχομένου και διαβίβαση στις ΗΠΑ. Δεν προτείνεται αναζήτηση άγνωστων δημόσιων σταυρολέξων από παιδιά.",
+          "cautionEn": "The provider prohibits registration under 13. The guide recommends 18+ for adult creation/printing, with children solving on paper. Free crosswords are public. Do not enter personal/confidential data, names or material without rights; the terms grant a broad content licence and allow transfers to the US. Children should not browse unknown public puzzles."
+        },
       ],
     },
     student: {
@@ -2687,6 +3113,24 @@ const PATHS = {
           "howToEn": "Search keywords, open legally available full text and check author, year and journal.",
           "cautionEl": "15+ ως παιδαγωγική σύσταση για Λύκειο και ΑΕΙ. Προσωπικός λογαριασμός Google στην Ελλάδα: 15+. Η εμφάνιση στα αποτελέσματα δεν πιστοποιεί την ποιότητα μιας μελέτης. Μην πληρώνεις για άρθρα· ζήτησε ανοικτή έκδοση ή βοήθεια από βιβλιοθήκη.",
           "cautionEn": "15+ educational recommendation for upper secondary and university. Personal Google Account in Greece: 15+. Search results do not certify study quality. Do not buy articles; look for an open version or ask a library."
+        },
+        {
+          "toolId": "stellarium",
+          "useCaseEl": "Ψηφιακό πλανητάριο για παρατήρηση του ουρανού και της κίνησης των ουράνιων σωμάτων.",
+          "useCaseEn": "Desktop planetarium for observing the sky and celestial motion.",
+          "howToEl": "Επίλεξε μια πόλη και δύο ώρες της ίδιας νύχτας. Σύγκρινε τη θέση της Σελήνης και των αστερισμών και εξήγησε τι παρατηρείς.",
+          "howToEn": "Choose a city and two times on the same night. Compare the Moon and constellations and explain what you notice.",
+          "cautionEl": "9+ παιδαγωγική σύσταση, με ενήλικα για εγκατάσταση και καθοδήγηση στο Δημοτικό. Δεν αποτελεί όρο άδειας. Είναι προσομοίωση, όχι πραγματική εικόνα του ουρανού. Προτίμησε χειροκίνητη επιλογή πόλης αντί ακριβούς τοποθεσίας. Ο ενήλικας κατεβάζει την έκδοση υπολογιστή από την επίσημη σελίδα.",
+          "cautionEn": "9+ educational recommendation, with adult installation and guidance in primary school. Not a licence condition. This is a simulation, not a live image of the sky. Choose a city manually rather than sharing precise location. An adult downloads the desktop version from the official site."
+        },
+        {
+          "toolId": "avogadro",
+          "useCaseEl": "Κατασκευή και τρισδιάστατη προβολή μοριακών μοντέλων για Χημεία.",
+          "useCaseEn": "Build and view three-dimensional molecular models for chemistry.",
+          "howToEl": "Κατασκεύασε H₂O και CO₂, περιστρέψε τα μοντέλα και σύγκρινε τη γεωμετρία τους με το σχολικό βιβλίο.",
+          "howToEn": "Build H₂O and CO₂, rotate the models and compare their geometry with your textbook.",
+          "cautionEl": "13+ παιδαγωγική σύσταση για Γυμνάσιο και Λύκειο· δεν είναι όρος της άδειας. Εγκατάσταση με ενήλικα. Το μοντέλο δεν είναι πειραματική απόδειξη. Έλεγξε δεσμούς και γεωμετρία με το βιβλίο ή τον εκπαιδευτικό. Μην εγκαθιστάς άγνωστα πρόσθετα.",
+          "cautionEn": "13+ educational recommendation for secondary school, not a licence condition. Adult-assisted installation. A model is not experimental evidence. Check bonds and geometry against the textbook or teacher. Do not install unknown plugins."
         },
       ],
     },

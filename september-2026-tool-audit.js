@@ -217,6 +217,9 @@
   });
 
 
+  // Retain original audit dates; newer scoped facts take precedence over historical patches.
+  if(typeof applyDecemberToolRecheck === 'function') Object.values(TOOLS).forEach(applyDecemberToolRecheck);
+
   function language(){
     return document.documentElement.lang === "en" ? "en" : "el";
   }
@@ -255,12 +258,7 @@
   function costFact(tool, lang){
     const explicit=lang==="el"?tool.nutritionFacts?.costEl:tool.nutritionFacts?.costEn;
     if(explicit) return explicit;
-    const text = textFor(tool);
-    const free = hasAny(text, ["δωρεάν", "free"]);
-    const paid = hasAny(text, ["επί πληρωμή", "συνδρομή", "subscription", "paid plan", "premium"]);
-    if (free && paid) return lang === "el" ? "Δωρεάν + επί πληρωμή επιλογές" : "Free + paid options";
-    if (free) return lang === "el" ? "Δωρεάν / υπάρχει δωρεάν χρήση" : "Free / free use available";
-    if (paid) return lang === "el" ? "Επί πληρωμή" : "Paid";
+    // A word in a description does not establish a current free plan.
     return unknown(lang);
   }
 
@@ -361,7 +359,7 @@
       ? ["Ηλικία", "Ελληνικά", "Κόστος", "Λογαριασμός", "Προσβασιμότητα", "Έλεγχος"]
       : ["Age", "Greek", "Cost", "Account", "Accessibility", "Reviewed"];
     const values = [
-      typeof tool.minAge === "number" ? `${tool.minAge}+` : unknown(lang),
+      Number.isFinite(tool.guideMinAge) ? `${Math.max(tool.guideMinAge, tool.minAge || 0)}+ · ${lang === "el" ? "Σύσταση οδηγού" : "Guide recommendation"}` : typeof tool.minAge === "number" ? `${tool.minAge}+` : unknown(lang),
       greekFact(tool, lang),
       costFact(tool, lang),
       accountFact(tool, lang),
@@ -370,6 +368,7 @@
     ];
     keys.forEach((key, index) => dl.appendChild(row(document, key, values[index])));
     details.appendChild(dl);
+    if(tool.sourceRecheck){const p=document.createElement("p");p.className="tool-card__nutrition-note";p.textContent=(lang==="el"?"Μερικός επανέλεγχος πηγών: ":"Scoped source recheck: ")+tool.sourceRecheck.date;details.appendChild(p);}
 
     const note = document.createElement("p");
     note.className = "tool-card__nutrition-note";

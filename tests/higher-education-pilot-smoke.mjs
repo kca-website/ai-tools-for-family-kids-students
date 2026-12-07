@@ -148,7 +148,8 @@ try {
   assert.match(await page.locator('#heToolsSummary').innerText(), /Βιοεπιστήμες/i);
   await page.locator('#heToolsDetails > summary').click();
   assert.match(await page.locator('#heResult').innerText(), /Elicit/);
-  assert.match(await page.locator('#heResult').innerText(), /Scite/);
+  assert.match(await page.locator('#heResult').innerText(), /PubMed/);
+  assert.doesNotMatch(await page.locator('#heResult').innerText(), /Scite/, 'paid full research tool must not be a free recommendation');
   await page.locator('#heToolsDetails > summary').click();
 
   await page.locator('[data-he-action="quiz"]').click();

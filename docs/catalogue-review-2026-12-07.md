@@ -109,3 +109,18 @@ Scope: all 93 registry entries (90 canonical + 3 runtime additions), and the sta
 A pricing or availability check does not establish safety, privacy, accessibility or full Greek support. Unconfirmed details remain pending.
 
 All 93 registry entries have now been inventoried: 79 scoped source checks, 13 same-day previous reviews and one site-owned tool. This is coverage of the registry, not confirmation of every review dimension. The prior full-audit date is retained.
+
+## Additional first-party evidence — 7 December 2026
+
+Scoped findings, not a full external functional/privacy audit.
+
+- **claude** — Free plan with five-hour and weekly limits, adults only. Check the model-training privacy setting and do not enter pupil personal data. Sources: <https://claude.com/pricing>, <https://www.anthropic.com/news/updates-to-our-consumer-terms>.
+- **desmos** — 5+ is a guide recommendation for simple calculators with an adult, not an account minimum. Keyboard navigation and other accessibility features are documented; account terms were not fully verified. Sources: <https://help.desmos.com/hc/en-us/articles/4404605683725-Four-Function-Calculator>, <https://help.desmos.com/hc/en-us/articles/4404860698253-Introduction-to-Accessibility-Features>, <https://help.desmos.com/hc/en-us/articles/4405021623565-Sign-Up-for-and-Manage-Your-Account>.
+- **mindmup** — 12+ is a guide recommendation, not a verified account minimum. Legacy free maps may be public. The February 2026 policy describes AWS storage and Google Analytics. Do not enter names or personal school data. Sources: <https://www.mindmup.com/legal/terms/>, <https://www.mindmup.com/legal/privacy/>, <https://discover.mindmup.com/>.
+- **google-lens** — Google documents storage of images and other media in search history depending on account settings. Never photograph faces, pupil details or private documents. Sources: <https://support.google.com/websearch/answer/17028154>, <https://support.google.com/websearch/answer/14601082?hl=el>, <https://support.google.com/assistant/answer/7539151?hl=en>.
+- **scratch** — Free. New accounts under 16 require parent or guardian permission. The 27 March 2026 privacy policy describes technical and usage data. Prefer local saving for younger learners. Sources: <https://scratch.mit.edu/help/about/>, <https://mitscratch.freshdesk.com/en/support/solutions/articles/4000228296-under-16>, <https://mitscratch.freshdesk.com/en/support/solutions/articles/4000219339-privacy-policy>.
+- **teachable-machine** — Earlier official documentation describes local browser training. Do not use pupils' faces, voices or other identifiable data or upload to cloud. The current editor was not manually tested. Sources: <https://teachablemachine.withgoogle.com/v1/>.
+- **duolingo** — The privacy policy describes processing under-13 data for internal operations; this is not zero data collection. Sources: <https://en.duolingo.com/privacy>, <https://el.duolingo.com/>, <https://blog.duolingo.com/is-duolingo-free/>.
+- **scite** — Terms prohibit use under 13. Full access is not free. Sources: <https://scite.ai/terms>, <https://scite.ai/policy>.
+- **elicit** — Terms describe a separate under-13 route with express parental permission and a parent-established account. The guide does not recommend that route. Sources: <https://elicit.com/operations/terms>.
+- **EduAI** — Ministry announcement of 5 December still describes development; no verified launch. <https://www.minedu.gov.gr/site/71286-05-12-26-sophia-zacharake-sten-ertnews-den-dechomai-kanenan-apokleismo-kanenos-paidiou-amese-parembase-gia-te-symmetoche-mathete-me-diabete-se-scholike-ekdrome>.

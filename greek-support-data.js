@@ -173,6 +173,7 @@ const O={
 "goblin-tools":["unknown","Δεν έχει επιβεβαιωθεί επίσημη ελληνική διεπαφή ή ρητή υποστήριξη Ελληνικών."]
 };
 Object.assign(O,{"immersive-reader":["partial","Η Microsoft τεκμηριώνει ελληνικά σε αρκετές λειτουργίες, όχι σε όλες.","Microsoft documents Greek in several features, not all."],"reading-coach":["yes","Η επίσημη λίστα γλωσσών περιλαμβάνει Ελληνικά· οι δυνατότητες διαφέρουν ανά λειτουργία.","Official language list includes Greek; capabilities vary by feature."],"eur-lex":["yes","Ελληνική διεπαφή και νομοθεσία ΕΕ· ορισμένα παλαιότερα έγγραφα δεν έχουν ελληνική μετάφραση.","Greek interface and EU law; some older documents have no Greek translation."],"whisper":["yes","Ο κώδικας του πολυγλωσσικού μοντέλου περιλαμβάνει ελληνικά (el)· όχι εγγύηση ακρίβειας.","Multilingual model code includes Greek (el); accuracy is not guaranteed."]});
+Object.assign(O,{"daskalakos-ai":["yes","Ελληνικοί όροι και εκπαιδευτική υπηρεσία· δεν δοκιμάστηκε κάθε λειτουργία.","Greek terms and educational service; not every feature tested."]});
 const baseIds=[...(typeof TOOLS!=="undefined"?Object.keys(TOOLS):[]),...(typeof ACCESSIBILITY_INFO!=="undefined"?Object.keys(ACCESSIBILITY_INFO):[])];
 const ids=Array.from(new Set(baseIds.concat(Object.keys(O))));
 const I={};

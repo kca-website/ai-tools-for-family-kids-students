@@ -1034,7 +1034,7 @@ function toolNutritionHtml(tool, entry, greekSupport, a11y) {
 
   const risk = tool.independentSafety;
   if (risk) {
-    rows.push([state.lang === "el" ? "Ανεξάρτητη ασφάλεια" : "Independent safety", (state.lang === "el" ? "Μη αποδεκτός κίνδυνος" : "Unacceptable risk") + " · " + risk.scope + " · " + risk.date]);
+    rows.push([state.lang === "el" ? "Ανεξάρτητη ασφάλεια" : "Independent safety", (risk.rating === "high" ? (state.lang === "el" ? "Υψηλός κίνδυνος" : "High risk") : (state.lang === "el" ? "Μη αποδεκτός κίνδυνος" : "Unacceptable risk")) + " · " + risk.scope + " · " + risk.date]);
     rows.push([state.lang === "el" ? "Σύσταση χρήσης" : "Usage recommendation", state.lang === "el" ? risk.policyEl : risk.policyEn]);
   } else {
     rows.push([state.lang === "el" ? "Ανεξάρτητη ασφάλεια" : "Independent safety", state.lang === "el" ? "Δεν έχει καταχωριστεί ανεξάρτητη αξιολόγηση — όχι ένδειξη ασφάλειας" : "No independent assessment recorded — not a safety endorsement"]);
@@ -1068,7 +1068,7 @@ function renderToolGrid(pathTools, targetElement) {
     const adultPrep = tool.minorRecommendation === "adult_preparation_only";
     const useCase = adultPrep ? (state.lang === "el" ? "Προετοιμασία υλικού μόνο από ενήλικα" : "Adult preparation only") : (state.lang === "el" ? entry.useCaseEl : entry.useCaseEn);
     const howTo = adultPrep ? (state.lang === "el" ? tool.independentSafety.policyEl : tool.independentSafety.policyEn) : (state.lang === "el" ? entry.howToEl : entry.howToEn);
-    const caution = adultPrep ? (state.lang === "el" ? "Μη αποδεκτός κίνδυνος (ανεξάρτητη αξιολόγηση: " + tool.independentSafety.date + ")" : "Unacceptable risk (independent assessment: " + tool.independentSafety.date + ")") : (state.lang === "el" ? entry.cautionEl : entry.cautionEn);
+    const caution = adultPrep ? ((tool.independentSafety.rating === "high" ? (state.lang === "el" ? "Υψηλός κίνδυνος" : "High risk") : (state.lang === "el" ? "Μη αποδεκτός κίνδυνος" : "Unacceptable risk")) + (state.lang === "el" ? " (ανεξάρτητη αξιολόγηση: " : " (independent assessment: ") + tool.independentSafety.date + ")") : (state.lang === "el" ? entry.cautionEl : entry.cautionEn);
 
     // Δημιουργία logo HTML
     // Χρησιμοποιούμε favicon από το domain του εργαλείου (Google favicon service).
@@ -1931,7 +1931,7 @@ function renderToolGrid(pathTools, targetElement) {
           if (!tool || !isToolAgeAppropriate(tool)) return;
           const isAdultOnlyHere =
             state.currentRole === "guardian" &&
-            (tool.minorRecommendation === "adult_preparation_only" || (zoneMax !== undefined && tool.minAge !== undefined && tool.minAge > zoneMax));
+            (tool.minorRecommendation === "adult_preparation_only" || (zoneMax !== undefined && Math.max(tool.minAge || 0, tool.guideMinAge || 0) > zoneMax));
           if (isAdultOnlyHere) adultOnlyTools.push({ tool, toolId });
           else regularTools.push({ tool, toolId });
         });
@@ -2410,7 +2410,7 @@ function renderToolGrid(pathTools, targetElement) {
       if (!tool || !isToolAgeAppropriate(tool)) return { tool: null, adultOnly: false };
       const adultOnly =
         state.currentRole === "guardian" &&
-        (tool.minorRecommendation === "adult_preparation_only" || (zoneMax !== undefined && tool.minAge !== undefined && tool.minAge > zoneMax));
+        (tool.minorRecommendation === "adult_preparation_only" || (zoneMax !== undefined && Math.max(tool.minAge || 0, tool.guideMinAge || 0) > zoneMax));
       return { tool, adultOnly };
     }
 

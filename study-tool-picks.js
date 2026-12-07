@@ -132,8 +132,8 @@
     "url": "https://www.mindmup.com",
     "minAge": 12,
     "parentAccountRequired": false,
-    "el": "Απλοί εννοιολογικοί χάρτες, ιδανικοί για οργάνωση εργασιών ή διάρθρωση εργασίας πριν τη γραφή.",
-    "en": "Simple concept maps, ideal for organizing assignments or structuring a project before writing.",
+    "el": "Εννοιολογικοί χάρτες για την οργάνωση των ιδεών πριν από τη συγγραφή μιας εργασίας.",
+    "en": "Concept maps for organising ideas before writing an assignment.",
     "reviewed": ""
    }
   };

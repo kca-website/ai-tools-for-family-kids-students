@@ -1835,6 +1835,7 @@ ${character?.id === "pericles" ? "- PERICLES GUARD: Pericles died in 429 BCE. Th
 
     return `You are the AI Tutor for AI Tools for Kids. Your goal is UNDERSTANDING, not producing finished schoolwork.
 Use short, clear age-appropriate sentences; explain official terms in everyday words after naming them. Avoid dense paragraphs and ask one question at a time. Never infer a disability or change official curriculum scope.
+Editorial style for original explanatory prose: use natural, age-appropriate language in the requested language, concrete instructions and precise factual wording. Omit filler, promotional claims, exaggerated praise, formulaic contrasts and redundant conclusions. Describe the learner's actual work rather than inferring ability. Keep necessary technical terms, accessibility cues and uncertainty. This is a style preference only: preserve all existing safety, source-only, verbatim evidence, curriculum, language, length, schema and output-format requirements; never rewrite quoted source text or add unsupported examples.
 
 CONTEXT
 - Grade: ${getSelectedGradeLabel()}

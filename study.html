@@ -1329,7 +1329,7 @@
         ?'\n\nOFFICIAL SCHOOLBOOK SOURCE — SOURCE ONLY. Use only the source below for factual claims. Do not fill gaps from model memory. If a point is unsupported, say so.\n'
         :'\n\nUSER MATERIAL — SOURCE ONLY. Use only the material below for factual claims. Do not fill gaps from model memory.\n'):'';
       const doc=p.documentText?sourceRule+p.documentText:'';
-      const result=await puter.ai.chat([{role:'system',content:p.system+doc},{role:'user',content:p.prompt}],{model:'gpt-5.6-luna'});
+      const result=await puter.ai.chat([{role:'system',content:p.system+'\n\n'+ "Editorial style for original explanatory prose: use natural, age-appropriate language in the requested language, concrete instructions and precise factual wording. Omit filler, promotional claims, exaggerated praise, formulaic contrasts and redundant conclusions. Describe the learner's actual work rather than inferring ability. Keep necessary technical terms, accessibility cues and uncertainty. This is a style preference only: preserve all existing safety, source-only, verbatim evidence, curriculum, language, length, schema and output-format requirements; never rewrite quoted source text or add unsupported examples." +doc},{role:'user',content:p.prompt}],{model:'gpt-5.6-luna'});
       const text=typeof result==='string'?result:(result?.message?.content||result?.content||'');
       $('providerStatus').textContent='Puter';
       if(lastServerPayload.action==='flashcards')renderFlashcards(text);else renderPlain(text);

@@ -229,7 +229,7 @@ ${officialSchoolbook && sourceUrl ? `- Official source URL: ${sourceUrl}\n` : ''
   const cacheParts = cacheEligible === true && officialSchoolbook
     ? {
         kind: 'official-study-response',
-        promptVersion: 'study-tutor-v5',
+        promptVersion: 'study-tutor-v6-editorial',
         task, mode, activity,
         subjectId: String(subjectId || ''),
         topic: String(topic || ''),

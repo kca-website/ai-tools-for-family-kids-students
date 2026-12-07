@@ -2687,17 +2687,17 @@ function renderToolGrid(pathTools, targetElement) {
   function renderAchievementCard(gapTagIds) {
     const gaps = gapTagIds.map(id => GAP_TAGS[id]).filter(Boolean);
     const isGreek = state.lang === "el";
-    let titles = gaps.map(g => isGreek ? g.achievementEl : g.achievementEn);
+    let titles = gaps.map(g => isGreek ? g.labelEl : g.labelEn);
     let skillTags = gaps.map(g => isGreek ? g.skillTagEl : g.skillTagEn);
-    let positiveMessages = gaps.map(g => isGreek ? g.positiveMessageEl : g.positiveMessageEn);
+    let positiveMessages = gaps.map(() => isGreek ? 'Δοκίμασε άλλη μία άσκηση στο θέμα.' : 'Try another exercise on this topic.');
     let toolNames = [...new Set(gaps.map(g => {
       const toolId = g.recommendedToolIds?.find(id => TOOLS[id] && TOOLS[id].minorRecommendation !== "adult_preparation_only" && isToolAgeAppropriate(TOOLS[id]));
       return toolId ? TOOLS[toolId]?.name : '';
     }).filter(Boolean))];
 
     if (!titles.length) {
-      titles = isGreek ? ["Ο Ολοκληρωμένος Μαθητής"] : ["The Complete Student"];
-      skillTags = isGreek ? ["Όλες οι δεξιότητες σε καλό επίπεδο"] : ["All skills at a good level"];
+      titles = isGreek ? ["Αποτέλεσμα κουίζ"] : ["Quiz result"];
+      skillTags = isGreek ? ["Αποτέλεσμα αυτής της προσπάθειας"] : ["Result of this attempt"];
       positiveMessages = isGreek ? ["Συνέχισε έτσι!"] : ["Keep it up!"];
       toolNames = [];
     }

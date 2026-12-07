@@ -128,7 +128,7 @@ async function wholeSectionAudio({ res, source, title, sid, selectedTopic, lang,
 async function verifiedSinglePass({ res, source, title, sid, selectedTopic, lang, aiStatus, explanation, audio = false, simple = false }) {
   const workingSource = compactSourceForTopic(simple ? cleanSpecialSource(source) : source, selectedTopic, 8000);
   const cacheKey = {
-    kind: 'verified-source-summary', promptVersion: 'verified-summary-v6-safe', subjectId: sid,
+    kind: 'verified-source-summary', promptVersion: 'verified-summary-v7-editorial', subjectId: sid,
     topic: selectedTopic, title, language: lang, explanation, audio, source: workingSource, modelRoute: routingSignature(aiStatus),
     // Plain-language Ε.Α.Ε. lessons get their own entries; general-school keys stay unchanged.
     ...(simple ? { learner: 'special-education-v3' } : {}),

@@ -910,11 +910,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το Gemini",
-      "titleEn": "Ask Gemini",
-      "descriptionEl": "Άνοιξε το Gemini, δείξε του τις προτάσεις σου και ρώτα: «Έχω λάθος στο “Present Perfect vs Past Simple”; Εξήγησέ μου γιατί, μη μου τις διορθώσεις απλώς.»",
-      "descriptionEn": "Open Gemini, show it your sentences, and ask: \"Do I have this wrong on 'Present Perfect vs Past Simple'? Explain why, don't just correct them for me.\"",
-      "toolId": "gemini"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check your textbook",
+      "descriptionEl": "Βρες τη σχετική ενότητα στο σχολικό βιβλίο. Σύγκρινε τη δική σου προσπάθεια με τα παραδείγματα και ζήτησε από τον εκπαιδευτικό σου να διευκρινίσει ό,τι δεν καταλαβαίνεις.",
+      "descriptionEn": "Find the relevant textbook section. Compare your attempt with the examples and ask your teacher to clarify anything you do not understand.",
+      "toolId": null
     },
     {
       "titleEl": "Έλεγξε με το σχολικό βιβλίο",
@@ -933,11 +933,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το Gemini",
-      "titleEn": "Ask Gemini",
-      "descriptionEl": "Άνοιξε το Gemini, δείξε του τις προτάσεις σου και ρώτα: «Έχω λάθος στο “Δεύτερος Υποθετικός”; Εξήγησέ μου γιατί, μη μου τις διορθώσεις απλώς.»",
-      "descriptionEn": "Open Gemini, show it your sentences, and ask: \"Do I have this wrong on 'Second Conditional'? Explain why, don't just correct them for me.\"",
-      "toolId": "gemini"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check your textbook",
+      "descriptionEl": "Βρες τη σχετική ενότητα στο σχολικό βιβλίο. Σύγκρινε τη δική σου προσπάθεια με τα παραδείγματα και ζήτησε από τον εκπαιδευτικό σου να διευκρινίσει ό,τι δεν καταλαβαίνεις.",
+      "descriptionEn": "Find the relevant textbook section. Compare your attempt with the examples and ask your teacher to clarify anything you do not understand.",
+      "toolId": null
     },
     {
       "titleEl": "Έλεγξε με το σχολικό βιβλίο",
@@ -956,11 +956,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το Gemini",
-      "titleEn": "Ask Gemini",
-      "descriptionEl": "Άνοιξε το Gemini, δείξε του τις προτάσεις σου και ρώτα: «Έχω λάθος στο “Προθέσεις”; Εξήγησέ μου γιατί, μη μου τις διορθώσεις απλώς.»",
-      "descriptionEn": "Open Gemini, show it your sentences, and ask: \"Do I have this wrong on 'Prepositions'? Explain why, don't just correct them for me.\"",
-      "toolId": "gemini"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check your textbook",
+      "descriptionEl": "Βρες τη σχετική ενότητα στο σχολικό βιβλίο. Σύγκρινε τη δική σου προσπάθεια με τα παραδείγματα και ζήτησε από τον εκπαιδευτικό σου να διευκρινίσει ό,τι δεν καταλαβαίνεις.",
+      "descriptionEn": "Find the relevant textbook section. Compare your attempt with the examples and ask your teacher to clarify anything you do not understand.",
+      "toolId": null
     },
     {
       "titleEl": "Έλεγξε με το σχολικό βιβλίο",
@@ -979,11 +979,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Ρώτα το Gemini",
-      "titleEn": "Ask Gemini",
-      "descriptionEl": "Άνοιξε το Gemini, δείξε του τις προτάσεις σου και ρώτα: «Έχω λάθος στο “Μη μετρήσιμα ουσιαστικά”; Εξήγησέ μου γιατί, μη μου τις διορθώσεις απλώς.»",
-      "descriptionEn": "Open Gemini, show it your sentences, and ask: \"Do I have this wrong on 'Uncountable nouns'? Explain why, don't just correct them for me.\"",
-      "toolId": "gemini"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check your textbook",
+      "descriptionEl": "Βρες τη σχετική ενότητα στο σχολικό βιβλίο. Σύγκρινε τη δική σου προσπάθεια με τα παραδείγματα και ζήτησε από τον εκπαιδευτικό σου να διευκρινίσει ό,τι δεν καταλαβαίνεις.",
+      "descriptionEn": "Find the relevant textbook section. Compare your attempt with the examples and ask your teacher to clarify anything you do not understand.",
+      "toolId": null
     },
     {
       "titleEl": "Έλεγξε με το σχολικό βιβλίο",
@@ -2619,11 +2619,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Gemini",
-      "titleEn": "Check with Gemini",
-      "descriptionEl": "Επικόλλησε τις προτάσεις σου στο Gemini και ρώτα: «Έχω λάθος στο \"Εισαγωγή στον Present Perfect\"; Εξήγησέ μου γιατί, μη μου τις διορθώσεις απλώς.»",
-      "descriptionEn": "Paste your sentences into Gemini and ask: \"Do I have this wrong on 'Introduction to Present Perfect'? Explain why, don't just correct them for me.\"",
-      "toolId": "gemini"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check your textbook",
+      "descriptionEl": "Βρες τη σχετική ενότητα στο σχολικό βιβλίο. Σύγκρινε τη δική σου προσπάθεια με τα παραδείγματα και ζήτησε από τον εκπαιδευτικό σου να διευκρινίσει ό,τι δεν καταλαβαίνεις.",
+      "descriptionEn": "Find the relevant textbook section. Compare your attempt with the examples and ask your teacher to clarify anything you do not understand.",
+      "toolId": null
     }
   ],
   "efl-b-gym.modals-obligation": [
@@ -2642,11 +2642,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Gemini",
-      "titleEn": "Check with Gemini",
-      "descriptionEl": "Επικόλλησε τις προτάσεις σου στο Gemini και ρώτα: «Έχω λάθος στο \"Must vs Should\"; Εξήγησέ μου γιατί, μη μου τις διορθώσεις απλώς.»",
-      "descriptionEn": "Paste your sentences into Gemini and ask: \"Do I have this wrong on 'Must vs Should'? Explain why, don't just correct them for me.\"",
-      "toolId": "gemini"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check your textbook",
+      "descriptionEl": "Βρες τη σχετική ενότητα στο σχολικό βιβλίο. Σύγκρινε τη δική σου προσπάθεια με τα παραδείγματα και ζήτησε από τον εκπαιδευτικό σου να διευκρινίσει ό,τι δεν καταλαβαίνεις.",
+      "descriptionEn": "Find the relevant textbook section. Compare your attempt with the examples and ask your teacher to clarify anything you do not understand.",
+      "toolId": null
     }
   ],
   "efl-b-gym.passive-voice-intro": [
@@ -2665,11 +2665,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Gemini",
-      "titleEn": "Check with Gemini",
-      "descriptionEl": "Επικόλλησε τις προτάσεις σου στο Gemini και ρώτα: «Έχω λάθος στο \"Εισαγωγή στην παθητική φωνή\"; Εξήγησέ μου γιατί, μη μου τις διορθώσεις απλώς.»",
-      "descriptionEn": "Paste your sentences into Gemini and ask: \"Do I have this wrong on 'Introduction to the passive voice'? Explain why, don't just correct them for me.\"",
-      "toolId": "gemini"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check your textbook",
+      "descriptionEl": "Βρες τη σχετική ενότητα στο σχολικό βιβλίο. Σύγκρινε τη δική σου προσπάθεια με τα παραδείγματα και ζήτησε από τον εκπαιδευτικό σου να διευκρινίσει ό,τι δεν καταλαβαίνεις.",
+      "descriptionEn": "Find the relevant textbook section. Compare your attempt with the examples and ask your teacher to clarify anything you do not understand.",
+      "toolId": null
     }
   ],
   "efl-b-gym.relative-clauses": [
@@ -2688,11 +2688,11 @@ const LEARNING_PATHS = {
       "toolId": null
     },
     {
-      "titleEl": "Έλεγξε με το Gemini",
-      "titleEn": "Check with Gemini",
-      "descriptionEl": "Επικόλλησε τις προτάσεις σου στο Gemini και ρώτα: «Έχω λάθος στο \"Αναφορικές προτάσεις\"; Εξήγησέ μου γιατί, μη μου τις διορθώσεις απλώς.»",
-      "descriptionEn": "Paste your sentences into Gemini and ask: \"Do I have this wrong on 'Relative clauses'? Explain why, don't just correct them for me.\"",
-      "toolId": "gemini"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check your textbook",
+      "descriptionEl": "Βρες τη σχετική ενότητα στο σχολικό βιβλίο. Σύγκρινε τη δική σου προσπάθεια με τα παραδείγματα και ζήτησε από τον εκπαιδευτικό σου να διευκρινίσει ό,τι δεν καταλαβαίνεις.",
+      "descriptionEn": "Find the relevant textbook section. Compare your attempt with the examples and ask your teacher to clarify anything you do not understand.",
+      "toolId": null
     }
   ],
   "biologia-a-gym.plant-animal-cell": [
@@ -3498,11 +3498,11 @@ const LEARNING_PATHS = {
       "toolId": "chatgpt-edu"
     },
     {
-      "titleEl": "Έλεγξε με το Gemini",
-      "titleEn": "Check with Gemini",
-      "descriptionEl": "Επικόλλησε τις προτάσεις σου στο Gemini και ρώτα: «Έχω λάθος στο \"Μεικτοί υποθετικοί λόγοι\"; Εξήγησέ μου γιατί, μη μου τις διορθώσεις απλώς.»",
-      "descriptionEn": "Paste your sentences into Gemini and ask: \"Do I have this wrong on 'Mixed conditionals'? Explain why, don't just correct them for me.\"",
-      "toolId": "gemini"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check your textbook",
+      "descriptionEl": "Βρες τη σχετική ενότητα στο σχολικό βιβλίο. Σύγκρινε τη δική σου προσπάθεια με τα παραδείγματα και ζήτησε από τον εκπαιδευτικό σου να διευκρινίσει ό,τι δεν καταλαβαίνεις.",
+      "descriptionEn": "Find the relevant textbook section. Compare your attempt with the examples and ask your teacher to clarify anything you do not understand.",
+      "toolId": null
     }
   ],
   "efl-c-lyk.inversion-emphasis": [
@@ -3521,11 +3521,11 @@ const LEARNING_PATHS = {
       "toolId": "chatgpt-edu"
     },
     {
-      "titleEl": "Έλεγξε με το Gemini",
-      "titleEn": "Check with Gemini",
-      "descriptionEl": "Επικόλλησε τις προτάσεις σου στο Gemini και ρώτα: «Έχω λάθος στο \"Αντεστραμμένη σύνταξη\"; Εξήγησέ μου γιατί, μη μου τις διορθώσεις απλώς.»",
-      "descriptionEn": "Paste your sentences into Gemini and ask: \"Do I have this wrong on 'Inversion for emphasis'? Explain why, don't just correct them for me.\"",
-      "toolId": "gemini"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check your textbook",
+      "descriptionEl": "Βρες τη σχετική ενότητα στο σχολικό βιβλίο. Σύγκρινε τη δική σου προσπάθεια με τα παραδείγματα και ζήτησε από τον εκπαιδευτικό σου να διευκρινίσει ό,τι δεν καταλαβαίνεις.",
+      "descriptionEn": "Find the relevant textbook section. Compare your attempt with the examples and ask your teacher to clarify anything you do not understand.",
+      "toolId": null
     }
   ],
   "efl-c-lyk.academic-collocations": [
@@ -3544,11 +3544,11 @@ const LEARNING_PATHS = {
       "toolId": "chatgpt-edu"
     },
     {
-      "titleEl": "Έλεγξε με το Gemini",
-      "titleEn": "Check with Gemini",
-      "descriptionEl": "Επικόλλησε τις προτάσεις σου στο Gemini και ρώτα: «Έχω λάθος στο \"Ακαδημαϊκές συνάψεις\"; Εξήγησέ μου γιατί, μη μου τις διορθώσεις απλώς.»",
-      "descriptionEn": "Paste your sentences into Gemini and ask: \"Do I have this wrong on 'Academic collocations'? Explain why, don't just correct them for me.\"",
-      "toolId": "gemini"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check your textbook",
+      "descriptionEl": "Βρες τη σχετική ενότητα στο σχολικό βιβλίο. Σύγκρινε τη δική σου προσπάθεια με τα παραδείγματα και ζήτησε από τον εκπαιδευτικό σου να διευκρινίσει ό,τι δεν καταλαβαίνεις.",
+      "descriptionEn": "Find the relevant textbook section. Compare your attempt with the examples and ask your teacher to clarify anything you do not understand.",
+      "toolId": null
     }
   ],
   "efl-c-lyk.passive-voice-formal": [
@@ -3567,11 +3567,11 @@ const LEARNING_PATHS = {
       "toolId": "chatgpt-edu"
     },
     {
-      "titleEl": "Έλεγξε με το Gemini",
-      "titleEn": "Check with Gemini",
-      "descriptionEl": "Επικόλλησε τις προτάσεις σου στο Gemini και ρώτα: «Έχω λάθος στο \"Παθητική φωνή σε επίσημο ύφος\"; Εξήγησέ μου γιατί, μη μου τις διορθώσεις απλώς.»",
-      "descriptionEn": "Paste your sentences into Gemini and ask: \"Do I have this wrong on 'Passive voice in formal register'? Explain why, don't just correct them for me.\"",
-      "toolId": "gemini"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check your textbook",
+      "descriptionEl": "Βρες τη σχετική ενότητα στο σχολικό βιβλίο. Σύγκρινε τη δική σου προσπάθεια με τα παραδείγματα και ζήτησε από τον εκπαιδευτικό σου να διευκρινίσει ό,τι δεν καταλαβαίνεις.",
+      "descriptionEn": "Find the relevant textbook section. Compare your attempt with the examples and ask your teacher to clarify anything you do not understand.",
+      "toolId": null
     }
   ],
   "efl-c-lyk.phrasal-vs-formal-verb": [
@@ -3590,11 +3590,11 @@ const LEARNING_PATHS = {
       "toolId": "chatgpt-edu"
     },
     {
-      "titleEl": "Έλεγξε με το Gemini",
-      "titleEn": "Check with Gemini",
-      "descriptionEl": "Επικόλλησε τις προτάσεις σου στο Gemini και ρώτα: «Έχω λάθος στο \"Phrasal vs επίσημο ρήμα\"; Εξήγησέ μου γιατί, μη μου τις διορθώσεις απλώς.»",
-      "descriptionEn": "Paste your sentences into Gemini and ask: \"Do I have this wrong on 'Phrasal vs formal verb'? Explain why, don't just correct them for me.\"",
-      "toolId": "gemini"
+      "titleEl": "Έλεγξε με το σχολικό βιβλίο",
+      "titleEn": "Check your textbook",
+      "descriptionEl": "Βρες τη σχετική ενότητα στο σχολικό βιβλίο. Σύγκρινε τη δική σου προσπάθεια με τα παραδείγματα και ζήτησε από τον εκπαιδευτικό σου να διευκρινίσει ό,τι δεν καταλαβαίνεις.",
+      "descriptionEn": "Find the relevant textbook section. Compare your attempt with the examples and ask your teacher to clarify anything you do not understand.",
+      "toolId": null
     }
   ],
   "biologia-a-lyk.homeostasis": [

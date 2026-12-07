@@ -81,12 +81,7 @@ const ACCESSIBILITY_INFO = {
     noteEn: "Internal aitools4kids.gr tool. Automated axe-core/Playwright checks found no violations in the tested core flows, but there is no independent full manual audit or VPAT/ACR.",
     sourceUrl: "/accessibility.html",
   },
-  "phet": {
-    status: "good",
-    noteEl: "Επίσημη δήλωση προσβασιμότητας του PhET: στόχος WCAG 2.1 AA, εναλλακτική είσοδος, keyboard navigation, screen-reader descriptions/voicing σε επιλεγμένες προσομοιώσεις και ACR διαθέσιμο κατόπιν αιτήματος. Δεν έχουν όλες οι παλιότερες προσομοιώσεις το πλήρες σύνολο λειτουργιών.",
-    noteEn: "Official PhET accessibility statement: WCAG 2.1 AA target, alternative input, keyboard navigation, screen-reader descriptions/voicing in selected simulations, and an ACR available on request. Not all older simulations include the full feature set.",
-    sourceUrl: "https://phet.colorado.edu/en/inclusive-design/accessibility-statement",
-  },
+  "phet": {"status":"good","noteEl":"Επίσημη δήλωση: επιλεγμένες προσομοιώσεις διαθέτουν πλοήγηση πληκτρολογίου, ηχητικές ή περιγραφικές λειτουργίες· δεν καλύπτεται ομοιόμορφα όλη η βιβλιοθήκη.","noteEn":"Official statement: selected simulations offer keyboard, sound or descriptive features; coverage varies across the library.","sourceUrl":"https://phet.colorado.edu/en/inclusive-design/accessibility-statement","sourceRecheckDate":"2026-12-07"},
   "google-arts-culture": {
     status: "none",
     noteEl: "Δεν εντοπίστηκε ειδική, επαρκής επίσημη δήλωση προσβασιμότητας για την εμπειρία Google Arts & Culture που να επιτρέπει συγκεκριμένο χαρακτηρισμό. Αυτό δεν σημαίνει ότι η υπηρεσία είναι μη προσβάσιμη.",
@@ -285,4 +280,7 @@ const ACCESSIBILITY_INFO = {
     noteEn: "No accessibility statement found in this research pass.",
     sourceUrl: "",
   },
+  "codeai": {"status":"partial","noteEl":"Δημοσιευμένη αξιολόγηση VPAT 2026 από ανεξάρτητο αξιολογητή. Έλεγξε το επιμέρους εργαλείο και τις εξαιρέσεις· δεν καλύπτεται αυτομάτως ο AI Tutor.","noteEn":"Published 2026 VPAT assessment by an independent evaluator. Check individual tools and exceptions; this does not automatically cover AI Tutor.","sourceUrl":"https://support.code.org/hc/en-us/articles/45065029089421-Voluntary-Product-Accessibility-Template-2026","sourceRecheckDate":"2026-12-07"},
+  "wayground": {"status":"partial","noteEl":"Επίσημη δήλωση προσβασιμότητας και δυνατότητα αίτησης VPAT. Δεν έχει πραγματοποιηθεί δικός μας χειροκίνητος έλεγχος.","noteEn":"Official accessibility statement and VPAT available on request. No manual test by our guide.","sourceUrl":"https://help.wayground.com/support/solutions/articles/158000404015-wayground-accessibility-and-inclusion-statement-including-vpat-","sourceRecheckDate":"2026-12-07"},
+  "formative": {"status":"partial","noteEl":"Επίσημες οδηγίες για προσβάσιμες δραστηριότητες και λειτουργίες υποστήριξης. Ορισμένες δυνατότητες εξαρτώνται από την άδεια και το περιεχόμενο του εκπαιδευτικού.","noteEn":"Official guidance on accessible activities and support features. Some depend on licence and teacher-authored content.","sourceUrl":"https://help.formative.com/en/articles/9858792-accessibility-on-formative","sourceRecheckDate":"2026-12-07"},
 };

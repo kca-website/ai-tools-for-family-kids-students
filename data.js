@@ -641,7 +641,7 @@ const TOOLS = {
     minorRecommendation: 'adult_preparation_only',
     independentSafety: {"scope":"Gemini K–12","date":"2026-01-09","url":"https://institute.commonsensemedia.org/risk-assessments/gemini-k-12","rating":"high","evaluator":"Youth AI Safety Institute (Common Sense Media)","reviewed":"2026-12-07","policyEl":"Σύσταση οδηγού: προετοιμασία από εκπαιδευτικό. Τυχόν σχολική χρήση αποφασίζεται από το σχολείο με σαφείς κανόνες και άμεση επίβλεψη· όχι αυτόνομη χρήση μαθητή.","policyEn":"Guide recommendation: teacher preparation. Any student use is a school decision with clear rules and direct supervision; no independent student use."},
     name: "Gemini for Education",
-    url: "https://gemini.google.com/",
+    url: "https://edu.google.com/workspace-for-education/add-ons/google-workspace-with-gemini/",
     category: "greek-program",
     logo: null,
     shortDescEl: "Gemini μέσω σχολικού Google Workspace. Μπορεί να είναι διαθέσιμο σε μαθητές όλων των ηλικιών μέσα από επιλέξιμες εκδόσεις Education, με διαχείριση από το σχολείο.",

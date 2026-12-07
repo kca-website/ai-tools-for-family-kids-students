@@ -1236,7 +1236,7 @@ const TOOLS = {
   "dwrean-voice-studio": {
     "id": "dwrean-voice-studio",
     "name": "dwrean Voice Studio",
-    "url": "https://github.com/dwrean-net/dwrean-voice-studio",
+    "url": "https://www.dwrean.net/2026/12/dwrean-voice-studio-greek-text-to-speech.html",
     "category": "creative",
     "logo": null,
     "minAge": 18,

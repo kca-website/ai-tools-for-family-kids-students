@@ -16,7 +16,9 @@ globalThis.fetch = async (url, options) => {
   const body = JSON.parse(options.body);
   assert.equal(options.headers['x-goog-api-key'], 'test-secret');
   assert.ok(!url.includes('test-secret'));
-  assert.equal(body.systemInstruction.parts[0].text, 'School source rules');
+  assert.ok(body.systemInstruction.parts[0].text.startsWith('School source rules\n\n'), 'original source rules must remain intact');
+  assert.match(body.systemInstruction.parts[0].text, /Editorial style for original explanatory prose:/);
+  assert.match(body.systemInstruction.parts[0].text, /preserve all existing safety, source-only, verbatim evidence/);
   assert.deepEqual(body.contents.map(c => c.role), ['user', 'model', 'user']);
   assert.equal(body.generationConfig.thinkingConfig.thinkingLevel, 'minimal');
   assert.equal('thinkingBudget' in body.generationConfig.thinkingConfig, false);

@@ -331,7 +331,7 @@
       const sourcePrompt = officialSource?.text
         ? prompt + "\n\nOFFICIAL SCHOOLBOOK SOURCE — SOURCE FIRST. Base all factual claims on this source only. Preserve its terminology and do not fill gaps from model memory. If something is unsupported by the source, say so.\n\n" + officialSource.text
         : prompt;
-      return window.puter.ai.chat(sourcePrompt, {
+      return window.puter.ai.chat("Editorial style for original explanatory prose: use natural, age-appropriate language in the requested language, concrete instructions and precise factual wording. Omit filler, promotional claims, exaggerated praise, formulaic contrasts and redundant conclusions. Describe the learner's actual work rather than inferring ability. Keep necessary technical terms, accessibility cues and uncertainty. This is a style preference only: preserve all existing safety, source-only, verbatim evidence, curriculum, language, length, schema and output-format requirements; never rewrite quoted source text or add unsupported examples." + '\n\n' + sourcePrompt, {
         model: MODEL,
         normalize: true,
         max_tokens: maxTokens,

@@ -172,10 +172,11 @@ const O={
 "questionwell":["unknown","Υπάρχει επιλογή γλώσσας, αλλά δεν έχει επιβεβαιωθεί επίσημα ότι περιλαμβάνονται τα Ελληνικά."],
 "goblin-tools":["unknown","Δεν έχει επιβεβαιωθεί επίσημη ελληνική διεπαφή ή ρητή υποστήριξη Ελληνικών."]
 };
-const baseIds=typeof ACCESSIBILITY_INFO!=="undefined"?Object.keys(ACCESSIBILITY_INFO):[];
+Object.assign(O,{"immersive-reader":["partial","Η Microsoft τεκμηριώνει ελληνικά σε αρκετές λειτουργίες, όχι σε όλες.","Microsoft documents Greek in several features, not all."],"reading-coach":["yes","Η επίσημη λίστα γλωσσών περιλαμβάνει Ελληνικά· οι δυνατότητες διαφέρουν ανά λειτουργία.","Official language list includes Greek; capabilities vary by feature."],"eur-lex":["yes","Ελληνική διεπαφή και νομοθεσία ΕΕ· ορισμένα παλαιότερα έγγραφα δεν έχουν ελληνική μετάφραση.","Greek interface and EU law; some older documents have no Greek translation."],"whisper":["yes","Ο κώδικας του πολυγλωσσικού μοντέλου περιλαμβάνει ελληνικά (el)· όχι εγγύηση ακρίβειας.","Multilingual model code includes Greek (el); accuracy is not guaranteed."]});
+const baseIds=[...(typeof TOOLS!=="undefined"?Object.keys(TOOLS):[]),...(typeof ACCESSIBILITY_INFO!=="undefined"?Object.keys(ACCESSIBILITY_INFO):[])];
 const ids=Array.from(new Set(baseIds.concat(Object.keys(O))));
 const I={};
-ids.forEach(id=>{const v=O[id];I[id]=Object.freeze(v?{status:v[0],noteEl:v[1],noteEn:v[1]}:{status:"unknown",noteEl:"Δεν έχει επιβεβαιωθεί επαρκώς η υποστήριξη ελληνικών για το συγκεκριμένο εργαλείο.",noteEn:"Greek-language support has not yet been sufficiently verified for this tool."});});
+ids.forEach(id=>{const v=O[id];I[id]=Object.freeze(v?{status:v[0],noteEl:v[1],noteEn:v[2]||({yes:'Greek support recorded; check feature scope.',partial:'Partial Greek support; check feature scope.',neutral:'Core function is largely language-neutral.',no:'Greek support not established for the stated feature.',unknown:'Greek support not yet verified.'}[v[0]]||'Check Greek support for the specific feature.')}:{status:"unknown",noteEl:"Δεν έχει επιβεβαιωθεί επαρκώς η υποστήριξη ελληνικών για το συγκεκριμένο εργαλείο.",noteEn:"Greek-language support has not yet been sufficiently verified for this tool."});});
 window.GREEK_SUPPORT_INFO=Object.freeze(I);
 window.AITOOLSKIDS_GREEK_SUPPORT_META=Object.freeze({version:3,reviewed:"2026-10-06",canonicalCount:ids.length});
 

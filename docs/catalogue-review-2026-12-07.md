@@ -124,3 +124,14 @@ Scoped findings, not a full external functional/privacy audit.
 - **scite** — Terms prohibit use under 13. Full access is not free. Sources: <https://scite.ai/terms>, <https://scite.ai/policy>.
 - **elicit** — Terms describe a separate under-13 route with express parental permission and a parent-established account. The guide does not recommend that route. Sources: <https://elicit.com/operations/terms>.
 - **EduAI** — Ministry announcement of 5 December still describes development; no verified launch. <https://www.minedu.gov.gr/site/71286-05-12-26-sophia-zacharake-sten-ertnews-den-dechomai-kanenan-apokleismo-kanenos-paidiou-amese-parembase-gia-te-symmetoche-mathete-me-diabete-se-scholike-ekdrome>.
+
+## Follow-up: cost, access and language records
+
+- **desmos**: Free core calculators without an account; saving work to an account is separate. <https://www.desmos.com/about> <https://help.desmos.com/hc/en-us/articles/202529279-Desmos-Graphing-Calculator-User-Guide>.
+- **google-arts-culture**: Free public digital collections; account features are separate. <https://support.google.com/culturalinstitute/partners/answer/6002688?hl=en>.
+- **google-earth**: Free standard Google Earth; separate paid professional plans. <https://developers.google.com/maps/documentation/earth/quick-reference>.
+- **google-lens**: Free installation and basic visual search; no subscription indicated for this feature. <https://play.google.com/store/apps/details?id=com.google.ar.lens>.
+- **ncbi-blast**: Free public search service with usage limits; cloud computing resources are separate. <https://blast.ncbi.nlm.nih.gov/Blast.cgi?CMD=Web&DOC_TYPE=DeveloperInfo&PAGE_TYPE=BlastDocs>.
+- **teachable-machine**: Free browser-based learning and model export according to official documentation; current editor not manually tested. <https://dev.teachablemachine.withgoogle.com/>.
+
+Contextual access labels replace misleading missing numeric ages for ai-help, astra-ai, daskalakos-ai, class-companion, formative, gemini-education, immersive-reader, math-progress, snorkl, wayground. The university entries biorender, consensus, curia, eur-lex, hudoc, ncbi-blast, semantic-scholar, ssrn receive an editorial 18+ recommendation, not a provider age assertion. Greek evidence added for immersive-reader, reading-coach, eur-lex, whisper. Unknown Greek records remain unknown. No full audit date advanced.

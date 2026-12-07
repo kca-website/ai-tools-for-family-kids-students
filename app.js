@@ -1008,9 +1008,9 @@ function toolNutritionHtml(tool, entry, greekSupport, a11y) {
   const a11yLabelsEn = {good:"Official evidence",partial:"Partial evidence",caution:"Documented concern",none:"Not verified",unknown:"Not verified"};
   const a11yStatus = a11y?.status || "unknown";
 
-  const ageBase = Number.isFinite(tool.guideMinAge) ? `${Math.max(tool.guideMinAge,tool.minAge||0)}+ · ${state.lang === "el" ? "Σύσταση οδηγού" : "Guide recommendation"}` : typeof tool?.minAge === "number"
+  const ageBase = (state.lang === 'en' ? tool.ageAccessEn : tool.ageAccessEl) || (Number.isFinite(tool.guideMinAge) ? `${Math.max(tool.guideMinAge,tool.minAge||0)}+ · ${state.lang === "el" ? "Σύσταση οδηγού" : "Guide recommendation"}` : typeof tool?.minAge === "number"
     ? `${tool.minAge}+`
-    : (state.lang === "el" ? "Δεν έχει επιβεβαιωθεί" : "Not yet verified");
+    : (state.lang === "el" ? "Δεν έχει επιβεβαιωθεί" : "Not yet verified"));
   const ageNote = state.lang === "en" ? (tool?.guideAgeNoteEn || tool?.minAgeNoteEn || tool?.minAgeNote) : (tool?.guideAgeNoteEl || tool?.minAgeNote);
   const ageValue = ageNote ? `${ageBase} · ${ageNote}` : ageBase;
   const reviewValue = (state.lang === "el" ? tool.lastReviewedEl : tool.lastReviewedEn) || tool.lastReviewed ||

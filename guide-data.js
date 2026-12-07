@@ -9,9 +9,9 @@ const GUIDE_DATA = {
     sections: [
       {
         id: "part1",
-        title: "Μέρος 1️⃣: Πώς να φτιάχνεις prompts που ΔΕΝ γράφουν την εργασία για σένα",
+        title: "Μέρος 1: Πώς να ζητάς βοήθεια για μια σχολική εργασία",
         content: `
-          <p>Αντί να ζητάς από το AI να κάνει τη δουλειά σου, μάθε να το χρησιμοποιείς ως συνομιλητή. Ο σωστός prompt είναι αυτός που σε βάζει να σκεφτείς.</p>
+          <p>Γράψε πρώτα τι έχεις καταλάβει ή πού δυσκολεύεσαι. Ζήτησε από το AI μια εξήγηση, μια ερώτηση ή σχόλια για τη δική σου προσπάθεια.</p>
           <div class="guide-table-wrapper">
             <table class="guide-table">
               <thead><tr><th>Φάση</th><th>Παράδειγμα Prompt</th><th>Τι κάνει</th></tr></thead>
@@ -24,7 +24,7 @@ const GUIDE_DATA = {
               </tbody>
             </table>
           </div>
-          <h4>🚫 Banned words για prompts σε σχολική εργασία:</h4>
+          <h4>Αιτήματα που καλό είναι να αποφεύγεις:</h4>
           <ul>
             <li>"Γράψε μου"</li>
             <li>"Φτιάξε μου"</li>
@@ -37,15 +37,15 @@ const GUIDE_DATA = {
       },
       {
         id: "part2",
-        title: "Μέρος 2️⃣: Το Pipeline: Από την ιδέα στην παράδοση",
+        title: "Μέρος 2: Από την ιδέα στην παράδοση της εργασίας",
         content: `
-          <p>Μια 6-βηματική διαδικασία για κάθε σχολική εργασία, με ποιο εργαλείο σε κάθε βήμα:</p>
+          <p>Έξι βήματα για να οργανώσεις μια σχολική εργασία:</p>
           <div class="guide-table-wrapper">
             <table class="guide-table">
               <thead><tr><th>Βήμα</th><th>Τι κάνεις</th><th>Προτεινόμενο εργαλείο</th></tr></thead>
               <tbody>
-                <tr><td>1. Κατανόηση</td><td>Διάβασε την εκφώνηση 3 φορές. Γράψε με δικά σου λόγια τι ζητάει.</td><td>Σχολικό βιβλίο / εκπαιδευτικός</td></tr>
-                <tr><td>2. Ιδέες</td><td>Brainstorming. Γράψε ό,τι σου έρχεται στο μυαλό, χωρίς φίλτρο.</td><td>Miro AI / Xmind</td></tr>
+                <tr><td>1. Κατανόηση</td><td>Διάβασε προσεκτικά την εκφώνηση. Γράψε με δικά σου λόγια τι ζητάει.</td><td>Σχολικό βιβλίο / εκπαιδευτικός</td></tr>
+                <tr><td>2. Ιδέες</td><td>Σημείωσε τις πρώτες ιδέες σου.</td><td>Miro AI / Xmind</td></tr>
                 <tr><td>3. Έρευνα</td><td>Βρες πληροφορίες από 3 διαφορετικές πηγές.</td><td>Επίσημες πηγές / σχολικό βιβλίο</td></tr>
                 <tr><td>4. Δομή</td><td>Οργάνωσε τις ιδέες σε περίγραμμα (εισαγωγή, κύρια σημεία, συμπέρασμα).</td><td>Notion AI / Obsidian</td></tr>
                 <tr><td>5. Σύνθεση</td><td>Γράψε μόνος σου. Το AI μόνο για ερωτήσεις.</td><td>Κανένα</td></tr>
@@ -57,21 +57,21 @@ const GUIDE_DATA = {
       },
       {
         id: "part3",
-        title: "Μέρος 3️⃣: Πώς να αξιολογείς τις απαντήσεις του AI: Το 'Slop' της εκπαίδευσης",
+        title: "Μέρος 3: Πώς να ελέγχεις τις απαντήσεις του AI",
         content: `
-          <p>Όπως το Magnific δείχνει το "slop" στις εικόνες, εμείς δείχνουμε το <strong>"slop" στην εκπαίδευση</strong>.</p>
+          <p>Μια απάντηση μπορεί να ακούγεται πειστική και να περιέχει λάθη. Έλεγξε αν απαντά στην ερώτηση, αν δίνει χρήσιμα παραδείγματα και αν συμφωνεί με το σχολικό βιβλίο.</p>
           <div class="guide-table-wrapper">
             <table class="guide-table">
               <thead><tr><th>Τι βλέπεις</th><th>Τι σημαίνει</th><th>Πώς το διορθώνεις</th></tr></thead>
               <tbody>
-                <tr><td>Γενικότητες χωρίς παραδείγματα</td><td>Το AI δεν ξέρει το θέμα</td><td>Ζήτα συγκεκριμένα παραδείγματα</td></tr>
-                <tr><td>Η γλώσσα είναι υπερβολικά επίσημη</td><td>Το AI γράφει "ακαδημαϊκά" χωρίς ουσία</td><td>Ζήτα να το πει απλά, σαν να εξηγεί σε φίλο</td></tr>
-                <tr><td>Επαναλαμβάνεται</td><td>Το AI δεν έχει βάθος</td><td>Ζήτα διαφορετικές οπτικές γωνίες</td></tr>
-                <tr><td>Δεν υπάρχουν πηγές</td><td>Το AI επινοεί</td><td>Ζήτα να παραθέσει πηγές ή να εξηγήσει πώς το ξέρει</td></tr>
+                <tr><td>Γενικότητες χωρίς παραδείγματα</td><td>Δεν εξηγεί αρκετά το θέμα</td><td>Ζήτα συγκεκριμένα παραδείγματα</td></tr>
+                <tr><td>Η γλώσσα είναι υπερβολικά επίσημη</td><td>Η διατύπωση δυσκολεύει την κατανόηση</td><td>Ζήτα να το πει απλά, σαν να εξηγεί σε φίλο</td></tr>
+                <tr><td>Επαναλαμβάνεται</td><td>Δεν προσθέτει χρήσιμες πληροφορίες</td><td>Ζήτησε να εξηγήσει το σημείο που δεν κατάλαβες</td></tr>
+                <tr><td>Δεν υπάρχουν πηγές</td><td>Δεν μπορείς να ελέγξεις εύκολα την πληροφορία</td><td>Ζήτησε πηγές και έλεγξε αν υπάρχουν και αν στηρίζουν την απάντηση</td></tr>
               </tbody>
             </table>
           </div>
-          <h4>🚫 Banned phrases που δείχνουν AI slop:</h4>
+          <h4>Φράσεις που συχνά περισσεύουν (δεν αποδεικνύουν χρήση AI):</h4>
           <ul>
             <li>"Είναι σημαντικό να..."</li>
             <li>"Όπως είναι γνωστό..."</li>
@@ -112,9 +112,9 @@ const GUIDE_DATA = {
       },
       {
         id: "part5",
-        title: "Μέρος 5️⃣: Καλή vs Κακή Χρήση: Πραγματικές Καταστάσεις",
+        title: "Μέρος 5: Παραδείγματα χρήσης στο σχολείο",
         content: `
-          <p>Το AI δεν είναι κακό ή καλό από μόνο του. Η διαφορά είναι στο πώς το χρησιμοποιείς. Δες πραγματικές καταστάσεις που συναντάς στο σχολείο:</p>
+          <p>Δες τι μπορείς να κάνεις στις παρακάτω σχολικές εργασίες και πώς να ελέγχεις την απάντηση που παίρνεις.</p>
           <div class="guide-table-wrapper">
             <table class="guide-table">
               <thead><tr><th>Κατάσταση</th><th>❌ Κακή χρήση</th><th>✅ Καλή χρήση</th></tr></thead>
@@ -123,23 +123,23 @@ const GUIDE_DATA = {
                 <tr><td>Δεν καταλαβαίνεις μια έννοια</td><td>Ζητάς "Δώσε μου την απάντηση"</td><td>Ζητάς "Εξήγησέ το με ένα παράδειγμα από την καθημερινότητα"</td></tr>
                 <tr><td>Πρέπει να παραδώσεις μια έκθεση</td><td>Αντιγράφεις το κείμενο του AI αυτούσιο</td><td>Το χρησιμοποιείς για ιδέες και δομή, γράφεις μόνος/η σου το τελικό κείμενο</td></tr>
                 <tr><td>Ένας φίλος σου λέει ότι το κείμενό του "το έγραψε το AI"</td><td>Δεν το σχολιάζεις, "όλοι το κάνουν"</td><td>Του προτείνεις να το ξαναγράψει με δικά του λόγια, έτσι μαθαίνει περισσότερα</td></tr>
-                <tr><td>Θες να ελέγξεις αν ένα κείμενο είναι γραμμένο από AI</td><td>Εμπιστεύεσαι 100% κάποιο "AI detector" εργαλείο</td><td>Δεν υπάρχει αξιόπιστος τρόπος να το ξέρεις σίγουρα· τα εργαλεία ανίχνευσης κάνουν συχνά λάθος. Καλύτερη ένδειξη: αν το άτομο μπορεί να εξηγήσει προφορικά τι έγραψε</td></tr>
+                <tr><td>Θέλεις να ελέγξεις αν ένα κείμενο είναι γραμμένο από AI</td><td>Εμπιστεύεσαι 100% κάποιο "AI detector" εργαλείο</td><td>Δεν υπάρχει αξιόπιστος τρόπος να το ξέρεις σίγουρα· τα εργαλεία ανίχνευσης κάνουν συχνά λάθος. Ζήτησε να εξηγήσει με δικά του λόγια τι έγραψε, για να ελέγξεις την κατανόησή του</td></tr>
                 <tr><td>Ένα εργαλείο AI προσφέρει υποδείξεις αντί για έτοιμη απάντηση</td><td>Το κλείνεις αμέσως γιατί "χάνεις χρόνο"</td><td>Προτιμάς τη μελέτη με ερωτήσεις, βήματα και επίβλεψη· ελέγχεις πάντοτε την καταλληλότητα του εργαλείου.</td></tr>
               </tbody>
             </table>
           </div>
           <div class="guide-principle">
-            <p><strong>Ο κανόνας του αντίχειρα:</strong> Αν δεν θα μπορούσες να εξηγήσεις προφορικά, με δικά σου λόγια, τι μόλις "παρέδωσες", δεν το έμαθες ακόμα.</p>
+            <p><strong>Έλεγχος κατανόησης:</strong> Πριν παραδώσεις την εργασία, προσπάθησε να εξηγήσεις με δικά σου λόγια τα βασικά της σημεία. Ξαναδιάβασε όσα σε δυσκολεύουν.</p>
           </div>
         `
       },
       {
         id: "part6",
-        title: "Μέρος 6️⃣: Cheat Sheet: Όλα σε μία σελίδα",
+        title: "Μέρος 6: Σύντομος οδηγός ανά μάθημα",
         content: `
           <div class="guide-table-wrapper">
             <table class="guide-table">
-              <thead><tr><th>Τομέας</th><th>Χρήσιμο prompt</th><th>Banned λέξη</th></tr></thead>
+              <thead><tr><th>Τομέας</th><th>Χρήσιμο prompt</th><th>Αίτημα προς αποφυγή</th></tr></thead>
               <tbody>
                 <tr><td>Έκθεση</td><td>"Βοήθησέ με να οργανώσω τις ιδέες μου για..."</td><td>"Γράψε μου έκθεση"</td></tr>
                 <tr><td>Μαθηματικά</td><td>"Πού έκανα λάθος σε αυτή την άσκηση;"</td><td>"Λύσε μου την άσκηση"</td></tr>
@@ -150,7 +150,7 @@ const GUIDE_DATA = {
             </table>
           </div>
           <div class="guide-principle">
-            <p><strong>Η χρυσή αρχή:</strong> Το AI είναι εργαλείο σκέψης, όχι εργαλείο αντικατάστασης. Όσο περισσότερο γράφεις μόνος σου, τόσο πιο πολύ μαθαίνεις. Το AI είναι ο συνομιλητής σου, όχι ο συγγραφέας σου.</p>
+            <p><strong>Πριν παραδώσεις:</strong> Γράψε το τελικό κείμενο με δικά σου λόγια και έλεγξε τις πληροφορίες που χρησιμοποίησες.</p>
           </div>
         `
       },
@@ -158,7 +158,7 @@ const GUIDE_DATA = {
         id: "part7",
         title: "Μέρος 7️⃣: Οι 4 ερωτήσεις πριν, κατά και μετά τη χρήση AI",
         content: `
-          <p>Η καλή χρήση ενός εργαλείου AI δεν είναι τύχη. Είναι δεξιότητα, και μαθαίνεται. Πριν, κατά τη διάρκεια και μετά από κάθε συνομιλία με AI, υπάρχουν 4 απλές ερωτήσεις που αξίζει να κάνεις στον εαυτό σου.</p>
+          <p>Οι ακόλουθες τέσσερις ερωτήσεις σε βοηθούν να αποφασίσεις πότε χρειάζεσαι AI και πώς να ελέγξεις την απάντησή του.</p>
           <div class="guide-table-wrapper">
             <table class="guide-table">
               <thead><tr><th>Βήμα</th><th>Η ερώτηση</th><th>Παράδειγμα</th></tr></thead>
@@ -166,15 +166,15 @@ const GUIDE_DATA = {
                 <tr><td><strong>1. Ανάθεση</strong></td><td>Είναι αυτή η δουλειά κατάλληλη να την αναθέσω σε AI, ή πρέπει πρώτα να τη σκεφτώ μόνος/η μου;</td><td>✓ "Εξήγησέ μου μια έννοια που δεν κατάλαβα" · ✗ "Γράψε ολόκληρη την έκθεσή μου"</td></tr>
                 <tr><td><strong>2. Περιγραφή</strong></td><td>Περιέγραψα αρκετά συγκεκριμένα τι χρειάζομαι, ή άφησα το AI να μαντέψει;</td><td>Αντί για "εξήγησέ μου τη φωτοσύνθεση", δοκίμασε "εξήγησέ μου τη φωτοσύνθεση σαν να είμαι 10 χρονών, με ένα παράδειγμα από τον κήπο"</td></tr>
                 <tr><td><strong>3. Κριτική Αξιολόγηση</strong></td><td>Ξέρω αρκετά για το θέμα ώστε να καταλάβω αν κάτι στην απάντηση είναι λάθος;</td><td>Αν όχι, ζήτα πηγές, ή έλεγξε την απάντηση σε ένα σχολικό βιβλίο πριν την εμπιστευτείς</td></tr>
-                <tr><td><strong>4. Επιμέλεια</strong></td><td>Έλεγξα, διόρθωσα και έκανα δικό μου ό,τι πήρα, ή απλά το αντέγραψα;</td><td>Ξαναδιάβασε το αποτέλεσμα με τα δικά σου λόγια πριν το παραδώσεις. Αν δεν μπορείς, δεν το έμαθες ακόμα (θυμήσου τον κανόνα του αντίχειρα από το Μέρος 5)</td></tr>
+                <tr><td><strong>4. Επιμέλεια</strong></td><td>Έλεγξα, διόρθωσα και έκανα δικό μου ό,τι πήρα, ή απλά το αντέγραψα;</td><td>Ξαναδιάβασε το αποτέλεσμα με τα δικά σου λόγια πριν το παραδώσεις. Αν δυσκολεύεσαι να το εξηγήσεις, ξαναδούλεψε τα σημεία αυτά (βλ. Μέρος 5)</td></tr>
               </tbody>
             </table>
           </div>
           <div class="guide-principle">
-            <p><strong>Γιατί έχει σημασία η σειρά:</strong> Οι περισσότερες κακές εμπειρίες με AI δεν συμβαίνουν επειδή το εργαλείο είναι κακό, αλλά επειδή παραλείπουμε ένα από αυτά τα 4 βήματα, συνήθως το τελευταίο. Το «Επιμέλεια» είναι το βήμα που κάνει τη διαφορά ανάμεσα στο να μάθεις κάτι και στο να απλώς το παραδώσεις.</p>
+            <p><strong>Γιατί έχει σημασία η σειρά:</strong> Έλεγξε ιδιαίτερα το τελικό κείμενο: διόρθωσε τυχόν λάθη και βεβαιώσου ότι καταλαβαίνεις όσα γράφεις.</p>
           </div>
           <p style="font-size: 0.85em; color: var(--color-text-muted, #5A6270);">Το πλαίσιο αυτό εμπνεύστηκε από το δωρεάν μάθημα «AI Fluency» του <a href="https://academy.claude.com" target="_blank" rel="noopener">Claude Academy</a> (Anthropic), προσαρμοσμένο εδώ σε απλή γλώσσα για μαθητές.</p>
-          <p><strong>Μοιράσου το!</strong> Αυτός ο οδηγός είναι δωρεάν για όλους. Κάνε save, κάνε share, βοήθησε και άλλους να μάθουν πώς να χρησιμοποιούν το AI σωστά.</p>
+          <p>Μπορείς να κατεβάσεις τον οδηγό δωρεάν και να τον χρησιμοποιήσεις στη μελέτη σου.</p>
           <button id="pdfDownloadBtn" class="guide-download-btn">📄 Κατέβασε τον οδηγό σε PDF</button>
         `
       }
@@ -185,9 +185,9 @@ const GUIDE_DATA = {
     sections: [
       {
         id: "part1",
-        title: "Part 1️⃣: How to craft prompts that DON'T write the assignment for you",
+        title: "Part 1: How to ask for help with schoolwork",
         content: `
-          <p>Instead of asking AI to do the work for you, learn to use it as a conversation partner. The right prompt makes you think.</p>
+          <p>Start by writing down what you understand or where you are stuck. Ask AI for an explanation, a question or feedback on your own work.</p>
           <div class="guide-table-wrapper">
             <table class="guide-table">
               <thead><tr><th>Phase</th><th>Example Prompt</th><th>What it does</th></tr></thead>
@@ -200,7 +200,7 @@ const GUIDE_DATA = {
               </tbody>
             </table>
           </div>
-          <h4>🚫 Banned words for school prompts:</h4>
+          <h4>Requests to avoid when doing schoolwork:</h4>
           <ul>
             <li>"Write for me"</li>
             <li>"Make for me"</li>
@@ -213,14 +213,14 @@ const GUIDE_DATA = {
       },
       {
         id: "part2",
-        title: "Part 2️⃣: The Pipeline: From idea to submission",
+        title: "Part 2: From idea to submission",
         content: `
-          <p>A 6-step process for any school assignment, with the right tool for each step:</p>
+          <p>Six steps for organising a school assignment:</p>
           <div class="guide-table-wrapper">
             <table class="guide-table">
               <thead><tr><th>Step</th><th>What you do</th><th>Suggested tool</th></tr></thead>
               <tbody>
-                <tr><td>1. Understanding</td><td>Read the prompt 3 times. Write in your own words what it's asking.</td><td>Textbook / teacher</td></tr>
+                <tr><td>1. Understanding</td><td>Read the instructions carefully. Write in your own words what they ask you to do.</td><td>Textbook / teacher</td></tr>
                 <tr><td>2. Ideas</td><td>Brainstorm. Write down whatever comes to mind, no filter.</td><td>Miro AI / Xmind</td></tr>
                 <tr><td>3. Research</td><td>Find information from 3 different sources.</td><td>Official sources / textbook</td></tr>
                 <tr><td>4. Structure</td><td>Organize your ideas into an outline (intro, main points, conclusion).</td><td>Notion AI / Obsidian</td></tr>
@@ -233,21 +233,21 @@ const GUIDE_DATA = {
       },
       {
         id: "part3",
-        title: "Part 3️⃣: How to evaluate AI answers: The 'slop' of education",
+        title: "Part 3: How to check AI answers",
         content: `
-          <p>Just like Magnific reveals "slop" in images, here we reveal <strong>"slop" in education</strong>.</p>
+          <p>An answer can sound convincing and still contain mistakes. Check whether it answers the question, gives useful examples and agrees with your textbook.</p>
           <div class="guide-table-wrapper">
             <table class="guide-table">
               <thead><tr><th>What you see</th><th>What it means</th><th>How to fix it</th></tr></thead>
               <tbody>
-                <tr><td>Generalities with no examples</td><td>AI doesn't actually know the topic</td><td>Ask for specific examples</td></tr>
-                <tr><td>The language is overly formal</td><td>AI is writing "academically" with no real substance</td><td>Ask it to say it simply, like explaining to a friend</td></tr>
-                <tr><td>It keeps repeating itself</td><td>AI has no real depth here</td><td>Ask for different angles or perspectives</td></tr>
-                <tr><td>No sources given</td><td>AI is making things up</td><td>Ask it to cite sources or explain how it knows</td></tr>
+                <tr><td>Generalities with no examples</td><td>The explanation lacks detail</td><td>Ask for specific examples</td></tr>
+                <tr><td>The language is overly formal</td><td>The wording makes the answer difficult to understand</td><td>Ask it to say it simply, like explaining to a friend</td></tr>
+                <tr><td>It keeps repeating itself</td><td>The answer adds little useful information</td><td>Ask for an explanation of the point you did not understand</td></tr>
+                <tr><td>No sources given</td><td>The information is difficult to verify</td><td>Ask for sources and check that they exist and support the answer</td></tr>
               </tbody>
             </table>
           </div>
-          <h4>🚫 Banned phrases that signal AI slop:</h4>
+          <h4>Phrases that are often unnecessary (they do not prove AI authorship):</h4>
           <ul>
             <li>"It is important to..."</li>
             <li>"As is well known..."</li>
@@ -288,9 +288,9 @@ const GUIDE_DATA = {
       },
       {
         id: "part5",
-        title: "Part 5️⃣: Good vs Bad Use: Real Situations",
+        title: "Part 5: Examples of AI use at school",
         content: `
-          <p>AI isn't good or bad on its own. The difference is in how you use it. Here are real situations you'll run into at school:</p>
+          <p>These examples show how to use AI during schoolwork and check the answers you receive.</p>
           <div class="guide-table-wrapper">
             <table class="guide-table">
               <thead><tr><th>Situation</th><th>❌ Bad use</th><th>✅ Good use</th></tr></thead>
@@ -299,22 +299,22 @@ const GUIDE_DATA = {
                 <tr><td>You don't understand a concept</td><td>You ask "Just give me the answer"</td><td>You ask "Explain it with an everyday example"</td></tr>
                 <tr><td>You have to submit an essay</td><td>You copy the AI's text as-is</td><td>You use it for ideas and structure, then write the final text yourself</td></tr>
                 <tr><td>A friend says their text was "written by AI"</td><td>You don't say anything, "everyone does it"</td><td>You suggest they rewrite it in their own words. That's how they actually learn it</td></tr>
-                <tr><td>You want to check if a text was written by AI</td><td>You fully trust some "AI detector" tool</td><td>There's no reliable way to know for sure. Detection tools are often wrong. The best signal: can the person explain out loud what they wrote?</td></tr>
+                <tr><td>You want to check if a text was written by AI</td><td>You fully trust some "AI detector" tool</td><td>There's no reliable way to know for sure. Detection tools are often wrong. Ask the person to explain what they wrote in their own words to check their understanding.</td></tr>
               </tbody>
             </table>
           </div>
           <div class="guide-principle">
-            <p><strong>The rule of thumb:</strong> If you couldn't explain out loud, in your own words, what you just "submitted", you haven't learned it yet.</p>
+            <p><strong>The rule of thumb:</strong> Before submitting, try to explain the main points in your own words. Revisit anything you find difficult.</p>
           </div>
         `
       },
       {
         id: "part6",
-        title: "Part 6️⃣: Cheat Sheet: Everything on one page",
+        title: "Part 6: Quick reference by subject",
         content: `
           <div class="guide-table-wrapper">
             <table class="guide-table">
-              <thead><tr><th>Subject</th><th>Useful prompt</th><th>Banned phrase</th></tr></thead>
+              <thead><tr><th>Subject</th><th>Useful prompt</th><th>Request to avoid</th></tr></thead>
               <tbody>
                 <tr><td>Essay</td><td>"Help me organize my ideas about..."</td><td>"Write my essay for me"</td></tr>
                 <tr><td>Math</td><td>"Where did I go wrong in this exercise?"</td><td>"Solve this exercise for me"</td></tr>
@@ -325,7 +325,7 @@ const GUIDE_DATA = {
             </table>
           </div>
           <div class="guide-principle">
-            <p><strong>The golden rule:</strong> AI is a thinking tool, not a replacement tool. The more you write yourself, the more you learn. AI is your conversation partner, not your author.</p>
+            <p><strong>Before submitting:</strong> Write the final text in your own words and check the information you used.</p>
           </div>
         `
       },
@@ -333,7 +333,7 @@ const GUIDE_DATA = {
         id: "part7",
         title: "Part 7️⃣: 4 questions to ask before, during, and after using AI",
         content: `
-          <p>Using an AI tool well isn't luck. It's a skill, and it can be learned. Before, during, and after every conversation with AI, there are 4 simple questions worth asking yourself.</p>
+          <p>These four questions help you decide when to use AI and how to check its answer.</p>
           <div class="guide-table-wrapper">
             <table class="guide-table">
               <thead><tr><th>Step</th><th>The question</th><th>Example</th></tr></thead>
@@ -341,15 +341,15 @@ const GUIDE_DATA = {
                 <tr><td><strong>1. Delegation</strong></td><td>Is this task actually right to hand to AI, or should I think it through myself first?</td><td>✓ "Explain a concept I didn't understand" · ✗ "Write my whole essay"</td></tr>
                 <tr><td><strong>2. Description</strong></td><td>Did I describe specifically enough what I need, or did I leave AI to guess?</td><td>Instead of "explain photosynthesis", try "explain photosynthesis like I'm 10, with an example from a garden"</td></tr>
                 <tr><td><strong>3. Discernment</strong></td><td>Do I know enough about the topic to tell if something in the answer is wrong?</td><td>If not, ask for sources, or check the answer against a textbook before trusting it</td></tr>
-                <tr><td><strong>4. Diligence</strong></td><td>Did I check, correct, and make my own what I got, or did I just copy it?</td><td>Reread the result in your own words before submitting it. If you can't, you haven't learned it yet (remember the rule of thumb from Part 5)</td></tr>
+                <tr><td><strong>4. Diligence</strong></td><td>Did I check, correct, and make my own what I got, or did I just copy it?</td><td>Reread the result in your own words before submitting it. If you find it difficult to explain, revisit those points (see Part 5)</td></tr>
               </tbody>
             </table>
           </div>
           <div class="guide-principle">
-            <p><strong>Why the order matters:</strong> Most bad experiences with AI don't happen because the tool is bad, but because we skip one of these 4 steps, usually the last one. "Diligence" is the step that makes the difference between actually learning something and just handing it in.</p>
+            <p><strong>Why the order matters:</strong> Pay particular attention to the final text: correct any errors and make sure you understand what you have written.</p>
           </div>
           <p style="font-size: 0.85em; color: var(--color-text-muted, #5A6270);">This framework was inspired by the free "AI Fluency" course from <a href="https://academy.claude.com" target="_blank" rel="noopener">Claude Academy</a> (Anthropic), adapted here into simple language for students.</p>
-          <p><strong>Share it!</strong> This guide is free for everyone. Save it, share it, help others learn how to use AI the right way.</p>
+          <p>You can download the guide free of charge and use it when studying.</p>
           <button id="pdfDownloadBtn" class="guide-download-btn">📄 Download the guide as PDF</button>
         `
       }

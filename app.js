@@ -1011,22 +1011,23 @@ function toolNutritionHtml(tool, entry, greekSupport, a11y) {
   const ageBase = typeof tool?.minAge === "number"
     ? `${tool.minAge}+`
     : (state.lang === "el" ? "Δεν έχει επιβεβαιωθεί" : "Not yet verified");
-  const ageValue = tool?.minAgeNote ? `${ageBase} · ${tool.minAgeNote}` : ageBase;
+  const ageNote = state.lang === "en" ? (tool?.minAgeNoteEn || tool?.minAgeNote) : tool?.minAgeNote;
+  const ageValue = ageNote ? `${ageBase} · ${ageNote}` : ageBase;
   const reviewValue = window.AITOOLSKIDS_SITE_META?.toolCatalogAuditDate ||
     (state.lang === "el" ? "Δεν έχει επιβεβαιωθεί" : "Not yet verified");
 
   const rows = state.lang === "el" ? [
     ["Ηλικία", ageValue],
     ["Ελληνικά", greekLabelsEl[greekStatus] || greekLabelsEl.unknown],
-    ["Κόστος", costEl],
-    ["Λογαριασμός", accountEl],
+    ["Κόστος", tool.nutritionFacts?.costEl || costEl],
+    ["Λογαριασμός", tool.nutritionFacts?.accountEl || accountEl],
     ["Προσβασιμότητα", a11yLabelsEl[a11yStatus] || a11yLabelsEl.unknown],
     ["Έλεγχος", reviewValue],
   ] : [
     ["Age", ageValue],
     ["Greek", greekLabelsEn[greekStatus] || greekLabelsEn.unknown],
-    ["Cost", costEn],
-    ["Account", accountEn],
+    ["Cost", tool.nutritionFacts?.costEn || costEn],
+    ["Account", tool.nutritionFacts?.accountEn || accountEn],
     ["Accessibility", a11yLabelsEn[a11yStatus] || a11yLabelsEn.unknown],
     ["Review", reviewValue],
   ];
@@ -1153,6 +1154,7 @@ function renderToolGrid(pathTools, targetElement) {
       ${howTo ? `<p class="tool-card__field-label">${t("howToLabel")}</p><p class="tool-card__field-value">${escapeHtml(howTo)}</p>` : ""}
       ${caution ? `<div class="tool-card__caution"><strong>${t("cautionLabel")}:</strong> ${escapeHtml(caution)}</div>` : ""}
       ${typeof tool.minAge === "number" ? `<p class="tool-card__age-note"><strong>${t("toolAgeLabel")}:</strong> ${tool.minAge}+</p>` : ""}
+      ${tool.freeUseLabelEl ? `<p class="tool-card__age-note"><strong>${state.lang === "el" ? "Κόστος" : "Cost"}:</strong> ${escapeHtml(state.lang === "el" ? tool.freeUseLabelEl : tool.freeUseLabelEn)}</p>` : ""}
       ${tool.greekTips && state.lang === "el" ? `<p class="tool-card__greek-tips" style="margin-top: 8px; padding: 8px 10px; background: #F0F7FF; border-radius: 8px; font-size: 0.85rem; color: #334155;">🇬🇷 ${escapeHtml(tool.greekTips)}</p>` : ""}
       ${toolNutritionHtml(tool, entry, greekSupport, a11y)}
       <div class="tool-card__actions">

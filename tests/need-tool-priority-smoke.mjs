@@ -56,8 +56,9 @@ try {
     assert.equal(genericHrefs.includes('/tools/photomath.html'), false,
       'Primary student generic list must not expose 13+ Photomath');
     const hrefs = await choose(page, 'Μαθηματικά', 'Να ελέγξω λύση');
-    assert.deepEqual(hrefs, ['/tools/ai-help.html', '/tools/gemini-education.html'],
-      'Primary Math/check should fall back to age-appropriate learning-first tools after 13+ math solvers are filtered out');
+    assert.deepEqual(hrefs, ['/tools/ai-help.html'],
+      'Primary Math/check must fall back to guided learning after 13+ solvers and adult-preparation tools are filtered out');
+    assert.ok(!genericHrefs.includes('/tools/gemini.html') && !genericHrefs.includes('/tools/gemini-education.html'), 'Primary students must not receive direct Gemini recommendations');
     await page.close();
   }
 
@@ -140,7 +141,7 @@ try {
       '/tools/google-lens.html',
       '/tools/zotero.html',
     ], 'High School History/research must prioritise source-oriented tools');
-    assert.ok(!hrefs.includes('/tools/perplexity.html')&&!hrefs.includes('/tools/chatgpt.html'),'Independent safety policy must exclude adult-preparation tools from student recommendations');
+    assert.ok(!['perplexity','chatgpt','gemini','gemini-education'].some(id=>hrefs.includes('/tools/'+id+'.html')),'Independent safety policy must exclude adult-preparation tools from student recommendations');
     await page.close();
   }
 

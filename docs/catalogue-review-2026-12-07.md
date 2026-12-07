@@ -135,3 +135,14 @@ Scoped findings, not a full external functional/privacy audit.
 - **teachable-machine**: Free browser-based learning and model export according to official documentation; current editor not manually tested. <https://dev.teachablemachine.withgoogle.com/>.
 
 Contextual access labels replace misleading missing numeric ages for ai-help, astra-ai, daskalakos-ai, class-companion, formative, gemini-education, immersive-reader, math-progress, snorkl, wayground. The university entries biorender, consensus, curia, eur-lex, hudoc, ncbi-blast, semantic-scholar, ssrn receive an editorial 18+ recommendation, not a provider age assertion. Greek evidence added for immersive-reader, reading-coach, eur-lex, whisper. Unknown Greek records remain unknown. No full audit date advanced.
+
+## Additional accessibility evidence
+
+- **eur-lex**: Official accessibility statement reports, among other issues, missing language markup on some pages. No manual test. <https://eur-lex.europa.eu/content/legal-notice/legal-notice.html?locale=en>.
+- **curia**: 10 September 2025 statement reports partial conformance, older PDFs, navigation issues and missing captions. Case-law database not separately tested. <https://curia.europa.eu/site/jcms/d2_5171/en/site-accessibility>.
+- **google-earth**: Keyboard shortcuts and iOS VoiceOver documented; not a full independent evaluation of the 3D interface. <https://developers.google.com/maps/documentation/earth/accessibility>.
+- **brisk**: Provider describes VPAT/ACR for the main service and Brisk Boost. The report itself and application were not tested. <https://help.briskteaching.com/hc/en-us/articles/53379861693332-Accessibility-in-Brisk-s-Website-and-Extensions>.
+- **immersive-reader**: Documented reading, focus and customization features. Availability varies by host app and language. <https://support.microsoft.com/en-us/education/learning-accelerators/languages-and-products-supported-by-immersive-reader>.
+- **clipchamp**: Official instructions for creating/editing video using keyboard and screen reader. No independent conformance test by the guide. <https://support.microsoft.com/en-us/accessibility/clipchamp/basic-tasks-to-create-a-video-in-clipchamp-using-a-screen-reader>.
+
+These six entries extend the current evidence table, not the historical September sample. Missing assessments remain unverified, not inaccessible.

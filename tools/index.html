@@ -104,6 +104,12 @@
 
 <script>
 const externalTools = [
+  ["Whisper (local installation)","whisper.html","access teacher create coding","Απομαγνητοφώνηση και υπότιτλοι με τοπική επεξεργασία.","Local transcription and captions.",18,"Δωρεάν τοπικά","Free locally","18+ ως σύσταση του οδηγού για εγκατάσταση και χειρισμό από ενήλικα, όχι όρος της άδειας MIT.","18+ guide recommendation for adult installation and operation, not a licence condition."],
+  ["Google Scholar","google-scholar.html","research study","Αναζήτηση επιστημονικών δημοσιεύσεων και παραπομπών. Δεν είναι γενετική AI.","Search scholarly publications and citations. Not generative AI.",15,"Δωρεάν αναζήτηση","Free search","15+ ως παιδαγωγική σύσταση για Λύκειο και ΑΕΙ. Προσωπικός λογαριασμός Google στην Ελλάδα: 15+.","15+ educational recommendation for upper secondary and university. Personal Google Account in Greece: 15+."],
+  ["Microsoft Clipchamp","clipchamp.html","create teacher access","Μοντάζ εκπαιδευτικού βίντεο και υπότιτλοι.","Edit educational videos and add captions.",18,"Δωρεάν βασικό πλάνο","Free basic plan","18+ ως συντηρητική σύσταση για χειρισμό από ενήλικα. Δεν επιβεβαιώθηκε ενιαίο ειδικό ηλικιακό όριο για όλες τις λειτουργίες.","18+ conservative guide recommendation for adult operation. A single product-specific minimum for all features has not been verified."],
+  ["Adobe Podcast","adobe-podcast.html","teacher access create","Καθαρισμός ηχογραφήσεων μαθημάτων και podcast.","Clean recordings for lessons and podcasts.",18,"Δωρεάν με όρια","Free with limits","18+ ως σύσταση για χειρισμό από ενήλικα. Οι γενικοί όροι Adobe επιτρέπουν Adobe ID από 13 ετών με συναίνεση κηδεμόνα για μη ενηλίκους.","18+ guide recommendation for adult operation. Adobe general terms permit Adobe ID from age 13 with guardian consent for minors."],
+  ["Microsoft Designer","microsoft-designer.html","teacher create","Σχεδίαση αφισών και εικονογραφημένων καρτελών.","Design posters and illustrated teaching cards.",18,"Δωρεάν με πιστώσεις","Free with credits","18+ ως σύσταση για προετοιμασία από ενήλικα. Ο πάροχος αναφέρει ηλικιακές απαιτήσεις ανά περιοχή και λειτουργία. Δεν επιβεβαιώθηκε ενιαίο όριο για όλες τις λειτουργίες στην Ελλάδα.","18+ guide recommendation for adult preparation. Provider reports regional and feature-specific age requirements. A single minimum for all features in Greece has not been verified."],
+  ["ElevenLabs","elevenlabs.html","teacher access create","Σύνθεση αφήγησης από κείμενο, μόνο από ενήλικες.","Text-to-speech narration, adults only.",18,"Δωρεάν με όρια · μη εμπορικά","Free with limits · non-commercial","18+ υποχρεωτικό όριο των όρων ElevenLabs για τον ΕΟΧ. Δεν επιτρέπεται άμεση χρήση από ανηλίκους ούτε με συναίνεση γονέα.","18+ mandatory under ElevenLabs EEA terms. No direct use by minors even with guardian consent."],
   ['Ψηφιακό Φροντιστήριο (ΥΠΑΙΘΑ)','digital-tutoring.html','study practice teacher access','Δωρεάν βιντεομαθήματα Ε΄ Δημοτικού–Β΄ Λυκείου και ζωντανή προετοιμασία Πανελλαδικών Γ΄ Λυκείου.'],
   ['Anki','anki.html','study practice','Κάρτες επανάληψης και spaced repetition.'],
   ['AutoDraw','autodraw.html','create','Γρήγορο σχέδιο και εικονογράφηση με υποβοήθηση.'],
@@ -165,7 +171,7 @@ const externalTools = [
 
 const icons={study:'📘',practice:'🎯',create:'🎨',teacher:'🧑‍🏫',access:'♿',research:'🔎',coding:'💻'};
 const externalGrid=document.getElementById('externalGrid');
-externalTools.forEach(([name,file,tags,desc])=>{
+externalTools.forEach(([name,file,tags,desc,descEn,age,costEl,costEn,ageEl,ageEn])=>{
   const first=tags.split(' ')[0];
   const a=document.createElement('a');
   a.className='tool-card';
@@ -174,6 +180,17 @@ externalTools.forEach(([name,file,tags,desc])=>{
   a.dataset.search=(name+' '+desc+' '+tags+(file==='digital-tutoring.html'?' digital tutoring digital school digitalschool δωρεάν κρατικό δημόσιο φροντιστήριο πανελλαδικές βίντεο σχολείο':'')).toLowerCase();
   if(file==='digital-tutoring.html')a.id='digital-tutoring-card';
   a.innerHTML=`<div class="tool-card__top"><span class="tool-card__icon">${icons[first]||'✨'}</span><span class="tool-card__tag">εξωτερικό</span></div><h3>${name}</h3><p>${desc}</p><span class="tool-card__go">Περισσότερα →</span>`;
+  if(costEl){
+    const badge=a.querySelector('.tool-card__tag'),description=a.querySelector('p');
+    badge.textContent=costEl;badge.dataset.el=costEl;badge.dataset.en=costEn;
+    description.dataset.el=desc;description.dataset.en=descEn;
+    const ageNote=document.createElement('p');ageNote.className='tool-card__age-note';
+    ageNote.dataset.el=age+'+ · '+(age===18?'Μόνο ενήλικες':'Σύσταση για Λύκειο και ΑΕΙ');
+    ageNote.dataset.en=age+'+ · '+(age===18?'Adults only':'Recommended for upper secondary and university');
+    ageNote.textContent=ageNote.dataset.el;
+    a.insertBefore(ageNote,a.querySelector('.tool-card__go'));
+    a.dataset.search+=' '+[descEn,costEl,costEn,ageEl,ageEn].join(' ').toLowerCase();
+  }
   if(file==='digital-tutoring.html'){
     const badge=a.querySelector('.tool-card__tag'),title=a.querySelector('h3'),description=a.querySelector('p');
     badge.textContent='δωρεάν δημόσιο';badge.setAttribute('data-el','δωρεάν δημόσιο');badge.setAttribute('data-en','free public service');

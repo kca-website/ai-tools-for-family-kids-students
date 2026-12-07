@@ -1049,6 +1049,190 @@ const TOOLS = {
     lastReviewedEn: "6 October 2026",
     isGreek: false,
   },
+  "whisper": {
+    "id": "whisper",
+    "name": "Whisper (local installation)",
+    "url": "https://github.com/openai/whisper",
+    "category": "creative",
+    "logo": null,
+    "minAge": 18,
+    "minAgeNote": "18+ ως σύσταση του οδηγού για εγκατάσταση και χειρισμό από ενήλικα, όχι όρος της άδειας MIT.",
+    "minAgeNoteEn": "18+ guide recommendation for adult installation and operation, not a licence condition.",
+    "shortDescEl": "Απομαγνητοφώνηση και υπότιτλοι με τοπική επεξεργασία.",
+    "shortDescEn": "Local transcription and captions.",
+    "isAi": true,
+    "isGreek": false,
+    "lastReviewed": "2026-12-07",
+    "lastReviewedEl": "7 Δεκεμβρίου 2026",
+    "lastReviewedEn": "7 December 2026",
+    "auditSource": "https://github.com/openai/whisper",
+    "nutritionSources": [
+      "https://github.com/openai/whisper",
+      "https://github.com/openai/whisper/blob/main/LICENSE"
+    ],
+    "nutritionFacts": {
+      "costEl": "Ανοικτός κώδικας MIT, χωρίς συνδρομή ή API για τοπική χρήση. Απαιτεί υπολογιστή, Python και FFmpeg. Τα φιλοξενούμενα API είναι χωριστές υπηρεσίες και μπορεί να χρεώνουν.",
+      "costEn": "MIT open source, no subscription or API for local use. Requires a computer, Python and FFmpeg. Hosted APIs are separate and may charge.",
+      "accountEl": "Χωρίς λογαριασμό για τοπική εκτέλεση",
+      "accountEn": "No account for local execution"
+    },
+    "freeUseLabelEl": "Δωρεάν τοπικά",
+    "freeUseLabelEn": "Free locally"
+  },
+  "google-scholar": {
+    "id": "google-scholar",
+    "name": "Google Scholar",
+    "url": "https://scholar.google.com/",
+    "category": "research",
+    "logo": null,
+    "minAge": 15,
+    "minAgeNote": "15+ ως παιδαγωγική σύσταση για Λύκειο και ΑΕΙ. Προσωπικός λογαριασμός Google στην Ελλάδα: 15+.",
+    "minAgeNoteEn": "15+ educational recommendation for upper secondary and university. Personal Google Account in Greece: 15+.",
+    "shortDescEl": "Αναζήτηση επιστημονικών δημοσιεύσεων και παραπομπών. Δεν είναι γενετική AI.",
+    "shortDescEn": "Search scholarly publications and citations. Not generative AI.",
+    "isAi": false,
+    "isGreek": false,
+    "lastReviewed": "2026-12-07",
+    "lastReviewedEl": "7 Δεκεμβρίου 2026",
+    "lastReviewedEn": "7 December 2026",
+    "auditSource": "https://scholar.google.com/intl/en-us/scholar/help.html",
+    "nutritionSources": [
+      "https://scholar.google.com/intl/en-us/scholar/help.html",
+      "https://scholar.google.com/intl/el/scholar/about.html",
+      "https://support.google.com/accounts/answer/1350409?hl=el"
+    ],
+    "nutritionFacts": {
+      "costEl": "Δωρεάν αναζήτηση χωρίς συνδρομή. Ορισμένα άρθρα απαιτούν συνδρομή ή ιδρυματική πρόσβαση. Προτίμησε νόμιμο ανοικτό πλήρες κείμενο χωρίς αγορά.",
+      "costEn": "Free search without subscription. Some articles require subscriptions or institutional access. Prefer legally open full text without purchasing access.",
+      "accountEl": "Χωρίς λογαριασμό για απλή αναζήτηση",
+      "accountEn": "No account for basic search"
+    },
+    "freeUseLabelEl": "Δωρεάν αναζήτηση",
+    "freeUseLabelEn": "Free search"
+  },
+  "clipchamp": {
+    "id": "clipchamp",
+    "name": "Microsoft Clipchamp",
+    "url": "https://clipchamp.com/el/",
+    "category": "creative",
+    "logo": null,
+    "minAge": 18,
+    "minAgeNote": "18+ ως συντηρητική σύσταση για χειρισμό από ενήλικα. Δεν επιβεβαιώθηκε ενιαίο ειδικό ηλικιακό όριο για όλες τις λειτουργίες.",
+    "minAgeNoteEn": "18+ conservative guide recommendation for adult operation. A single product-specific minimum for all features has not been verified.",
+    "shortDescEl": "Μοντάζ εκπαιδευτικού βίντεο και υπότιτλοι.",
+    "shortDescEn": "Edit educational videos and add captions.",
+    "isAi": true,
+    "isGreek": false,
+    "lastReviewed": "2026-12-07",
+    "lastReviewedEl": "7 Δεκεμβρίου 2026",
+    "lastReviewedEn": "7 December 2026",
+    "auditSource": "https://clipchamp.com/el/pricing/",
+    "nutritionSources": [
+      "https://clipchamp.com/el/pricing/",
+      "https://support.microsoft.com/en-us/clipchamp/how-to-create-and-access-a-clipchamp-account",
+      "https://support.microsoft.com/en-us/accounts-billing/manage/list-of-countries-or-regions-that-have-statutory-age-limits-for-children"
+    ],
+    "nutritionFacts": {
+      "costEl": "Δωρεάν βασική έκδοση, εξαγωγή έως 1080p χωρίς υδατογράφημα με δωρεάν στοιχεία. Premium στοιχεία και 4K είναι επί πληρωμή.",
+      "costEn": "Free basic plan, export up to 1080p without watermark using free assets. Premium assets and 4K are paid.",
+      "accountEl": "Απαιτεί λογαριασμό Microsoft",
+      "accountEn": "Microsoft account required"
+    },
+    "freeUseLabelEl": "Δωρεάν βασικό πλάνο",
+    "freeUseLabelEn": "Free basic plan"
+  },
+  "adobe-podcast": {
+    "id": "adobe-podcast",
+    "name": "Adobe Podcast",
+    "url": "https://podcast.adobe.com/",
+    "category": "creative",
+    "logo": null,
+    "minAge": 18,
+    "minAgeNote": "18+ ως σύσταση για χειρισμό από ενήλικα. Οι γενικοί όροι Adobe επιτρέπουν Adobe ID από 13 ετών με συναίνεση κηδεμόνα για μη ενηλίκους.",
+    "minAgeNoteEn": "18+ guide recommendation for adult operation. Adobe general terms permit Adobe ID from age 13 with guardian consent for minors.",
+    "shortDescEl": "Καθαρισμός ηχογραφήσεων μαθημάτων και podcast.",
+    "shortDescEn": "Clean recordings for lessons and podcasts.",
+    "isAi": true,
+    "isGreek": false,
+    "lastReviewed": "2026-12-07",
+    "lastReviewedEl": "7 Δεκεμβρίου 2026",
+    "lastReviewedEn": "7 December 2026",
+    "auditSource": "https://podcast.adobe.com/en/plans",
+    "nutritionSources": [
+      "https://podcast.adobe.com/en/plans",
+      "https://helpx.adobe.com/gr_en/firefly/web/work-with-audio-and-video/work-with-audio/frequently-asked-questions-about-enhance-speech.html",
+      "https://www.adobe.com/gr_el/legal/terms.html"
+    ],
+    "nutritionFacts": {
+      "costEl": "Δωρεάν Enhance Speech για ήχο: έως 30 λεπτά ανά αρχείο και 1 ώρα ανά ημέρα σύμφωνα με την επίσημη τεκμηρίωση. Μεγαλύτερα όρια και πρόσθετες λειτουργίες Premium είναι επί πληρωμή.",
+      "costEn": "Free Enhance Speech for audio: up to 30 minutes per file and 1 hour per day according to official documentation. Higher limits and Premium features are paid.",
+      "accountEl": "Λογαριασμός Adobe",
+      "accountEn": "Adobe account"
+    },
+    "freeUseLabelEl": "Δωρεάν με όρια",
+    "freeUseLabelEn": "Free with limits"
+  },
+  "microsoft-designer": {
+    "id": "microsoft-designer",
+    "name": "Microsoft Designer",
+    "url": "https://designer.microsoft.com/",
+    "category": "creative",
+    "logo": null,
+    "minAge": 18,
+    "minAgeNote": "18+ ως σύσταση για προετοιμασία από ενήλικα. Ο πάροχος αναφέρει ηλικιακές απαιτήσεις ανά περιοχή και λειτουργία. Δεν επιβεβαιώθηκε ενιαίο όριο για όλες τις λειτουργίες στην Ελλάδα.",
+    "minAgeNoteEn": "18+ guide recommendation for adult preparation. Provider reports regional and feature-specific age requirements. A single minimum for all features in Greece has not been verified.",
+    "shortDescEl": "Σχεδίαση αφισών και εικονογραφημένων καρτελών.",
+    "shortDescEn": "Design posters and illustrated teaching cards.",
+    "isAi": true,
+    "isGreek": false,
+    "lastReviewed": "2026-12-07",
+    "lastReviewedEl": "7 Δεκεμβρίου 2026",
+    "lastReviewedEn": "7 December 2026",
+    "auditSource": "https://www.microsoft.com/en-us/microsoft-365/microsoft-designer",
+    "nutritionSources": [
+      "https://www.microsoft.com/en-us/microsoft-365/microsoft-designer",
+      "https://support.microsoft.com/en-us/designer/frequently-asked-questions-about-microsoft-designer"
+    ],
+    "nutritionFacts": {
+      "costEl": "Δωρεάν χρήση με μηνιαίες πιστώσεις AI. Περισσότερες πιστώσεις με επί πληρωμή συνδρομή. Περίμενε την ανανέωση των δωρεάν πιστώσεων αντί να αγοράσεις επιπλέον.",
+      "costEn": "Free use with monthly AI credits. More credits via paid subscription. Wait for the free credit reset rather than buying more.",
+      "accountEl": "Λογαριασμός Microsoft",
+      "accountEn": "Microsoft account"
+    },
+    "freeUseLabelEl": "Δωρεάν με πιστώσεις",
+    "freeUseLabelEn": "Free with credits"
+  },
+  "elevenlabs": {
+    "id": "elevenlabs",
+    "name": "ElevenLabs",
+    "url": "https://elevenlabs.io/",
+    "category": "creative",
+    "logo": null,
+    "minAge": 18,
+    "minAgeNote": "18+ υποχρεωτικό όριο των όρων ElevenLabs για τον ΕΟΧ. Δεν επιτρέπεται άμεση χρήση από ανηλίκους ούτε με συναίνεση γονέα.",
+    "minAgeNoteEn": "18+ mandatory under ElevenLabs EEA terms. No direct use by minors even with guardian consent.",
+    "shortDescEl": "Σύνθεση αφήγησης από κείμενο, μόνο από ενήλικες.",
+    "shortDescEn": "Text-to-speech narration, adults only.",
+    "isAi": true,
+    "isGreek": false,
+    "lastReviewed": "2026-12-07",
+    "lastReviewedEl": "7 Δεκεμβρίου 2026",
+    "lastReviewedEn": "7 December 2026",
+    "auditSource": "https://elevenlabs.io/pricing",
+    "nutritionSources": [
+      "https://elevenlabs.io/pricing",
+      "https://elevenlabs.io/terms-of-use-eu",
+      "https://elevenlabs.io/docs/overview/administration/billing"
+    ],
+    "nutritionFacts": {
+      "costEl": "Δωρεάν πλάνο 10.000 πιστώσεων τον μήνα, με μεταβλητή διάρκεια ανά μοντέλο. Μόνο μη εμπορική χρήση με αναφορά στο ElevenLabs. Εμπορική άδεια και περισσότερες πιστώσεις απαιτούν πληρωμή.",
+      "costEn": "Free plan: 10,000 credits per month, duration depends on model. Non-commercial use only, with attribution to ElevenLabs. Commercial licensing and more credits require payment.",
+      "accountEl": "Λογαριασμός 18+",
+      "accountEn": "18+ account required"
+    },
+    "freeUseLabelEl": "Δωρεάν με όρια · μη εμπορικά",
+    "freeUseLabelEn": "Free with limits · non-commercial"
+  },
 };
 
 /**
@@ -1216,6 +1400,51 @@ const PATHS = {
           howToEn: "Start from the textbook topic, then use the platform for images, objects and places that make it concrete.",
           cautionEl: "Δεν είναι ευθυγραμμισμένο από μόνο του με την ελληνική διδακτέα ύλη.",
           cautionEn: "It is not automatically aligned to the Greek syllabus.",
+        },
+        {
+          "toolId": "whisper",
+          "useCaseEl": "Απομαγνητοφώνηση και υπότιτλοι με τοπική επεξεργασία.",
+          "useCaseEn": "Local transcription and captions.",
+          "howToEl": "Εγκατέστησε την επίσημη έκδοση, μετέγραψε μια σύντομη δική σου αφήγηση και έλεγξε λέξεις και χρονισμούς.",
+          "howToEn": "Install the official version, transcribe your own short narration and check words and timing.",
+          "cautionEl": "18+ ως σύσταση του οδηγού για εγκατάσταση και χειρισμό από ενήλικα, όχι όρος της άδειας MIT. Μη χρησιμοποιείς ηχογραφήσεις μαθητών χωρίς την απαιτούμενη άδεια. Η απομαγνητοφώνηση ελληνικών μπορεί να έχει λάθη. Δεν περιλαμβάνεται εγκατάσταση στο aitools4kids.gr.",
+          "cautionEn": "18+ guide recommendation for adult installation and operation, not a licence condition. Do not use student recordings without required permission. Greek transcription may contain errors. Not installed within aitools4kids.gr."
+        },
+        {
+          "toolId": "clipchamp",
+          "useCaseEl": "Μοντάζ εκπαιδευτικού βίντεο και υπότιτλοι.",
+          "useCaseEn": "Edit educational videos and add captions.",
+          "howToEl": "Χρησιμοποίησε δικό σου ή αδειοδοτημένο βίντεο, έλεγξε τους υπότιτλους και κάνε δωρεάν εξαγωγή 1080p.",
+          "howToEn": "Use your own or licensed footage, check captions and export free at 1080p.",
+          "cautionEl": "18+ ως συντηρητική σύσταση για χειρισμό από ενήλικα. Δεν επιβεβαιώθηκε ενιαίο ειδικό ηλικιακό όριο για όλες τις λειτουργίες. Απόφυγε premium στοιχεία, δοκιμές συνδρομής και ανέβασμα αναγνωρίσιμων μαθητών. Ο ενήλικας χειρίζεται τον λογαριασμό.",
+          "cautionEn": "18+ conservative guide recommendation for adult operation. A single product-specific minimum for all features has not been verified. Avoid premium assets, subscription trials and uploading identifiable students. An adult operates the account."
+        },
+        {
+          "toolId": "adobe-podcast",
+          "useCaseEl": "Καθαρισμός ηχογραφήσεων μαθημάτων και podcast.",
+          "useCaseEn": "Clean recordings for lessons and podcasts.",
+          "howToEl": "Χρησιμοποίησε δική σου σύντομη αφήγηση στο Enhance Speech και σύγκρινε το αποτέλεσμα με το πρωτότυπο.",
+          "howToEn": "Use your own short narration in Enhance Speech and compare with the original.",
+          "cautionEl": "18+ ως σύσταση για χειρισμό από ενήλικα. Οι γενικοί όροι Adobe επιτρέπουν Adobe ID από 13 ετών με συναίνεση κηδεμόνα για μη ενηλίκους. Ο ήχος αποστέλλεται σε εξωτερική υπηρεσία. Μην ανεβάζεις φωνές μαθητών ή ευαίσθητα δεδομένα. Απόφυγε Premium.",
+          "cautionEn": "18+ guide recommendation for adult operation. Adobe general terms permit Adobe ID from age 13 with guardian consent for minors. Audio is sent to an external service. Do not upload student voices or sensitive data. Avoid Premium."
+        },
+        {
+          "toolId": "microsoft-designer",
+          "useCaseEl": "Σχεδίαση αφισών και εικονογραφημένων καρτελών.",
+          "useCaseEn": "Design posters and illustrated teaching cards.",
+          "howToEl": "Δημιούργησε μια αφίσα με δωρεάν πιστώσεις, έλεγξε τις εικόνες και πρόσθεσε χωριστά το ελληνικό κείμενο.",
+          "howToEn": "Create a poster with free credits, verify images and add Greek text separately.",
+          "cautionEl": "18+ ως σύσταση για προετοιμασία από ενήλικα. Ο πάροχος αναφέρει ηλικιακές απαιτήσεις ανά περιοχή και λειτουργία. Δεν επιβεβαιώθηκε ενιαίο όριο για όλες τις λειτουργίες στην Ελλάδα. Μην ανεβάζεις φωτογραφίες μαθητών ή προσωπικά στοιχεία. Έλεγξε τους όρους χρήσης του υλικού πριν τη δημοσίευση.",
+          "cautionEn": "18+ guide recommendation for adult preparation. Provider reports regional and feature-specific age requirements. A single minimum for all features in Greece has not been verified. Do not upload student photos or personal data. Check asset terms before publishing."
+        },
+        {
+          "toolId": "elevenlabs",
+          "useCaseEl": "Σύνθεση αφήγησης από κείμενο, μόνο από ενήλικες.",
+          "useCaseEn": "Text-to-speech narration, adults only.",
+          "howToEl": "Χρησιμοποίησε έτοιμη συνθετική φωνή, δικό σου μη ευαίσθητο κείμενο και δωρεάν πιστώσεις. Έλεγξε την προφορά και πρόσθεσε την απαιτούμενη αναφορά.",
+          "howToEn": "Use a built-in synthetic voice, your own non-sensitive text and free credits. Check pronunciation and include required attribution.",
+          "cautionEl": "18+ υποχρεωτικό όριο των όρων ElevenLabs για τον ΕΟΧ. Δεν επιτρέπεται άμεση χρήση από ανηλίκους ούτε με συναίνεση γονέα. Μην κλωνοποιείς φωνές μαθητών ή άλλων προσώπων. Μην χρησιμοποιείς το δωρεάν αποτέλεσμα εμπορικά.",
+          "cautionEn": "18+ mandatory under ElevenLabs EEA terms. No direct use by minors even with guardian consent. Do not clone student or other people's voices. Do not use free output commercially."
         },
       ],
     },
@@ -1540,6 +1769,51 @@ const PATHS = {
           howToEn: "Start from the textbook topic, then use the platform for images, objects and places that make it concrete.",
           cautionEl: "Δεν είναι ευθυγραμμισμένο από μόνο του με την ελληνική διδακτέα ύλη.",
           cautionEn: "It is not automatically aligned to the Greek syllabus.",
+        },
+        {
+          "toolId": "whisper",
+          "useCaseEl": "Απομαγνητοφώνηση και υπότιτλοι με τοπική επεξεργασία.",
+          "useCaseEn": "Local transcription and captions.",
+          "howToEl": "Εγκατέστησε την επίσημη έκδοση, μετέγραψε μια σύντομη δική σου αφήγηση και έλεγξε λέξεις και χρονισμούς.",
+          "howToEn": "Install the official version, transcribe your own short narration and check words and timing.",
+          "cautionEl": "18+ ως σύσταση του οδηγού για εγκατάσταση και χειρισμό από ενήλικα, όχι όρος της άδειας MIT. Μη χρησιμοποιείς ηχογραφήσεις μαθητών χωρίς την απαιτούμενη άδεια. Η απομαγνητοφώνηση ελληνικών μπορεί να έχει λάθη. Δεν περιλαμβάνεται εγκατάσταση στο aitools4kids.gr.",
+          "cautionEn": "18+ guide recommendation for adult installation and operation, not a licence condition. Do not use student recordings without required permission. Greek transcription may contain errors. Not installed within aitools4kids.gr."
+        },
+        {
+          "toolId": "clipchamp",
+          "useCaseEl": "Μοντάζ εκπαιδευτικού βίντεο και υπότιτλοι.",
+          "useCaseEn": "Edit educational videos and add captions.",
+          "howToEl": "Χρησιμοποίησε δικό σου ή αδειοδοτημένο βίντεο, έλεγξε τους υπότιτλους και κάνε δωρεάν εξαγωγή 1080p.",
+          "howToEn": "Use your own or licensed footage, check captions and export free at 1080p.",
+          "cautionEl": "18+ ως συντηρητική σύσταση για χειρισμό από ενήλικα. Δεν επιβεβαιώθηκε ενιαίο ειδικό ηλικιακό όριο για όλες τις λειτουργίες. Απόφυγε premium στοιχεία, δοκιμές συνδρομής και ανέβασμα αναγνωρίσιμων μαθητών. Ο ενήλικας χειρίζεται τον λογαριασμό.",
+          "cautionEn": "18+ conservative guide recommendation for adult operation. A single product-specific minimum for all features has not been verified. Avoid premium assets, subscription trials and uploading identifiable students. An adult operates the account."
+        },
+        {
+          "toolId": "adobe-podcast",
+          "useCaseEl": "Καθαρισμός ηχογραφήσεων μαθημάτων και podcast.",
+          "useCaseEn": "Clean recordings for lessons and podcasts.",
+          "howToEl": "Χρησιμοποίησε δική σου σύντομη αφήγηση στο Enhance Speech και σύγκρινε το αποτέλεσμα με το πρωτότυπο.",
+          "howToEn": "Use your own short narration in Enhance Speech and compare with the original.",
+          "cautionEl": "18+ ως σύσταση για χειρισμό από ενήλικα. Οι γενικοί όροι Adobe επιτρέπουν Adobe ID από 13 ετών με συναίνεση κηδεμόνα για μη ενηλίκους. Ο ήχος αποστέλλεται σε εξωτερική υπηρεσία. Μην ανεβάζεις φωνές μαθητών ή ευαίσθητα δεδομένα. Απόφυγε Premium.",
+          "cautionEn": "18+ guide recommendation for adult operation. Adobe general terms permit Adobe ID from age 13 with guardian consent for minors. Audio is sent to an external service. Do not upload student voices or sensitive data. Avoid Premium."
+        },
+        {
+          "toolId": "microsoft-designer",
+          "useCaseEl": "Σχεδίαση αφισών και εικονογραφημένων καρτελών.",
+          "useCaseEn": "Design posters and illustrated teaching cards.",
+          "howToEl": "Δημιούργησε μια αφίσα με δωρεάν πιστώσεις, έλεγξε τις εικόνες και πρόσθεσε χωριστά το ελληνικό κείμενο.",
+          "howToEn": "Create a poster with free credits, verify images and add Greek text separately.",
+          "cautionEl": "18+ ως σύσταση για προετοιμασία από ενήλικα. Ο πάροχος αναφέρει ηλικιακές απαιτήσεις ανά περιοχή και λειτουργία. Δεν επιβεβαιώθηκε ενιαίο όριο για όλες τις λειτουργίες στην Ελλάδα. Μην ανεβάζεις φωτογραφίες μαθητών ή προσωπικά στοιχεία. Έλεγξε τους όρους χρήσης του υλικού πριν τη δημοσίευση.",
+          "cautionEn": "18+ guide recommendation for adult preparation. Provider reports regional and feature-specific age requirements. A single minimum for all features in Greece has not been verified. Do not upload student photos or personal data. Check asset terms before publishing."
+        },
+        {
+          "toolId": "elevenlabs",
+          "useCaseEl": "Σύνθεση αφήγησης από κείμενο, μόνο από ενήλικες.",
+          "useCaseEn": "Text-to-speech narration, adults only.",
+          "howToEl": "Χρησιμοποίησε έτοιμη συνθετική φωνή, δικό σου μη ευαίσθητο κείμενο και δωρεάν πιστώσεις. Έλεγξε την προφορά και πρόσθεσε την απαιτούμενη αναφορά.",
+          "howToEn": "Use a built-in synthetic voice, your own non-sensitive text and free credits. Check pronunciation and include required attribution.",
+          "cautionEl": "18+ υποχρεωτικό όριο των όρων ElevenLabs για τον ΕΟΧ. Δεν επιτρέπεται άμεση χρήση από ανηλίκους ούτε με συναίνεση γονέα. Μην κλωνοποιείς φωνές μαθητών ή άλλων προσώπων. Μην χρησιμοποιείς το δωρεάν αποτέλεσμα εμπορικά.",
+          "cautionEn": "18+ mandatory under ElevenLabs EEA terms. No direct use by minors even with guardian consent. Do not clone student or other people's voices. Do not use free output commercially."
         },
       ],
     },
@@ -2064,6 +2338,60 @@ const PATHS = {
           cautionEl: "Δεν είναι ευθυγραμμισμένο από μόνο του με την ελληνική διδακτέα ύλη.",
           cautionEn: "It is not automatically aligned to the Greek syllabus.",
         },
+        {
+          "toolId": "whisper",
+          "useCaseEl": "Απομαγνητοφώνηση και υπότιτλοι με τοπική επεξεργασία.",
+          "useCaseEn": "Local transcription and captions.",
+          "howToEl": "Εγκατέστησε την επίσημη έκδοση, μετέγραψε μια σύντομη δική σου αφήγηση και έλεγξε λέξεις και χρονισμούς.",
+          "howToEn": "Install the official version, transcribe your own short narration and check words and timing.",
+          "cautionEl": "18+ ως σύσταση του οδηγού για εγκατάσταση και χειρισμό από ενήλικα, όχι όρος της άδειας MIT. Μη χρησιμοποιείς ηχογραφήσεις μαθητών χωρίς την απαιτούμενη άδεια. Η απομαγνητοφώνηση ελληνικών μπορεί να έχει λάθη. Δεν περιλαμβάνεται εγκατάσταση στο aitools4kids.gr.",
+          "cautionEn": "18+ guide recommendation for adult installation and operation, not a licence condition. Do not use student recordings without required permission. Greek transcription may contain errors. Not installed within aitools4kids.gr."
+        },
+        {
+          "toolId": "google-scholar",
+          "useCaseEl": "Αναζήτηση επιστημονικών δημοσιεύσεων και παραπομπών. Δεν είναι γενετική AI.",
+          "useCaseEn": "Search scholarly publications and citations. Not generative AI.",
+          "howToEl": "Αναζήτησε λέξεις-κλειδιά, άνοιξε νόμιμα διαθέσιμο πλήρες κείμενο και έλεγξε συγγραφέα, έτος και περιοδικό.",
+          "howToEn": "Search keywords, open legally available full text and check author, year and journal.",
+          "cautionEl": "15+ ως παιδαγωγική σύσταση για Λύκειο και ΑΕΙ. Προσωπικός λογαριασμός Google στην Ελλάδα: 15+. Η εμφάνιση στα αποτελέσματα δεν πιστοποιεί την ποιότητα μιας μελέτης. Μην πληρώνεις για άρθρα· ζήτησε ανοικτή έκδοση ή βοήθεια από βιβλιοθήκη.",
+          "cautionEn": "15+ educational recommendation for upper secondary and university. Personal Google Account in Greece: 15+. Search results do not certify study quality. Do not buy articles; look for an open version or ask a library."
+        },
+        {
+          "toolId": "clipchamp",
+          "useCaseEl": "Μοντάζ εκπαιδευτικού βίντεο και υπότιτλοι.",
+          "useCaseEn": "Edit educational videos and add captions.",
+          "howToEl": "Χρησιμοποίησε δικό σου ή αδειοδοτημένο βίντεο, έλεγξε τους υπότιτλους και κάνε δωρεάν εξαγωγή 1080p.",
+          "howToEn": "Use your own or licensed footage, check captions and export free at 1080p.",
+          "cautionEl": "18+ ως συντηρητική σύσταση για χειρισμό από ενήλικα. Δεν επιβεβαιώθηκε ενιαίο ειδικό ηλικιακό όριο για όλες τις λειτουργίες. Απόφυγε premium στοιχεία, δοκιμές συνδρομής και ανέβασμα αναγνωρίσιμων μαθητών. Ο ενήλικας χειρίζεται τον λογαριασμό.",
+          "cautionEn": "18+ conservative guide recommendation for adult operation. A single product-specific minimum for all features has not been verified. Avoid premium assets, subscription trials and uploading identifiable students. An adult operates the account."
+        },
+        {
+          "toolId": "adobe-podcast",
+          "useCaseEl": "Καθαρισμός ηχογραφήσεων μαθημάτων και podcast.",
+          "useCaseEn": "Clean recordings for lessons and podcasts.",
+          "howToEl": "Χρησιμοποίησε δική σου σύντομη αφήγηση στο Enhance Speech και σύγκρινε το αποτέλεσμα με το πρωτότυπο.",
+          "howToEn": "Use your own short narration in Enhance Speech and compare with the original.",
+          "cautionEl": "18+ ως σύσταση για χειρισμό από ενήλικα. Οι γενικοί όροι Adobe επιτρέπουν Adobe ID από 13 ετών με συναίνεση κηδεμόνα για μη ενηλίκους. Ο ήχος αποστέλλεται σε εξωτερική υπηρεσία. Μην ανεβάζεις φωνές μαθητών ή ευαίσθητα δεδομένα. Απόφυγε Premium.",
+          "cautionEn": "18+ guide recommendation for adult operation. Adobe general terms permit Adobe ID from age 13 with guardian consent for minors. Audio is sent to an external service. Do not upload student voices or sensitive data. Avoid Premium."
+        },
+        {
+          "toolId": "microsoft-designer",
+          "useCaseEl": "Σχεδίαση αφισών και εικονογραφημένων καρτελών.",
+          "useCaseEn": "Design posters and illustrated teaching cards.",
+          "howToEl": "Δημιούργησε μια αφίσα με δωρεάν πιστώσεις, έλεγξε τις εικόνες και πρόσθεσε χωριστά το ελληνικό κείμενο.",
+          "howToEn": "Create a poster with free credits, verify images and add Greek text separately.",
+          "cautionEl": "18+ ως σύσταση για προετοιμασία από ενήλικα. Ο πάροχος αναφέρει ηλικιακές απαιτήσεις ανά περιοχή και λειτουργία. Δεν επιβεβαιώθηκε ενιαίο όριο για όλες τις λειτουργίες στην Ελλάδα. Μην ανεβάζεις φωτογραφίες μαθητών ή προσωπικά στοιχεία. Έλεγξε τους όρους χρήσης του υλικού πριν τη δημοσίευση.",
+          "cautionEn": "18+ guide recommendation for adult preparation. Provider reports regional and feature-specific age requirements. A single minimum for all features in Greece has not been verified. Do not upload student photos or personal data. Check asset terms before publishing."
+        },
+        {
+          "toolId": "elevenlabs",
+          "useCaseEl": "Σύνθεση αφήγησης από κείμενο, μόνο από ενήλικες.",
+          "useCaseEn": "Text-to-speech narration, adults only.",
+          "howToEl": "Χρησιμοποίησε έτοιμη συνθετική φωνή, δικό σου μη ευαίσθητο κείμενο και δωρεάν πιστώσεις. Έλεγξε την προφορά και πρόσθεσε την απαιτούμενη αναφορά.",
+          "howToEn": "Use a built-in synthetic voice, your own non-sensitive text and free credits. Check pronunciation and include required attribution.",
+          "cautionEl": "18+ υποχρεωτικό όριο των όρων ElevenLabs για τον ΕΟΧ. Δεν επιτρέπεται άμεση χρήση από ανηλίκους ούτε με συναίνεση γονέα. Μην κλωνοποιείς φωνές μαθητών ή άλλων προσώπων. Μην χρησιμοποιείς το δωρεάν αποτέλεσμα εμπορικά.",
+          "cautionEn": "18+ mandatory under ElevenLabs EEA terms. No direct use by minors even with guardian consent. Do not clone student or other people's voices. Do not use free output commercially."
+        },
       ],
     },
     student: {
@@ -2350,6 +2678,15 @@ const PATHS = {
           howToEn: "Search the topic you are studying, choose one image/object/virtual visit, then explain what you learned in your own words.",
           cautionEl: "Μην θεωρείς κάθε σελίδα μέρος της εξεταστέας ύλης· το σχολικό βιβλίο είναι η βάση.",
           cautionEn: "Do not assume every page is part of your syllabus; the textbook remains the base.",
+        },
+        {
+          "toolId": "google-scholar",
+          "useCaseEl": "Αναζήτηση επιστημονικών δημοσιεύσεων και παραπομπών. Δεν είναι γενετική AI.",
+          "useCaseEn": "Search scholarly publications and citations. Not generative AI.",
+          "howToEl": "Αναζήτησε λέξεις-κλειδιά, άνοιξε νόμιμα διαθέσιμο πλήρες κείμενο και έλεγξε συγγραφέα, έτος και περιοδικό.",
+          "howToEn": "Search keywords, open legally available full text and check author, year and journal.",
+          "cautionEl": "15+ ως παιδαγωγική σύσταση για Λύκειο και ΑΕΙ. Προσωπικός λογαριασμός Google στην Ελλάδα: 15+. Η εμφάνιση στα αποτελέσματα δεν πιστοποιεί την ποιότητα μιας μελέτης. Μην πληρώνεις για άρθρα· ζήτησε ανοικτή έκδοση ή βοήθεια από βιβλιοθήκη.",
+          "cautionEn": "15+ educational recommendation for upper secondary and university. Personal Google Account in Greece: 15+. Search results do not certify study quality. Do not buy articles; look for an open version or ask a library."
         },
       ],
     },

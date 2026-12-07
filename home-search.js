@@ -63,8 +63,8 @@
     return Object.entries(TOOLS).map(([id,t])=>make({
       type:"tool",priority:22,
       titleEl:t.name||id,titleEn:t.name||id,
-      detailEl:t.shortDescEl||t.shortDescEn||"AI εργαλείο",
-      detailEn:t.shortDescEn||t.shortDescEl||"AI tool",
+      detailEl:[t.shortDescEl||t.shortDescEn||"AI εργαλείο",t.freeUseLabelEl ? `${t.minAge}+ · ${t.freeUseLabelEl}` : ""].filter(Boolean).join(" · "),
+      detailEn:[t.shortDescEn||t.shortDescEl||"AI tool",t.freeUseLabelEn ? `${t.minAge}+ · ${t.freeUseLabelEn}` : ""].filter(Boolean).join(" · "),
       href:"/tools/"+encodeURIComponent(id)+".html",
       keywords:[id,t.category,t.greekTips,t.isGreek?"ελληνικό Greek":""]
     }));

@@ -187,7 +187,7 @@
       notGuideTitle: "Τι ΔΕΝ είναι αυτός ο οδηγός",
       notGuideItem1: "Δεν αντικαθιστά τον δάσκαλο ή τον γονιό.",
       notGuideItem2: "Δεν είναι τρόπος να αντιγράψεις μια εργασία έτοιμη.",
-      footerLastChecked: window.AITOOLSKIDS_SITE_META?.toolCatalogAuditLabelEl || "Τελευταίος πλήρης έλεγχος καταλόγου εργαλείων: 28 Σεπτεμβρίου 2026",
+      footerLastChecked: window.AITOOLSKIDS_SITE_META?.toolCatalogAuditLabelEl || "Τελευταία επικαιροποίηση καταλόγου: 7 Δεκεμβρίου 2026 · Τελευταίος πλήρης έλεγχος καταλόγου εργαλείων: 28 Σεπτεμβρίου 2026",
       footerPrivacyLink: "Πολιτική Απορρήτου",
       footerAccessibilityLink: "Προσβασιμότητα εργαλείων",
       footerNavLabel: "Χρήσιμοι σύνδεσμοι",
@@ -400,7 +400,7 @@
       notGuideTitle: "What this guide is NOT",
       notGuideItem1: "It doesn't replace a teacher or a parent.",
       notGuideItem2: "It's not a way to get a finished assignment to copy.",
-      footerLastChecked: window.AITOOLSKIDS_SITE_META?.toolCatalogAuditLabelEn || "Last full tool-catalog review: 5 September 2026",
+      footerLastChecked: window.AITOOLSKIDS_SITE_META?.toolCatalogAuditLabelEn || "Catalogue last updated: 7 December 2026 · Last full tool-catalog review: 28 September 2026",
       footerPrivacyLink: "Privacy Policy",
       footerAccessibilityLink: "Tool accessibility",
       footerNavLabel: "Useful links",
@@ -1013,7 +1013,7 @@ function toolNutritionHtml(tool, entry, greekSupport, a11y) {
     : (state.lang === "el" ? "Δεν έχει επιβεβαιωθεί" : "Not yet verified");
   const ageNote = state.lang === "en" ? (tool?.minAgeNoteEn || tool?.minAgeNote) : tool?.minAgeNote;
   const ageValue = ageNote ? `${ageBase} · ${ageNote}` : ageBase;
-  const reviewValue = window.AITOOLSKIDS_SITE_META?.toolCatalogAuditDate ||
+  const reviewValue = (state.lang === "el" ? tool.lastReviewedEl : tool.lastReviewedEn) || tool.lastReviewed ||
     (state.lang === "el" ? "Δεν έχει επιβεβαιωθεί" : "Not yet verified");
 
   const rows = state.lang === "el" ? [

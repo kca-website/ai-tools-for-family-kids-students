@@ -22,4 +22,10 @@ for (const [name, text] of [['gel', gel], ['pwa', pwa]]) {
 assert.doesNotMatch(audit, /Object\.keys\(TOOLS\)\.forEach\(\(id\) => patch\(id, \{\}\)\)/);
 assert.match(report, /lastReviewed:"2026-09-09"/);
 assert.doesNotMatch(postfix, /Tool information last checked: 5 September 2026|Τελευταίος έλεγχος στοιχείων εργαλείων: 5 Σεπτεμβρίου 2026/);
+assert.match(meta, /toolCatalogUpdatedDate:\s*"2026-12-07"/);
+assert.match(meta, /Τελευταία επικαιροποίηση καταλόγου: 7 Δεκεμβρίου 2026/);
+assert.match(meta, /Catalogue last updated: 7 December 2026/);
+assert.match(index, /Τελευταία επικαιροποίηση καταλόγου: 7 Δεκεμβρίου 2026/);
+assert.match(app, /const reviewValue = \(state.lang === "el" \? tool.lastReviewedEl : tool.lastReviewedEn\) \|\| tool.lastReviewed/);
+assert.doesNotMatch(app, /const reviewValue = window.AITOOLSKIDS_SITE_META/);
 console.log('Date architecture smoke passed.');

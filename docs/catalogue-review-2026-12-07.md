@@ -151,3 +151,49 @@ These six entries extend the current evidence table, not the historical Septembe
 
 - **astra-ai**: Privacy policy permits under-15 use only with parent/guardian consent. The guide recommends supervision of minors; consent verification was not tested. Free account with daily limit displayed in account. Paid subscriptions auto-renew; do not purchase a subscription. Policy describes providers/subprocessors and Google Analytics 4 / PostHog. It states EU processing with possible storage of anonymized analytics outside the EU. Do not upload identifiable pupil data. <https://app.astra-ai.co/terms-conditions> <https://app.astra-ai.co/privacy-policy>.
 - **daskalakos-ai**: Published terms state no numeric minimum; accounts may be created by parents/teachers or pupils with parental supervision or consent. Actual consent flow not tested. Terms state 10 free questions per new account; subscription for full use. Provider advertises free access for some educators; actual current role-specific limits not tested. Policy describes indefinite retention until a deletion request, OpenAI text/voice processing and possible use of anonymous aggregated data for model improvement/training. Do not enter identifiable pupil data. <https://daskalakos.ai/terms> <https://daskalakos.ai/privacy> <https://daskalakos.ai/schools>.
+
+## Follow-up — Greek, privacy and accessibility evidence
+
+### Greek
+- **scratch**: Greek editor and block translations in official source code; not every screen tested. <https://github.com/scratchfoundation/scratch-l10n/blob/master/editor/blocks/el.json> <https://github.com/scratchfoundation/scratch-l10n/blob/master/editor/interface/el.json>.
+- **stellarium**: Greek application translation file; some strings may remain untranslated. <https://github.com/Stellarium/stellarium/blob/master/po/stellarium/el.po>.
+- **openboard**: Greek interface translation in official source code; installation not tested. <https://github.com/OpenBoard-org/OpenBoard/blob/master/resources/i18n/OpenBoard_el.ts>.
+- **tux-paint**: Greek is included among the program's partial translations. <https://tuxpaint.org/features/?lang=en_US>.
+- **clipchamp**: Official interface language list includes Greek (Greece); caption support varies. <https://support.microsoft.com/en-us/clipchamp/how-to-change-the-language-in-clipchamp>.
+- **elevenlabs**: Greek speech synthesis and recognition documented for supported models, not full Greek UI. <https://elevenlabs.io/docs/overview/capabilities/text-to-speech> <https://elevenlabs.io/docs/overview/capabilities/speech-to-text/>.
+- **wayground**: Modern Greek is listed for AI-generated output; full Greek UI is not established. <https://help.wayground.com/support/solutions/articles/158000411404-supported-languages-for-ai-generated-output-on-wayground>.
+- **microsoft-designer**: Publisher's iOS listing includes Greek; not all AI generation features or web UI verified. <https://apps.apple.com/gr/app/microsoft-designer/id6448308247>.
+- **adobe-podcast**: Enhance Speech is language-agnostic; Greek is absent from the published Studio interface and transcription lists. <https://helpx.adobe.com/gr_en/podcast/technical-requirements.html> <https://helpx.adobe.com/podcast/adobe-podcast-faq.html>.
+- **miro-ai**: Greek is absent from published UI and Miro AI Translate lists; Greek text entry is not ruled out. <https://help.miro.com/hc/en-us/articles/4957762934802-Language-settings> <https://help.miro.com/hc/en-us/articles/29340787719954-Miro-AI-Translate>.
+- **codeai**: Greek is absent from the current published list for the specified translated courses. Older course versions may differ. <https://support.code.org/hc/en-us/articles/45296558462349--Explore-CodeAI-in-Your-Language-More-Courses-for-a-Global-Audience>.
+- **google-earth**: Greek help and language selection are available; not every menu or item verified in Greek. <https://support.google.com/earth/answer/148181?hl=el>.
+- **dwrean-voice-studio**: Greek speech synthesis and Greek project documentation; no independent installation or quality test. <https://github.com/dwrean-net/dwrean-voice-studio>.
+- **curia**: Official case-law search offers Greek; not every document in every language. <https://juris.curia.europa.eu/juris/recherche.jsf?language=el>.
+
+### Privacy
+- **magicschool**: Provider states school student data are not reused for model training and AI subprocessors apply zero retention to relevant requests. Provider declaration, not independent technical verification. <https://www.magicschool.ai/privacy-security/student-data-policy>.
+- **brisk**: Provider states no model training on student or teacher data. School agreements and external integrations require separate review. <https://www.briskteaching.com/privacy/privacy-center> <https://www.briskteaching.com/privacy/privacy-notice>.
+- **diffit**: Provider states no student data collection; do not enter identifiable pupil details in prompts or files. <https://web.diffit.me/privacy-policy> <https://support.diffit.me/hc/en-us/articles/21290765023629-Who-are-Diffit-s-subprocessors>.
+- **questionwell**: Policy describes educator sign-in via Google/Microsoft and AI processing. Terms state no personally identifiable student data collection. Do not enter such data. <https://questionwell.org/privacy-policy> <https://questionwell.org/terms-of-service>.
+- **eduaide**: Policy says student PII is not required and OpenAI model-training sharing is opted out. Teacher preparation only, without pupil PII. <https://www.eduaide.ai/privacy> <https://www.eduaide.ai/faq>.
+- **goblin-tools**: Policy describes sending necessary inputs to OpenAI and Pro history/list storage. Minimum age unconfirmed; adult preparation without personal data. <https://vnext.goblin.tools/privacy> <https://goblin.tools/Terms>.
+- **snorkl**: Provider publishes safety information and supports school privacy agreements. Pupil voice processing requires school approval and consent review; not tested. <https://www.snorkl.app/safety>.
+- **class-companion**: Published privacy policy and school approval procedure. US compliance statements do not automatically establish authorization in Greece. <https://classcompanion.com/privacy> <https://classcompanion.com/data-privacy>.
+- **wayground**: Provider states pupil participation without an account or PII is possible when progress saving is not required. The flow was not tested. <https://help.wayground.com/support/solutions/articles/158000404026-how-does-wayground-protect-student-data->.
+- **elevenlabs**: Provider documents opt-out from model-improvement data use. Do not upload pupil voices or clone voices without authorization. <https://elevenlabs.io/docs/help-center/legal/is-my-data-used-to-improve-eleven-labs-ai-models>.
+- **clipchamp**: Autocaptions use Azure Cognitive Services to process audio; caption data are stored with the project. Avoid uploading identifiable pupil voices. <https://support.microsoft.com/en-us/clipchamp/how-to-use-autocaptions-in-clipchamp>.
+- **google-colab**: FAQ describes collecting prompts, related code, outputs and usage data for generative AI; sharing a notebook shares its contents. No private data or keys. <https://research.google.com/colaboratory/faq.html>.
+- **audacity-openvino**: Recommendation covers local processing. Review updates, crash reporting, plugins and cloud services separately; installed network behavior not certified. <https://www.audacityteam.org/legal/privacy-notice/>.
+- **dwrean-voice-studio**: Author describes local processing without telemetry; local text/audio/log files are not encrypted. No independent executable test. <https://github.com/dwrean-net/dwrean-voice-studio/blob/main/docs/PRIVACY.el.md>.
+- **ncbi-blast**: NCBI publishes data policies; do not submit unpublished or sensitive human sequences to a public service. Prefer local BLAST+ for controlled research. <https://www.ncbi.nlm.nih.gov/home/about/policies/>.
+- **crossword-labs**: Free crosswords are public. Terms describe US data transfers and a broad content license. Adult creation/printing only, no personal data. <https://crosswordlabs.com/legal>.
+
+### Accessibility
+- **tux-paint**: Optional on-screen keyboard, keyboard/joystick pointer control and adjustable buttons/fonts. No independent test. <https://tuxpaint.org/features/?lang=en_US>.
+- **audacity-openvino**: Audacity 3.x statement and newer 4.0.1 improvements. OpenVINO plugin coverage not established; check version-specific behavior. <https://www.audacityteam.org/legal/accessibility/> <https://www.audacityteam.org/changelog/4.0.1/>.
+- **scratch**: Editor block language and color contrast options; do not establish full screen-reader or keyboard access. <https://www.scratchfoundation.org/learn/learning-library/scratch-project-editor-settings>.
+- **stellarium**: Provider documents extensive keyboard control. Full 3D sky or screen-reader accessibility not verified. <https://stellarium.org/el/>.
+- **ncbi-blast**: NCBI publishes general accessibility/browser guidance. BLAST-specific conformance not established. <https://www.ncbi.nlm.nih.gov/home/about/policies/>.
+- **pubmed**: NCBI publishes general accessibility/browser guidance; full PubMed or external article conformance not established. <https://www.ncbi.nlm.nih.gov/home/about/policies/>.
+
+Provider statements, language files and feature documentation are scoped evidence, not proof of actual complete functionality, lawful deployment or independent WCAG compliance. No external accounts or payments.

@@ -1032,6 +1032,7 @@ function toolNutritionHtml(tool, entry, greekSupport, a11y) {
     ["Review", reviewValue],
   ];
 
+  if (tool.privacyReviewEl) rows.push([state.lang === "el" ? "Απόρρητο — τεκμηρίωση παρόχου" : "Privacy — provider documentation", state.lang === "el" ? tool.privacyReviewEl : tool.privacyReviewEn]);
   const risk = tool.independentSafety;
   if (risk) {
     rows.push([state.lang === "el" ? "Ανεξάρτητη ασφάλεια" : "Independent safety", (risk.rating === "high" ? (state.lang === "el" ? "Υψηλός κίνδυνος" : "High risk") : (state.lang === "el" ? "Μη αποδεκτός κίνδυνος" : "Unacceptable risk")) + " · " + risk.scope + " · " + risk.date]);

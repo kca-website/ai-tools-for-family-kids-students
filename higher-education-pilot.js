@@ -297,7 +297,7 @@
     const recommendations = (profile?.tools || [])
       .map((rec, index) => {
         const tool = TOOLS[rec.id];
-        if (!tool) return null;
+        if (!tool || tool.guideNoCostEligible === false) return null;
         const taskMatch = Array.isArray(rec.tasks) && rec.tasks.includes(taskId);
         const generalMatch = !rec.tasks?.length;
         return { rec, tool, score: taskMatch ? 20 : generalMatch ? 10 : 0, index };
@@ -340,6 +340,7 @@
         <h3>${escapeHtml(tool.name)}</h3>
         <p class="he-tool-why"><strong>Γιατί εδώ:</strong> ${escapeHtml(rec.whyEl || "")}</p>
         <p>${escapeHtml(tool.shortDescEl || "")}</p>
+        <p class="he-meta"><strong>Κόστος:</strong> ${escapeHtml(tool.nutritionFacts?.costEl || "Δεν έχει επιβεβαιωθεί εκ νέου. Μην αγοράσεις συνδρομή.")}</p>
         <a href="${escapeHtml(tool.url)}" target="_blank" rel="noopener noreferrer">Άνοιγμα εργαλείου</a>
       </article>
     `).join("");

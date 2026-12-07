@@ -48,7 +48,7 @@ if(typeof TOOLS!=="undefined"){
       isGreek:false
     }
   };
-  Object.keys(additions).forEach(function(id){if(!TOOLS[id]) TOOLS[id]=additions[id];});
+  Object.keys(additions).forEach(function(id){if(!TOOLS[id]) TOOLS[id]=additions[id];if(typeof applyDecemberToolRecheck==='function')applyDecemberToolRecheck(TOOLS[id]);});
   if(TOOLS["goblin-tools"]) TOOLS["goblin-tools"].category="executive-function";
   if(TOOLS["eduaide"]) TOOLS["eduaide"].isGreek=false;
 }

@@ -1008,10 +1008,10 @@ function toolNutritionHtml(tool, entry, greekSupport, a11y) {
   const a11yLabelsEn = {good:"Official evidence",partial:"Partial evidence",caution:"Documented concern",none:"Not verified",unknown:"Not verified"};
   const a11yStatus = a11y?.status || "unknown";
 
-  const ageBase = typeof tool?.minAge === "number"
+  const ageBase = Number.isFinite(tool.guideMinAge) ? `${Math.max(tool.guideMinAge,tool.minAge||0)}+ · ${state.lang === "el" ? "Σύσταση οδηγού" : "Guide recommendation"}` : typeof tool?.minAge === "number"
     ? `${tool.minAge}+`
     : (state.lang === "el" ? "Δεν έχει επιβεβαιωθεί" : "Not yet verified");
-  const ageNote = state.lang === "en" ? (tool?.minAgeNoteEn || tool?.minAgeNote) : tool?.minAgeNote;
+  const ageNote = state.lang === "en" ? (tool?.guideAgeNoteEn || tool?.minAgeNoteEn || tool?.minAgeNote) : (tool?.guideAgeNoteEl || tool?.minAgeNote);
   const ageValue = ageNote ? `${ageBase} · ${ageNote}` : ageBase;
   const reviewValue = (state.lang === "el" ? tool.lastReviewedEl : tool.lastReviewedEn) || tool.lastReviewed ||
     (state.lang === "el" ? "Δεν έχει επιβεβαιωθεί" : "Not yet verified");
@@ -1019,14 +1019,14 @@ function toolNutritionHtml(tool, entry, greekSupport, a11y) {
   const rows = state.lang === "el" ? [
     ["Ηλικία", ageValue],
     ["Ελληνικά", greekLabelsEl[greekStatus] || greekLabelsEl.unknown],
-    ["Κόστος", tool.nutritionFacts?.costEl || costEl],
+    ["Κόστος", tool.nutritionFacts?.costEl || "Δεν έχει επιβεβαιωθεί"],
     ["Λογαριασμός", tool.nutritionFacts?.accountEl || accountEl],
     ["Προσβασιμότητα", a11yLabelsEl[a11yStatus] || a11yLabelsEl.unknown],
     ["Έλεγχος", reviewValue],
   ] : [
     ["Age", ageValue],
     ["Greek", greekLabelsEn[greekStatus] || greekLabelsEn.unknown],
-    ["Cost", tool.nutritionFacts?.costEn || costEn],
+    ["Cost", tool.nutritionFacts?.costEn || "Not yet verified"],
     ["Account", tool.nutritionFacts?.accountEn || accountEn],
     ["Accessibility", a11yLabelsEn[a11yStatus] || a11yLabelsEn.unknown],
     ["Review", reviewValue],
@@ -1153,7 +1153,7 @@ function renderToolGrid(pathTools, targetElement) {
       ${useCase ? `<p class="tool-card__field-label">${t("useCaseLabel")}</p><p class="tool-card__field-value">${escapeHtml(useCase)}</p>` : ""}
       ${howTo ? `<p class="tool-card__field-label">${t("howToLabel")}</p><p class="tool-card__field-value">${escapeHtml(howTo)}</p>` : ""}
       ${caution ? `<div class="tool-card__caution"><strong>${t("cautionLabel")}:</strong> ${escapeHtml(caution)}</div>` : ""}
-      ${typeof tool.minAge === "number" ? `<p class="tool-card__age-note"><strong>${t("toolAgeLabel")}:</strong> ${tool.minAge}+</p>` : ""}
+      ${(Number.isFinite(tool.minAge)||Number.isFinite(tool.guideMinAge)) ? `<p class="tool-card__age-note"><strong>${t("toolAgeLabel")}:</strong> ${Math.max(tool.minAge||0,tool.guideMinAge||0)}+${Number.isFinite(tool.guideMinAge) ? (state.lang==="el"?" · σύσταση οδηγού":" · guide recommendation"):""}</p>` : ""}
       ${tool.freeUseLabelEl ? `<p class="tool-card__age-note"><strong>${state.lang === "el" ? "Κόστος" : "Cost"}:</strong> ${escapeHtml(state.lang === "el" ? tool.freeUseLabelEl : tool.freeUseLabelEn)}</p>` : ""}
       ${tool.greekTips && state.lang === "el" ? `<p class="tool-card__greek-tips" style="margin-top: 8px; padding: 8px 10px; background: #F0F7FF; border-radius: 8px; font-size: 0.85rem; color: #334155;">🇬🇷 ${escapeHtml(tool.greekTips)}</p>` : ""}
       ${toolNutritionHtml(tool, entry, greekSupport, a11y)}
@@ -1528,14 +1528,15 @@ function renderToolGrid(pathTools, targetElement) {
   const ZONE_MAX_AGE = { primary: 12, middle: 15, high: 18 };
 
   function isToolAgeAppropriate(tool) {
-    if (!tool) return false;
+    if (!tool || tool.guideNoCostEligible === false) return false;
     if (state.currentRole === "guardian") return true;
     if (tool.minorRecommendation === "adult_preparation_only") return false;
     const effectiveAge = Number.isFinite(state.currentStudentAge)
       ? state.currentStudentAge
       : defaultStudentAge(state.currentZone);
-    if (effectiveAge === null || effectiveAge === undefined || tool.minAge === undefined) return true;
-    return tool.minAge <= effectiveAge;
+    if (effectiveAge === null || effectiveAge === undefined) return true;
+    const minimum = Math.max(Number.isFinite(tool.minAge) ? tool.minAge : 0, Number.isFinite(tool.guideMinAge) ? tool.guideMinAge : 0);
+    return minimum <= effectiveAge;
   }
 
   function renderQuizView() {

@@ -1472,6 +1472,470 @@ const TOOLS = {
   },
 };
 
+/** 7 December 2026: scoped provider-source rechecks; never overwrite full-review dates. */
+const DECEMBER_TOOL_RECHECK = {
+  "gamma": {
+    "costEl": "Δωρεάν αρχικές πιστώσεις AI, χωρίς ανανέωση. Δεν προτείνεται αγορά πιστώσεων.",
+    "costEn": "Free initial AI credits, no reset. Do not buy extra credits.",
+    "guideMinAge": 18,
+    "ageEl": "Οι όροι απαιτούν νομική ικανότητα σύναψης σύμβασης. Ο οδηγός προτείνει χρήση από ενήλικα.",
+    "ageEn": "Terms require capacity to enter a binding contract; adult preparation only in this guide.",
+    "sources": [
+      "https://gamma.app/terms",
+      "https://help.gamma.app/en/articles/7834324-how-do-credits-work-in-gamma",
+      "https://gamma.app/el/pricing"
+    ],
+    "scope": "cost, age, terms"
+  },
+  "notion": {
+    "costEl": "Δωρεάν οργάνωση σημειώσεων. Το Notion AI έχει περιορισμένη δοκιμαστική χρήση, όχι μόνιμο δωρεάν AI.",
+    "costEn": "Free note organisation; Notion AI is a limited trial, not permanently free AI.",
+    "guideMinAge": 18,
+    "ageEl": "Προσωρινή σύσταση 18+ μέχρι να επιβεβαιωθούν οι ισχύοντες όροι προσωπικού λογαριασμού.",
+    "ageEn": "Temporary 18+ guide recommendation pending confirmation of personal account terms.",
+    "sources": [
+      "https://www.notion.com/pricing",
+      "https://www.notion.com/help/complimentary-ai-responses",
+      "https://app.notion.com/terms"
+    ],
+    "scope": "cost; exact age pending"
+  },
+  "zotero": {
+    "costEl": "Δωρεάν ανοικτού κώδικα εφαρμογή· προαιρετικός επιπλέον χώρος συγχρονισμού επί πληρωμή.",
+    "costEn": "Free open-source app; optional paid extra sync storage.",
+    "guideMinAge": 15,
+    "ageEl": "Σύσταση 15+ για έρευνα. Οι online όροι απαιτούν συναίνεση κηδεμόνα για 13–17· προτίμησε τοπική χρήση με ενήλικα.",
+    "ageEn": "15+ research recommendation. Online terms require guardian consent for ages 13–17; prefer adult-assisted local use.",
+    "sources": [
+      "https://www.zotero.org/about",
+      "https://www.zotero.org/support/terms/terms_of_service/",
+      "https://www.zotero.org/support/privacy"
+    ],
+    "scope": "cost, age, privacy documentation"
+  },
+  "phet": {
+    "costEl": "Δωρεάν βασικές προσομοιώσεις για μη εμπορική εκπαίδευση· οι μαθητές δεν χρειάζονται λογαριασμό.",
+    "costEn": "Free basic simulations for non-commercial learning; students need no account.",
+    "guideMinAge": 6,
+    "ageEl": "6+ παιδαγωγική σύσταση για επιλεγμένες προσομοιώσεις. Δεν απαιτείται μαθητικός λογαριασμός.",
+    "ageEn": "6+ guide recommendation for selected simulations; no student account.",
+    "sources": [
+      "https://phet.colorado.edu/en/help-center/getting-started",
+      "https://phet.colorado.edu/gl/privacy-policy",
+      "https://phet.colorado.edu/mr/licensing"
+    ],
+    "scope": "cost, account, privacy documentation"
+  },
+  "google-lens": {
+    "guideMinAge": 15,
+    "ageEl": "15+ ως συντηρητική σύσταση για προσωπική χρήση με λογαριασμό Google στην Ελλάδα. Για μικρότερους ο ενήλικας χειρίζεται την κάμερα. Μην φωτογραφίζεις πρόσωπα ή προσωπικά στοιχεία.",
+    "ageEn": "15+ conservative recommendation for personal Google-account use in Greece. For younger pupils an adult handles the camera. Do not photograph people or personal data.",
+    "sources": [
+      "https://support.google.com/accounts/answer/1350409?hl=en-gl"
+    ],
+    "scope": "Google account age; product cost/privacy pending"
+  },
+  "google-arts-culture": {
+    "guideMinAge": 6,
+    "ageEl": "6+ ως παιδαγωγική σύσταση για επιλεγμένες δημόσιες συλλογές με ενήλικα· δεν αφορά προσωπικό λογαριασμό. Για λογαριασμό Google στην Ελλάδα 15+.",
+    "ageEn": "6+ educational recommendation for selected public collections with an adult, not a personal account. Greek personal Google accounts: 15+.",
+    "sources": [
+      "https://about.artsandculture.google.com/",
+      "https://support.google.com/accounts/answer/1350409?hl=en-gl"
+    ],
+    "scope": "public educational scope, account age; cost pending"
+  },
+  "codeai": {
+    "costEl": "Δωρεάν εκπαιδευτικά curricula. Δεν προτείνεται ο AI Tutor ως διαθέσιμος γενικός βοηθός στην Ελλάδα.",
+    "costEn": "Free educational curricula. The AI Tutor is not recommended as a generally available helper in Greece.",
+    "guideMinAge": 6,
+    "ageEl": "6+ ως σύσταση για κατάλληλες δραστηριότητες με ενήλικα ή σχολείο· όχι άδεια χρήσης όλων των AI λειτουργιών.",
+    "ageEn": "6+ guide recommendation for suitable adult/school-guided activities, not permission for all AI features.",
+    "sources": [
+      "https://code.org/en-US/privacy",
+      "https://support.code.org/hc/en-us/articles/40542019587213-AI-Tutor-FAQ",
+      "https://code.org/en-US/tools/web-lab"
+    ],
+    "scope": "curriculum scope and privacy; feature availability pending"
+  },
+  "goblin-tools": {
+    "costEl": "Δωρεάν βασικά εργαλεία web· προαιρετικό Pro επί πληρωμή. Δεν προτείνεται αγορά εφαρμογής ή συνδρομής.",
+    "costEn": "Free basic web tools; optional paid Pro. Do not purchase the app or subscription.",
+    "guideMinAge": 18,
+    "ageEl": "Σύσταση 18+ προσωρινά: δεν επιβεβαιώθηκε το ηλικιακό όριο των ισχυόντων όρων. Ο ενήλικας προετοιμάζει απλά βήματα χωρίς προσωπικά δεδομένα.",
+    "ageEn": "Temporary 18+ recommendation: current minimum age not confirmed. Adult prepares steps without personal data.",
+    "sources": [
+      "https://www.goblin.tools/Terms",
+      "https://ios.goblin.tools/About",
+      "https://goblin.tools/Pro/About"
+    ],
+    "scope": "free web scope; exact age and privacy pending"
+  },
+  "eduaide": {
+    "costEl": "Δωρεάν έως 8 πόρους τον μήνα σύμφωνα με την επίσημη τεκμηρίωση· Pro επί πληρωμή.",
+    "costEn": "Free up to 8 resources per month per official documentation; paid Pro.",
+    "guideMinAge": 18,
+    "ageEl": "18+ σύμφωνα με τους όρους του παρόχου. Εργαλείο εκπαιδευτικού, όχι μαθητή.",
+    "ageEn": "18+ under provider terms. Teacher-facing, not student-facing.",
+    "sources": [
+      "https://www.eduaide.ai/facts",
+      "https://www.eduaide.ai/terms",
+      "https://www.eduaide.ai/privacy"
+    ],
+    "scope": "cost, age, privacy documentation"
+  },
+  "questionwell": {
+    "costEl": "Δωρεάν βασική έκδοση, προαιρετικό Premium. Οι όροι απαγορεύουν την εισαγωγή δεδομένων μαθητών από εκπαιδευτικούς.",
+    "costEn": "Free basic version, optional Premium. Teachers must not enter student data.",
+    "guideMinAge": 18,
+    "ageEl": "Σύσταση χρήσης μόνο από ενήλικα εκπαιδευτικό.",
+    "ageEn": "Guide recommendation: adult teacher only.",
+    "sources": [
+      "https://questionwell.org/faqs"
+    ],
+    "scope": "cost and student data restriction; exact age pending"
+  },
+  "chatgpt": {
+    "costEl": "Δωρεάν βασικό πλάνο με όρια· προαιρετικές πληρωμένες εκδόσεις.",
+    "costEn": "Free basic plan with limits; optional paid plans.",
+    "ageEl": "Οι ευρωπαϊκοί όροι απαιτούν 13+ ή το ισχύον τοπικό όριο και γονική άδεια για ανηλίκους. Παραμένει η αυστηρότερη σύσταση προετοιμασίας μόνο από ενήλικα.",
+    "ageEn": "EU terms require 13+ or the applicable local age and guardian permission for minors. The guide's stricter adult-preparation policy remains.",
+    "sources": [
+      "https://openai.com/policies/eu-terms-of-use/",
+      "https://help.openai.com/el-gr/articles/9275245-chatgpt-free-tier-faq"
+    ],
+    "scope": "cost and terms; existing independent safety unchanged"
+  },
+  "gemini": {
+    "costEl": "Δωρεάν βασική χρήση με όρια· πληρωμένα Google AI πλάνα μόνο 18+ στον ΕΟΧ.",
+    "costEn": "Free basic access with limits; paid Google AI plans only 18+ in the EEA.",
+    "guideMinAge": 15,
+    "ageEl": "15+ για προσωπικό λογαριασμό στην Ελλάδα· οι εποπτευόμενες και σχολικές διαδρομές έχουν χωριστούς κανόνες.",
+    "ageEn": "15+ personal account in Greece; supervised and school accounts have separate rules.",
+    "sources": [
+      "https://support.google.com/accounts/answer/1350409?hl=en-gl",
+      "https://support.google.com/gemini/answer/16275805",
+      "https://support.google.com/gemini/answer/16109150"
+    ],
+    "scope": "cost, account age and feature limits"
+  },
+  "copilot": {
+    "costEl": "Δωρεάν βασική εμπειρία· πρόσθετες λειτουργίες σε πληρωμένα Microsoft 365 πλάνα.",
+    "costEn": "Free baseline experience; additional features in paid Microsoft 365 plans.",
+    "guideMinAge": 15,
+    "ageEl": "Ο πάροχος αναφέρει 13+ ή υψηλότερο τοπικό όριο. Ο οδηγός χρησιμοποιεί συντηρητική σύσταση 15+ για προσωπική χρήση στην Ελλάδα.",
+    "ageEn": "Provider specifies 13+ or higher local age; guide uses conservative 15+ for personal use in Greece.",
+    "sources": [
+      "https://support.microsoft.com/el-gr/privacy/microsoft-copilot/young-people",
+      "https://www.microsoft.com/en-us/copilot/termsofuse",
+      "https://www.microsoft.com/en-us/microsoft-copilot/for-individuals/"
+    ],
+    "scope": "cost and age"
+  },
+  "claude": {
+    "guideMinAge": 18,
+    "ageEl": "18+ σύμφωνα με την επίσημη πολιτική του Claude.ai.",
+    "ageEn": "18+ under Claude.ai policy.",
+    "sources": [
+      "https://www.anthropic.com/policy"
+    ],
+    "scope": "age; pricing pending"
+  },
+  "deepl": {
+    "costEl": "Δωρεάν Translator/Write με όρια. Απαγορεύεται η εισαγωγή προσωπικών δεδομένων στη δωρεάν έκδοση.",
+    "costEn": "Free Translator/Write with limits. Personal data must not be submitted in the free version.",
+    "sources": [
+      "https://www.deepl.com/en/terms-of-use?tab=free",
+      "https://www.deepl.com/en/privacy"
+    ],
+    "scope": "cost and privacy restriction; age not reverified"
+  },
+  "anki": {
+    "costEl": "Δωρεάν desktop, AnkiWeb συγχρονισμός και AnkiDroid· επίσημο AnkiMobile για iOS επί πληρωμή.",
+    "costEn": "Free desktop, AnkiWeb sync and AnkiDroid; official AnkiMobile for iOS is paid.",
+    "sources": [
+      "https://apps.ankiweb.net/"
+    ],
+    "scope": "cost; age/privacy pending"
+  },
+  "desmos": {
+    "ageEl": "Η πολιτική απορρήτου διαχωρίζει τους απλούς υπολογιστές από τις άλλες υπηρεσίες, όπου ισχύουν όροι συναίνεσης για ανηλίκους.",
+    "ageEn": "Privacy policy distinguishes simple calculators from other services subject to minor consent requirements.",
+    "sources": [
+      "https://www.desmos.com/privacy",
+      "https://www.desmos.com/terms?lang=en+"
+    ],
+    "scope": "privacy and account scope; cost pending"
+  },
+  "geogebra": {
+    "costEl": "Δωρεάν για μη εμπορική εκπαιδευτική χρήση. Άλλες άδειες για εμπορική χρήση.",
+    "costEn": "Free for non-commercial educational use; separate commercial licence.",
+    "sources": [
+      "https://www.geogebra.org/license",
+      "https://www.geogebra.org/privacy",
+      "https://www.geogebra.org/tos"
+    ],
+    "scope": "cost and privacy documentation"
+  },
+  "scite": {
+    "costEl": "Η πλήρης αναζήτηση και ο Assistant είναι επί πληρωμή ή μέσω ιδρύματος. Δεν προτείνεται δοκιμαστική συνδρομή. Περιορισμένες δωρεάν λειτουργίες δεν ισοδυναμούν με πλήρη πρόσβαση.",
+    "costEn": "Full search and Assistant require a paid plan or institution. Do not start a subscription trial. Limited free features are not full access.",
+    "sources": [
+      "https://scite.ai/pricing?trk=public_post-text",
+      "https://scite.ai/blog/august-2026-release-notes",
+      "https://scite.ai/blog/november-2026-release-notes"
+    ],
+    "scope": "cost; plan discrepancies noted",
+    "noCostEligible": false
+  },
+  "elicit": {
+    "costEl": "Δωρεάν Basic με όρια χρήσης· επιπλέον λειτουργίες σε πληρωμένα πλάνα.",
+    "costEn": "Free Basic with usage limits; additional features on paid plans.",
+    "sources": [
+      "https://elicit.com/pricing?redirected=true",
+      "https://support.elicit.com/en/articles/15113352-manage-your-plan-and-billing"
+    ],
+    "scope": "cost"
+  },
+  "wolfram-alpha": {
+    "costEl": "Δωρεάν βασικοί μη εμπορικοί υπολογισμοί· βήμα-βήμα λύσεις και πρόσθετα Pro μπορεί να απαιτούν πληρωμή.",
+    "costEn": "Free basic non-commercial calculations; step-by-step and additional Pro features may require payment.",
+    "ageEl": "Οι όροι απαιτούν ενήλικα ή αποδοχή των όρων από ενήλικα που αναλαμβάνει την ευθύνη.",
+    "ageEn": "Terms require adulthood or acceptance by a responsible adult.",
+    "sources": [
+      "https://www.wolframalpha.com/termsofuse",
+      "https://www.wolframalpha.com/pro"
+    ],
+    "scope": "cost, age terms"
+  },
+  "duolingo": {
+    "costEl": "Δωρεάν μαθήματα με διαφημίσεις και προαιρετικές πληρωμένες λειτουργίες. Δεν προτείνεται δοκιμή συνδρομής.",
+    "costEn": "Free courses with ads and optional paid features. Do not start a subscription trial.",
+    "sources": [
+      "https://blog.duolingo.com/is-duolingo-free/",
+      "https://www.duolingo.com/terms?wantsPlainInfo=1"
+    ],
+    "scope": "cost; child account details pending"
+  },
+  "hemingway": {
+    "costEl": "Δωρεάν βασικός online έλεγχος αναγνωσιμότητας. Οι λειτουργίες AI απαιτούν Editor Plus.",
+    "costEn": "Free basic online readability checker. AI tools require Editor Plus.",
+    "guideMinAge": 18,
+    "ageEl": "Προσωρινή σύσταση 18+ για χειρισμό από ενήλικα μέχρι να επιβεβαιωθεί η ηλικιακή πολιτική. Το προηγούμενο 5+ δεν είναι τεκμηριωμένο όριο παρόχου.",
+    "ageEn": "Temporary 18+ adult-preparation recommendation pending age policy. The previous 5+ was not a verified provider minimum.",
+    "sources": [
+      "https://4.hemingwayapp.com/help/docs/logging-in",
+      "https://4.hemingwayapp.com/help/support-articles/billing-faqs"
+    ],
+    "scope": "cost; age pending"
+  },
+  "quizlet": {
+    "costEl": "Δωρεάν κάρτες και βασικές λειτουργίες· περιορισμένοι γύροι Learn χωρίς συνδρομή.",
+    "costEn": "Free flashcards and basic features; limited Learn rounds without subscription.",
+    "sources": [
+      "https://help.quizlet.com/hc/en-us/articles/360041181691-Subscribing-to-Quizlet",
+      "https://help.quizlet.com/hc/en-us/articles/360030841732-Studying-on-Quizlet"
+    ],
+    "scope": "cost"
+  },
+  "canva-magic": {
+    "costEl": "Δωρεάν βασικό πλάνο με όρια AI. Δωρεάν Canva Education για επιλέξιμους εκπαιδευτικούς και μαθητές K–12· όχι γενική δωρεάν πρόσβαση ΑΕΙ.",
+    "costEn": "Free basic plan with AI limits. Free Canva Education for eligible K–12 teachers and pupils, not general free university access.",
+    "sources": [
+      "https://www.canva.com/education/eligibility-guidelines/",
+      "https://www.canva.com/help/about-canva-for-education/",
+      "https://www.canva.com/policies/terms-of-use/"
+    ],
+    "scope": "cost and school eligibility"
+  },
+  "github-copilot": {
+    "costEl": "Copilot Free: 2.000 συμπληρώσεις κώδικα μηνιαίως και περιορισμένες AI πιστώσεις· ξεχωριστή πρόσβαση για επαληθευμένους φοιτητές. Μην ενεργοποιείς πληρωμένες υπερβάσεις.",
+    "costEn": "Copilot Free: 2,000 code completions per month and limited AI credits; separate verified student access. Do not enable paid overages.",
+    "sources": [
+      "https://github.com/features/copilot/plans",
+      "https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing"
+    ],
+    "scope": "cost"
+  },
+  "grammarly": {
+    "costEl": "Δωρεάν βασικό πλάνο· προηγμένες προτάσεις στο πληρωμένο Pro.",
+    "costEn": "Free basic plan; advanced suggestions on paid Pro.",
+    "sources": [
+      "https://www.grammarly.com/terms",
+      "https://support.grammarly.com/hc/en-us/articles/360009187612-How-does-the-Grammarly-Keyboard-work-on-iPhones"
+    ],
+    "scope": "cost and local age rule"
+  },
+  "astra-ai": {
+    "costEl": "Οι όροι προβλέπουν δωρεάν χρήστη και υπηρεσίες επί πληρωμή. Δεν επιβεβαιώθηκαν τα σημερινά ακριβή δωρεάν όρια· μην αγοράζεις συνδρομή.",
+    "costEn": "Terms provide for free users and paid services. Current exact free limits not confirmed; do not purchase a subscription.",
+    "sources": [
+      "https://app.astra-ai.co/terms-conditions"
+    ],
+    "scope": "cost model; exact limits pending"
+  },
+  "daskalakos-ai": {
+    "costEl": "Ο πάροχος δηλώνει δωρεάν πρόσβαση για μεμονωμένους/δημόσιους εκπαιδευτικούς. Τα τρέχοντα όρια για μαθητές/γονείς δεν επιβεβαιώθηκαν.",
+    "costEn": "Provider states free access for individual/public-school educators. Current pupil/parent limits not confirmed.",
+    "sources": [
+      "https://daskalakos.ai/",
+      "https://daskalakos.ai/schools"
+    ],
+    "scope": "teacher cost; student costs and terms pending"
+  },
+  "google-antigravity": {
+    "costEl": "Δωρεάν ατομικό πλάνο με όρια. Αποφυγή πληρωμένων πιστώσεων/Cloud billing.",
+    "costEn": "Free individual plan with limits. Avoid paid credits and Cloud billing.",
+    "guideMinAge": 18,
+    "sources": [
+      "https://antigravity.google/pricing/"
+    ],
+    "scope": "cost"
+  },
+  "notebooklm": {
+    "costEl": "Δωρεάν Gemini Notebook με όρια· μεγαλύτερα όρια σε πληρωμένα ή επιλέξιμα ιδρυματικά πλάνα.",
+    "costEn": "Free Gemini Notebook with limits; higher limits on paid or eligible institutional plans.",
+    "sources": [
+      "https://support.google.com/gemininotebook/answer/16213268",
+      "https://support.google.com/gemininotebook/answer/16269187"
+    ],
+    "scope": "cost, account scope"
+  },
+  "magicschool": {
+    "costEl": "Δωρεάν βασικά εργαλεία εκπαιδευτικού και σχολικά Student Rooms· πρόσθετες λειτουργίες επί πληρωμή.",
+    "costEn": "Free core teacher tools and school Student Rooms; paid additional features.",
+    "sources": [
+      "https://www.magicschool.ai/pricing",
+      "https://www.magicschool.ai/faq"
+    ],
+    "scope": "cost and managed classroom scope"
+  },
+  "brisk": {
+    "costEl": "Δωρεάν Educator Free με βασικά εργαλεία· Pro/σχολικά πλάνα επί πληρωμή.",
+    "costEn": "Free Educator Free core tools; paid Pro/school plans.",
+    "guideMinAge": 18,
+    "ageEl": "Σύσταση για προετοιμασία από εκπαιδευτικό.",
+    "ageEn": "Guide recommendation: adult teacher preparation.",
+    "sources": [
+      "https://www.briskteaching.com/faq",
+      "https://www.briskteaching.com/plans"
+    ],
+    "scope": "cost"
+  },
+  "diffit": {
+    "costEl": "Δωρεάν βασική έκδοση με εκτύπωση/PDF· πρόσθετες εξαγωγές και λειτουργίες σχολικών πλάνων επί πληρωμή.",
+    "costEn": "Free basic version with printing/PDF; additional exports and school features are paid.",
+    "guideMinAge": 18,
+    "ageEl": "Σύσταση για προετοιμασία από εκπαιδευτικό.",
+    "ageEn": "Guide recommendation: adult teacher preparation.",
+    "sources": [
+      "https://web.diffit.me/faq",
+      "https://web.diffit.me/terms-of-service"
+    ],
+    "scope": "cost, intended audience"
+  },
+  "snorkl": {
+    "costEl": "Δωρεάν επιλογή εκπαιδευτικού με όρια· απεριόριστη πρόσβαση σε σχολικό Premium.",
+    "costEn": "Free teacher option with limits; unlimited access on school Premium.",
+    "sources": [
+      "https://www.snorkl.app/plans",
+      "https://www.info.snorkl.app/languages"
+    ],
+    "scope": "cost; student consent and Greek pending"
+  },
+  "class-companion": {
+    "costEl": "Δωρεάν πλάνο για μεμονωμένους εκπαιδευτικούς και προσκεκλημένους μαθητές· πληρωμένα σχολικά πλάνα.",
+    "costEn": "Free plan for individual teachers and invited pupils; paid school plans.",
+    "sources": [
+      "https://webflow.classcompanion.com/plans",
+      "https://classcompanion.com/signup/student"
+    ],
+    "scope": "cost and invitation scope"
+  },
+  "pubmed": {
+    "costEl": "Δωρεάν αναζήτηση βιοϊατρικής βιβλιογραφίας. Ορισμένα πλήρη άρθρα εκτός PubMed είναι επί πληρωμή.",
+    "costEn": "Free biomedical literature search. Some full articles outside PubMed are paid.",
+    "guideMinAge": 18,
+    "ageEl": "Σύσταση για ΑΕΙ και ενήλικες ερευνητές, όχι διάγνωση ή ιατρική συμβουλή.",
+    "ageEn": "Guide recommendation for universities/adult researchers, not diagnosis or medical advice.",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/about/",
+      "https://pubmed.ncbi.nlm.nih.gov/help/"
+    ],
+    "scope": "cost"
+  },
+  "alphafold-db": {
+    "costEl": "Ανοικτή δωρεάν πρόσβαση σε προβλέψεις πρωτεϊνικών δομών· δεν περιλαμβάνεται πληρωμένος υπολογισμός ή cloud.",
+    "costEn": "Open free access to predicted protein structures; no paid compute or cloud included.",
+    "guideMinAge": 18,
+    "sources": [
+      "https://alphafold.ebi.ac.uk/",
+      "https://www.ebi.ac.uk/training/online/courses/navigating-alphafold-database/"
+    ],
+    "scope": "cost"
+  },
+  "uniprot": {
+    "costEl": "Δωρεάν πρόσβαση σε βάση πρωτεϊνικών αλληλουχιών και λειτουργιών.",
+    "costEn": "Freely accessible protein sequence and function database.",
+    "guideMinAge": 18,
+    "sources": [
+      "https://www.uniprot.org/",
+      "https://www.uniprot.org/help/downloads"
+    ],
+    "scope": "cost"
+  },
+  "vlex-vincent": {
+    "costEl": "Επαγγελματική υπηρεσία: διαθέσιμη δοκιμή/έναρξη, αλλά το περιεχόμενο έρευνας εξαρτάται από συνδρομή. Δεν επιβεβαιώθηκε μόνιμη δωρεάν πλήρης χρήση.",
+    "costEn": "Professional service: trial/start option, but research content depends on subscription. Permanent free full use not verified.",
+    "guideMinAge": 18,
+    "sources": [
+      "https://knowledge.vlex.com/en/features/vincent/faq",
+      "https://law.vlex.com/vincent"
+    ],
+    "scope": "cost and research scope",
+    "noCostEligible": false
+  },
+  "lexis-plus-ai": {
+    "costEl": "Επαγγελματική υπηρεσία επί πληρωμή ή ιδρυματική πρόσβαση. Η δωρεάν δοκιμή δεν είναι μόνιμο δωρεάν πλάνο.",
+    "costEn": "Paid professional service or institutional access. Free trial is not a permanent free plan.",
+    "guideMinAge": 18,
+    "sources": [
+      "https://www.lexisnexis.com/en-int/products/lexis-plus"
+    ],
+    "scope": "cost",
+    "noCostEligible": false
+  },
+  "westlaw-ai": {
+    "costEl": "Επαγγελματική συνδρομητική υπηρεσία. Χρήση μόνο με ήδη διαθέσιμη ιδρυματική πρόσβαση, χωρίς αγορά.",
+    "costEn": "Professional subscription service. Use only with existing institutional access, without purchase.",
+    "guideMinAge": 18,
+    "sources": [
+      "https://legal.thomsonreuters.com/en-us/products/westlaw-advantage/plans-pricing"
+    ],
+    "scope": "cost",
+    "noCostEligible": false
+  },
+  "heinonline": {
+    "costEl": "Η προηγούμενη καταχώριση αναφέρει ιδρυματική συνδρομή. Δεν επιβεβαιώθηκε μόνιμη δωρεάν πλήρης χρήση· δεν προτείνεται αγορά.",
+    "costEn": "Previous entry indicates institutional subscription. Permanent free full use not confirmed; no purchase recommended.",
+    "guideMinAge": 18,
+    "sources": [],
+    "scope": "cost pending first-party reconfirmation",
+    "noCostEligible": false
+  }
+};
+function applyDecemberToolRecheck(tool) {
+  const r = DECEMBER_TOOL_RECHECK[tool.id];
+  if (!r) return;
+  if (r.sources.length) tool.sourceRecheck = { date: "2026-12-07", scope: r.scope, sources: r.sources.slice() };
+  if (r.costEl) tool.nutritionFacts = {...(tool.nutritionFacts || {}), costEl:r.costEl, costEn:r.costEn};
+  if (Number.isFinite(r.guideMinAge)) tool.guideMinAge = r.guideMinAge;
+  if (r.ageEl) { tool.guideAgeNoteEl=r.ageEl; tool.guideAgeNoteEn=r.ageEn; }
+  if (r.noCostEligible === false) tool.guideNoCostEligible=false;
+  if (r.sources.length) tool.nutritionSources=[...new Set([...(tool.nutritionSources||[]),...r.sources])];
+}
+Object.values(TOOLS).forEach(applyDecemberToolRecheck);
+
 /**
  * ---------- PATHS ----------
  */

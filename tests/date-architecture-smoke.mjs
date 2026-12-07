@@ -11,7 +11,7 @@ const postfix = read('site-postfix.js');
 const audit = read('september-2026-tool-audit.js');
 const report = read('report-link.js');
 
-assert.match(meta, /toolCatalogAuditDate:\s*"2026-09-28"/);
+assert.match(meta, /toolCatalogAuditDate:\s*"2026-12-07"/);
 assert.match(meta, /Τελευταίος πλήρης έλεγχος καταλόγου εργαλείων/);
 assert.ok(index.indexOf('/site-meta.js') < index.indexOf('/data.js'));
 assert.match(app, /AITOOLSKIDS_SITE_META\?\.toolCatalogAuditLabelEl/);
@@ -28,4 +28,9 @@ assert.match(meta, /Catalogue last updated: 7 December 2026/);
 assert.match(index, /Τελευταία επικαιροποίηση καταλόγου: 7 Δεκεμβρίου 2026/);
 assert.match(app, /const reviewValue = \(state.lang === "el" \? tool.lastReviewedEl : tool.lastReviewedEn\) \|\| tool.lastReviewed/);
 assert.doesNotMatch(app, /const reviewValue = window.AITOOLSKIDS_SITE_META/);
+assert.match(meta, /toolCatalogAuditScope:\s*"catalogue editorial and public availability review"/);
+assert.match(meta, /Τελευταίος πλήρης έλεγχος καταλόγου εργαλείων: 7 Δεκεμβρίου 2026/);
+assert.match(index, /Τελευταίος πλήρης έλεγχος καταλόγου εργαλείων: 7 Δεκεμβρίου 2026/);
+assert.match(app, /Last full tool-catalog review: 7 December 2026/);
+assert.match(read('methodology.html'), /This is not certification of external services/);
 console.log('Date architecture smoke passed.');

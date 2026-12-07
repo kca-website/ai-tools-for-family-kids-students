@@ -197,3 +197,11 @@ These six entries extend the current evidence table, not the historical Septembe
 - **pubmed**: NCBI publishes general accessibility/browser guidance; full PubMed or external article conformance not established. <https://www.ncbi.nlm.nih.gov/home/about/policies/>.
 
 Provider statements, language files and feature documentation are scoped evidence, not proof of actual complete functionality, lawful deployment or independent WCAG compliance. No external accounts or payments.
+
+## Final catalogue review scope and closure — 7 December 2026
+
+The catalogue owner clarified that a full catalogue review is an editorial review of the tools and their published evidence, not an exhaustive audit of providers or their accounts. This closes the catalogue-wide review on 7 December 2026, superseding the earlier provisional decision to retain 28 September. Earlier statements in this ledger describe intermediate passes, not the final status. Per-tool source dates and unknown fields are preserved.
+
+Final verified run at c58280fbd41fe1e3a872870467edee937e86960b: 93 registry entries, 94 public sheets, zero structural warnings/failures, 93 cost records, 93 age/access records, 54 classified Greek records (including partial, neutral and no), 59 accessibility evidence entries, 393 external links (331 reachable, 58 restricted, 4 network-unverified, no confirmed 404/410). Public browser: 92 external products attempted, 68 rendered, 16 restricted, 7 render-unverified, 1 browser-unverified; three public editors visible. All nine GitHub checks including release-gate passed before PR #282 was merged. Unknowns remain unknown. No certification of privacy, WCAG, paid or account-based functionality is implied.
+
+Evidence: https://github.com/kca-website/ai-tools-for-family-kids-students/actions/runs/47836535713 and https://github.com/kca-website/ai-tools-for-family-kids-students/pull/282.

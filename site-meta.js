@@ -2,9 +2,10 @@
 window.AITOOLSKIDS_SITE_META = Object.freeze({
   version: 3,
   toolCatalogUpdatedDate: "2026-12-07",
-  toolCatalogAuditDate: "2026-09-28",
-  toolCatalogAuditLabelEl: "Τελευταία επικαιροποίηση καταλόγου: 7 Δεκεμβρίου 2026 · Τελευταίος πλήρης έλεγχος καταλόγου εργαλείων: 28 Σεπτεμβρίου 2026",
-  toolCatalogAuditLabelEn: "Catalogue last updated: 7 December 2026 · Last full tool-catalog review: 28 September 2026",
+  toolCatalogAuditDate: "2026-12-07",
+  toolCatalogAuditScope: "catalogue editorial and public availability review",
+  toolCatalogAuditLabelEl: "Τελευταία επικαιροποίηση καταλόγου: 7 Δεκεμβρίου 2026 · Τελευταίος πλήρης έλεγχος καταλόγου εργαλείων: 7 Δεκεμβρίου 2026",
+  toolCatalogAuditLabelEn: "Catalogue last updated: 7 December 2026 · Last full tool-catalog review: 7 December 2026",
   independentSafetyReviewDate: "2026-12-07",
   aiLiteracyCrosswalkDate: "2026-12-05",
   signLanguageConceptCount: 167,

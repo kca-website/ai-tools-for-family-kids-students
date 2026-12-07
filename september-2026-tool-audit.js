@@ -359,7 +359,7 @@
       ? ["Ηλικία", "Ελληνικά", "Κόστος", "Λογαριασμός", "Προσβασιμότητα", "Έλεγχος"]
       : ["Age", "Greek", "Cost", "Account", "Accessibility", "Reviewed"];
     const values = [
-      Number.isFinite(tool.guideMinAge) ? `${Math.max(tool.guideMinAge, tool.minAge || 0)}+ · ${lang === "el" ? "Σύσταση οδηγού" : "Guide recommendation"}` : typeof tool.minAge === "number" ? `${tool.minAge}+` : unknown(lang),
+      (lang === "el" ? tool.ageAccessEl : tool.ageAccessEn) || (Number.isFinite(tool.guideMinAge) ? `${Math.max(tool.guideMinAge, tool.minAge || 0)}+ · ${lang === "el" ? "Σύσταση οδηγού" : "Guide recommendation"}` : typeof tool.minAge === "number" ? `${tool.minAge}+` : unknown(lang)),
       greekFact(tool, lang),
       costFact(tool, lang),
       accountFact(tool, lang),

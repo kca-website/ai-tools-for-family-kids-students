@@ -1,0 +1,59 @@
+name: Catalogue evidence audit
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'data.js'
+      - 'greek-support-data.js'
+      - 'accessibility-data.js'
+      - 'september-2026-tool-audit.js'
+      - 'learning-paths-data.js'
+      - 'tools/**'
+      - 'scripts/catalogue-evidence-audit.mjs'
+      - 'qa/scripts/catalogue-public-browser.mjs'
+      - '.github/workflows/catalogue-evidence-audit.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Complete runtime inventory and public links
+        run: node scripts/catalogue-evidence-audit.mjs --strict --network
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: catalogue-evidence-audit
+          path: qa/results/catalogue-audit/
+          if-no-files-found: error
+
+  public-browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --prefix qa --no-audit --no-fund
+        env:
+          PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: '1'
+      - name: Install Chromium
+        working-directory: qa
+        run: npx playwright install --with-deps chromium
+      - name: Build registry inventory
+        run: node scripts/catalogue-evidence-audit.mjs --strict
+      - name: Public browser landing and editor visibility checks
+        run: node qa/scripts/catalogue-public-browser.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: catalogue-public-browser
+          path: qa/results/catalogue-audit/
+          if-no-files-found: error

@@ -8,7 +8,11 @@ window.AITOOLSKIDS_SITE_META = Object.freeze({
   independentSafetyReviewDate: "2026-12-07",
   aiLiteracyCrosswalkDate: "2026-12-05",
   signLanguageConceptCount: 167,
+  // Historical scope of the September accessibility research, not the current catalogue size.
   canonicalToolCount: 43,
+  historicalAccessibilityResearchCount: 43,
+  catalogueInventoryBaseCount: 90,
+  catalogueInventoryRuntimeCount: 93,
   publicAgeRange: "4–18"
 });
 

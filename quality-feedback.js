@@ -22,7 +22,7 @@ function context(){
  return {zone:['primary','middle','high','epal','special','preschool','higher'].includes(zone)?zone:route()==='preschool'?'preschool':'none',grade:/^[a-z0-9_-]{1,8}$/i.test(grade)?grade:'',subject:/^[a-z0-9_-]{1,80}$/i.test(subject)?subject:'',topic:topic&&topic.selectedIndex>0&&topic.selectedIndex<=500?topic.selectedIndex:-1,device:/iPad|Tablet/i.test(ua)?'tablet':/Mobile|Android|iPhone/i.test(ua)?'mobile':ua?'desktop':'unknown',browser:/Edg\//.test(ua)?'edge':/Firefox|FxiOS/.test(ua)?'firefox':/Chrome|CriOS/.test(ua)?'chrome':/Safari/.test(ua)?'safari':'other',lang:isEN()?'en':'el'};
 }
 async function send(feature,kind,rating,reason,auto=false){
- const r=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...context(),feature,kind,rating,reason}),credentials:'same-origin',cache:'no-store',keepalive:auto,signal:auto?undefined:AbortSignal.timeout(12000)});
+ const r=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...(auto?{}:context()),feature,kind,rating,reason}),credentials:'same-origin',cache:'no-store',keepalive:auto,signal:auto||!AbortSignal.timeout?undefined:AbortSignal.timeout(12000)});
  const body=await r.json().catch(()=>({}));if(!r.ok||body.saved!==true)throw Error('not_saved');
 }
 const el=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt)e.textContent=txt;return e};
@@ -66,7 +66,7 @@ function mount(){
  const targetMap=route()==='study'?{'#audioControls':'study-audio','#answerCheckResults':'study-check'}:route()==='teacher'?{'#videoStudio':'teacher-video'}:route()==='preschool'?{'#creatorResults':'preschool-activity'}:{};
  for(const [selector,feature] of Object.entries(targetMap)){const target=document.querySelector(selector);if(!target||target.hidden||target.classList.contains('hidden')||!target.getClientRects().length)continue;const id='a4k-quality-'+feature;if(!document.getElementById(id)){const p=makePanel([feature],true);p.id=id;target.append(p)}}
 }
-function schedule(){if(scheduled)return;scheduled=true;requestAnimationFrame(()=>{scheduled=false;mount()})}
+function schedule(){if(scheduled)return;scheduled=true;setTimeout(()=>{scheduled=false;mount()},120)}
 window.A4KQuality={report:()=>document.getElementById('a4k-quality-page')?.scrollIntoView({block:'center'})};
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount,{once:true});else mount();
 window.addEventListener('popstate',schedule);new MutationObserver(schedule).observe(document.documentElement,{childList:true,subtree:true,attributes:true,attributeFilter:['lang','hidden','class']});

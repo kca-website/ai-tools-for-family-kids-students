@@ -8,3 +8,5 @@
 - Rate limits are best effort per function instance; configure a Vercel firewall rule for distributed abuse protection before public release. Review monthly storage quotas.
 - Monthly filtering and CSV export are implemented. Delete private records older than 90 days in the Vercel storage dashboard (manual until scheduled retention is set up). Email reports remain separate; weekly email digest and automatic deletion are not yet implemented.
 - Browser automatic error monitoring covers only selected same-origin HTTP 429/5xx on browsers exposing PerformanceResourceTiming.responseStatus. No prompt/body/error message is sent. No AI provider is called.
+
+Storage provisioning attempt: Vercel returned HTTP 403 (connector lacks create permission). Do not merge until the owner creates and connects the private store, sets admin key, checks rate-limit and retention, and validates actual writes in preview. The API's HTTP adapter requires live compatibility testing.

@@ -39,7 +39,7 @@ if(mode==='offline'){
     'quality-upgrade-smoke.mjs','brand-case-smoke.mjs','trust-safety-disclosures-smoke.mjs',
     'repository-data-integrity-smoke.mjs','free-tool-catalogue-smoke.mjs','dwrean-educational-tools-smoke.mjs','catalogue-recheck-smoke.mjs',
     'ai-study-source-policy-smoke.mjs',
-    'ai-answer-check.test.cjs','verified-explanation-smoke.mjs',
+    'ai-answer-check.test.cjs','quality-feedback.test.cjs','verified-explanation-smoke.mjs',
     'ai-provider-router-smoke.mjs','gemini-fallback.mjs',
     'whole-section-audio-regression.cjs','audio-provider-fallback.cjs',
     'special-education-data-smoke.mjs','eneegyl-study-grounding-smoke.mjs',

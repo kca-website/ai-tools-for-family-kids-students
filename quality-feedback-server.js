@@ -29,7 +29,8 @@ function validate(b){
   if(b.kind==='automatic'&&!['http-5xx','http-429'].includes(b.reason))return null;
   if(b.kind==='report'&&['none','http-5xx','http-429'].includes(b.reason))return null;
   if(b.kind==='rating'&&['http-5xx','http-429'].includes(b.reason))return null;
-  const safe=(s,max)=>typeof s==='string'&&s.length<=max&&/^[a-z0-9_-]*$/i.test(s)?s:'';
+  const safe=(s,max)=>typeof s==='string'&&s.length<=max&&/^(?:[a-z0-9][a-z0-9_-]*)?$/i.test(s)?s:'';
+  if(b.kind==='automatic')return {feature:b.feature,kind:b.kind,rating:0,reason:b.reason,zone:'none',grade:'',subject:'',topic:-1,device:'unknown',browser:'other',lang:'el'};
   return {feature:b.feature,kind:b.kind,rating:b.rating,reason:b.reason,zone:ZONES.has(b.zone)?b.zone:'none',grade:safe(b.grade,8),subject:safe(b.subject,80),topic:Number.isInteger(b.topic)&&b.topic>=0&&b.topic<=500?b.topic:-1,device:DEVICES.has(b.device)?b.device:'unknown',browser:BROWSERS.has(b.browser)?b.browser:'other',lang:b.lang==='en'?'en':'el'};
 }
 function auth(){

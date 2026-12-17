@@ -1,0 +1,8 @@
+const test=require('node:test'),assert=require('node:assert/strict');
+const handler=require('../quality-feedback-server');
+const valid={feature:'study-audio',kind:'rating',rating:2,reason:'technical',zone:'middle',grade:'b',subject:'physics-b-gymnasiou',topic:4,device:'mobile',browser:'safari',lang:'el'};
+test('valid rating and private path roundtrip',()=>{const r={...handler.validate(valid),at:'2026-12-17T11:00:00.000Z',deployment:'abcdef123456'};assert.deepEqual(handler.parsePath(handler.makePath(r)),r)});
+test('rejects unknown fields and invalid ratings',()=>{assert.equal(handler.validate({...valid,comment:'private'}),null);assert.equal(handler.validate({...valid,rating:6}),null);assert.equal(handler.validate({...valid,feature:'unknown'}),null);assert.equal(handler.validate({...valid,kind:'automatic',rating:0,reason:'technical'}),null)});
+test('filters arbitrary identifiers and does not store raw text',()=>{const x=handler.validate({...valid,subject:'a@example.com',grade:'some private information',topic:999});assert.equal(x.subject,'');assert.equal(x.grade,'');assert.equal(x.topic,-1)});
+test('GET never exposes data',async()=>{let code;const res={setHeader(){},status(s){code=s;return this},json(x){return x}};await handler({method:'GET'},res);assert.equal(code,405)});
+test('admin requires server secret',async()=>{const old=process.env.QUALITY_ADMIN_KEY;delete process.env.QUALITY_ADMIN_KEY;let code;const res={setHeader(){},status(s){code=s;return this},json(x){return x}};try{await handler({method:'POST',headers:{'content-type':'application/json',origin:'https://www.aitools4kids.gr'},body:{action:'list',month:'2026-12'}},res);assert.equal(code,503)}finally{if(old!==undefined)process.env.QUALITY_ADMIN_KEY=old}});

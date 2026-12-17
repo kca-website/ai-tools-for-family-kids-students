@@ -34,6 +34,13 @@ function normalizeToolDisclosure(html) {
 if(!process.argv.includes('--check')){
   fs.rmSync(dest,{recursive:true,force:true});
   fs.mkdirSync(dest,{recursive:true});
-  for(const p of entries){const out=path.join(dest,p);fs.mkdirSync(path.dirname(out),{recursive:true});if(/^tools\/.*\.html$/.test(p))fs.writeFileSync(out,normalizeToolDisclosure(fs.readFileSync(path.join(root,p),'utf8')));else fs.copyFileSync(path.join(root,p),out);}
+  for(const p of entries){const out=path.join(dest,p);fs.mkdirSync(path.dirname(out),{recursive:true});if(p.endsWith('.html')) {
+    let html=fs.readFileSync(path.join(root,p),'utf8');
+    if(/^tools\/.*\.html$/.test(p))html=normalizeToolDisclosure(html);
+    if(!/(?:^|\/)(?:404|privacy-policy|report-error|quality-center|special-education-preview)\.html$/.test(p)){
+      html=html.replace(/<\/body\s*>/i,'<link rel="stylesheet" href="/quality-feedback.css"><script defer src="/quality-feedback.js"></script></body>');
+    }
+    fs.writeFileSync(out,html);
+  } else fs.copyFileSync(path.join(root,p),out);}
 }
 console.log('Public asset manifest: '+entries.length+' explicit files; '+forbidden.size+' server-only root files excluded.');

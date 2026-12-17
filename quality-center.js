@@ -1,0 +1,19 @@
+(function(){'use strict';
+const $=id=>document.getElementById(id),endpoint='/api/study-grounding-audit?quality=1';
+let records=[],generation=0;
+$('month').value=new Date().toISOString().slice(0,7);
+const fields=['at','feature','kind','rating','reason','zone','grade','subject','topic','device','browser','deployment'];
+const label={study:'AI Μελέτη','study-summary':'Περίληψη','study-audio':'Άκουσέ το','study-flashcards':'Flashcards','study-quiz':'Κουίζ μελέτης','study-plan':'Πλάνο μελέτης','study-pdf':'Μελέτη PDF','study-check':'Έλεγχος απάντησης',tutor:'AI Βοήθεια',teacher:'Εκπαιδευτικοί','teacher-worksheet':'Φύλλο εργασίας','teacher-assessment':'Αξιολόγηση','teacher-plan':'Σχέδιο μαθήματος','teacher-video':'Βίντεο',preschool:'Προσχολική','preschool-activity':'Δραστηριότητα','preschool-image':'Εικόνα','preschool-motion':'Κίνηση',play:'Παιχνίδια',practice:'Χάρτης Εξάσκησης',special:'Ειδική εκπαίδευση','sign-language':'Νοηματική'};
+function cellRow(target,values){const tr=document.createElement('tr');for(const value of values){const td=document.createElement('td');td.textContent=String(value??'');tr.append(td)}target.append(tr)}
+function clear(){generation++;records=[];$('dashboard').hidden=true;$('metrics').replaceChildren();$('summary').replaceChildren();$('records').replaceChildren();$('key').value=''}
+function render(){
+ const groups=new Map();let total=0,sum=0,reports=0,errors=0;
+ for(const r of records){const g=groups.get(r.feature)||{count:0,sum:0,report:0,error:0};if(r.kind==='rating'){g.count++;g.sum+=r.rating;total++;sum+=r.rating}else if(r.kind==='report'){g.report++;reports++}else{g.error++;errors++}groups.set(r.feature,g)}
+ $('metrics').replaceChildren();for(const [k,v] of [['Βαθμολογίες',total],['Μέση βαθμολογία',total?(sum/total).toFixed(2)+'/5':'—'],['Αναφορές',reports],['Αυτόματα σφάλματα',errors]]){const p=document.createElement('p');p.textContent=k+': '+v;$('metrics').append(p)}
+ $('summary').replaceChildren();for(const [k,g] of [...groups].sort((a,b)=>b[1].error+b[1].report-a[1].error-a[1].report))cellRow($('summary'),[label[k]||k,g.count?(g.sum/g.count).toFixed(2)+'/5':'—',g.count,g.report,g.error]);
+ $('records').replaceChildren();for(const r of records.slice().sort((a,b)=>b.at.localeCompare(a.at)))cellRow($('records'),fields.map(k=>k==='feature'?label[r[k]]||r[k]:k==='rating'&&!r[k]?'—':k==='topic'&&r[k]<0?'—':r[k]));$('dashboard').hidden=false
+}
+$('login').addEventListener('submit',async e=>{e.preventDefault();const token=$('key').value,month=$('month').value;clear();const run=generation;$('status').textContent='Φόρτωση…';let cursor=null;const data=[];try{for(let i=0;i<20;i++){const r=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json',Authorization:'Bearer '+token},body:JSON.stringify({action:'list',month,cursor}),cache:'no-store'});if(run!==generation)return;if(!r.ok)throw Error(r.status===401?'Λάθος κλειδί.':r.status===503?'Η ιδιωτική αποθήκη ή το κλειδί δεν έχει ρυθμιστεί.':'Αδυναμία φόρτωσης ('+r.status+').');const x=await r.json();data.push(...x.records);cursor=x.cursor;if(!cursor)break}if(run!==generation)return;records=data;render();$('status').textContent=cursor?'Προσοχή: εμφανίζεται μέρος των εγγραφών.':records.length+' εγγραφές.'}catch(err){if(run===generation)$('status').textContent=err.message}});
+$('logout').addEventListener('click',()=>{clear();$('status').textContent='Τα δεδομένα αφαιρέθηκαν από την οθόνη.'});
+$('export').addEventListener('click',()=>{const csv=[fields.join(','),...records.map(r=>fields.map(k=>'"'+String(r[k]??'').replace(/^[=+@\-\t\r]/,m=>"'"+m).replace(/"/g,'""')+'"').join(','))].join('\r\n');const url=URL.createObjectURL(new Blob(['\ufeff',csv],{type:'text/csv;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='quality-'+$('month').value+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)});
+})();

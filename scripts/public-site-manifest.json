@@ -162,6 +162,10 @@
     "privacy-policy.html",
     "pwa-core.js",
     "pwa.js",
+    "quality-center.html",
+    "quality-center.js",
+    "quality-feedback.css",
+    "quality-feedback.js",
     "quiz-data.js",
     "report-error.html",
     "report-link.js",
@@ -389,6 +393,7 @@
     "teacher-web-evidence.js",
     "whole-section-audio-knowledge.js",
     "whole-section-audio.js",
-    "ai-request-security.js"
+    "ai-request-security.js",
+    "quality-feedback-server.js"
   ]
 }

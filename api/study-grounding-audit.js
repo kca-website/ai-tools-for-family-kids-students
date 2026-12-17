@@ -18,6 +18,8 @@ function visibleSectionsFor(subject) {
 }
 
 module.exports = async function handler(req, res) {
+  // Reuse the existing function slot to preserve the Hobby deployment limit.
+  if (req.query?.quality === '1') return require('../quality-feedback-server')(req, res);
   if (req.method !== 'GET') {
     res.setHeader('Allow', 'GET');
     return res.status(405).json({ error: 'method_not_allowed' });

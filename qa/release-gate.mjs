@@ -47,7 +47,7 @@ if(mode==='offline'){
     'phase40-teacher-source-server.mjs','phase41-teacher-online-search-server.mjs',
     'teacher-material-lab-smoke.mjs','preschool-curriculum-smoke.mjs',
     'higher-education-data-smoke.mjs','university-source-contract.cjs',
-    'misconception-evidence-integrity.mjs','study-cache-safety-smoke.mjs','study-tool-picks-smoke.mjs','family-ai-agreement-smoke.mjs'
+    'misconception-evidence-integrity.mjs','study-cache-safety-smoke.mjs','study-tool-picks-smoke.mjs','family-ai-agreement-smoke.mjs','privacy-checker-smoke.mjs'
   ];
   for(const f of staticTests) run(f,['tests/'+f]);
   const qaTests=fs.readdirSync(path.join(root,'qa','tests')).filter(f=>f.endsWith('.mjs'));

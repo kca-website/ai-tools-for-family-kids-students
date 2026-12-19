@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-ch3VXIZS/DYB8Cm+JEvy5Pwmq/YiqtyATIBu3ObPv/w='; style-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; img-src 'none'; font-src 'none'; media-src 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="index,follow">
+<title>Έλεγχος προσωπικών δεδομένων πριν από AI | aitools4kids.gr</title>
+<meta name="description" content="Δωρεάν τοπικός έλεγχος κειμένου για πιθανά προσωπικά δεδομένα πριν από χρήση AI. Χωρίς αποστολή κειμένου, λογαριασμό ή API.">
+<link rel="canonical" href="https://www.aitools4kids.gr/elegxos-aporritou.html">
+<style>
+:root{color-scheme:light;--ink:#172a38;--muted:#43586a;--brand:#175b75;--line:#c3d6e0;--paper:#f3f7fa;--warm:#fff4d9;--warn:#774600}
+*{box-sizing:border-box}body{margin:0;font:1rem/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--paper);color:var(--ink)}a{color:var(--brand);text-underline-offset:3px}header{background:#fff;border-bottom:1px solid var(--line)}.bar,main,footer{max-width:1050px;margin:auto;padding:16px 22px}.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.brand{font-weight:750;text-decoration:none}.lang{display:flex;gap:6px}button{font:inherit;padding:9px 15px;border:1px solid var(--brand);border-radius:8px;cursor:pointer;background:var(--brand);color:#fff;font-weight:650;min-height:44px}button.secondary,.lang button{color:var(--brand);background:#fff}.lang button[aria-pressed=true]{color:#fff;background:var(--brand)}button:disabled{opacity:.55;cursor:not-allowed}button:focus-visible,a:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid #006f9b;outline-offset:3px}.trail{font-size:.92rem;color:var(--muted)}h1{font-size:clamp(1.75rem,4vw,2.7rem);line-height:1.16;margin:18px 0 10px;letter-spacing:-.03em}h2{font-size:1.3rem;margin:0 0 10px;line-height:1.3}p{margin:0 0 12px}.lead{max-width:850px;color:var(--muted)}.warning{border:1px solid #ca9f46;border-radius:12px;background:var(--warm);color:var(--warn);padding:14px 18px;margin:18px 0}.warning strong{display:block}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:20px 0}.panel{border:1px solid var(--line);border-radius:14px;background:#fff;padding:19px;min-width:0}.panel label.mainlabel{font-weight:700;display:block;margin-bottom:8px}textarea{width:100%;min-height:230px;padding:12px;border:1px solid #7893a3;border-radius:8px;background:#fff;color:var(--ink);font:inherit;line-height:1.5;resize:vertical;display:block}textarea[readonly]{background:#f8fafc}.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.small{color:var(--muted);font-size:.88rem}.status{border-radius:8px;padding:9px 12px;background:#eef5f8;margin:0 0 10px}.status:empty{display:none}.counts{margin:8px 0;padding-left:22px}.manual{display:flex;gap:10px;align-items:flex-start;margin:12px 0;font-size:.95rem}.manual input{width:20px;height:20px;flex:none;margin-top:3px}.checklist{padding-left:22px}.checklist li{margin:4px 0}footer{border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}.links{display:flex;gap:16px;flex-wrap:wrap}.skip{position:absolute;left:8px;top:-100px;background:#fff;padding:8px;z-index:3}.skip:focus{top:8px}@media(max-width:720px){.grid{grid-template-columns:1fr}.bar,main,footer{padding:14px}.panel{padding:15px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Μετάβαση στο περιεχόμενο</a>
+<header><div class="bar"><a class="brand" href="/">aitools4kids.gr</a><div class="lang" aria-label="Γλώσσα / Language"><button type="button" class="secondary" id="el" aria-pressed="true" lang="el">Ελληνικά</button><button type="button" class="secondary" id="en" aria-pressed="false" lang="en">English</button></div></div></header>
+<main id="main">
+<div class="trail"><a href="/asfales-ai-gia-paidia.html" data-i18n="back">Ασφαλής χρήση AI</a></div>
+<h1 data-i18n="title">Έλεγξε το κείμενο πριν το στείλεις σε AI</h1>
+<p class="lead" data-i18n="lead">Το εργαλείο εντοπίζει ορισμένες μορφές πιθανών προσωπικών δεδομένων και δημιουργεί ένα αντίγραφο με αντικαταστάσεις. Η επεξεργασία γίνεται στη συσκευή σου, χωρίς αποστολή του κειμένου, λογαριασμό ή API.</p>
+<div class="warning"><strong data-i18n="warnTitle">Δεν είναι εγγύηση ανωνυμοποίησης.</strong><span data-i18n="warn">Ο έλεγχος βασίζεται σε μοτίβα κειμένου. Μπορεί να παραλείψει ονόματα, διευθύνσεις, ευαίσθητα στοιχεία και έμμεσες ταυτοποιήσεις ή να επισημάνει αθώους αριθμούς. Μην χρησιμοποιείς πραγματικά ευαίσθητα αρχεία ή στοιχεία παιδιών για δοκιμή.</span></div>
+<noscript><p>Χρειάζεται JavaScript για τον τοπικό έλεγχο. Χωρίς JavaScript χρησιμοποίησε τη λίστα χειροκίνητου ελέγχου παρακάτω. / JavaScript is required for the local check.</p></noscript>
+<div class="grid">
+<section class="panel" aria-labelledby="inputTitle">
+<h2 id="inputTitle" data-i18n="inputTitle">1. Κείμενο προς έλεγχο</h2>
+<label class="mainlabel" for="original" data-i18n="inputLabel">Κείμενο ή prompt</label>
+<textarea id="original" rows="8" maxlength="50000" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off" data-placeholder="placeholder" aria-describedby="inputHelp"></textarea>
+<p id="inputHelp" class="small" data-i18n="inputHelp">Έως 50.000 χαρακτήρες. Μην επικολλάς κωδικούς, πραγματικά ιατρικά στοιχεία, εμπιστευτικά έγγραφα ή αρχεία μαθητών.</p>
+<div class="toolbar"><button type="button" id="check" data-i18n="check">Έλεγχος κειμένου</button><button type="button" class="secondary" id="example" data-i18n="example">Δοκιμή με παράδειγμα</button><button type="button" class="secondary" id="clear" data-i18n="clear">Καθαρισμός</button></div>
+</section>
+<section class="panel" aria-labelledby="outputTitle">
+<h2 id="outputTitle" data-i18n="outputTitle">2. Αντίγραφο για επανέλεγχο</h2>
+<p id="status" class="status" role="status" aria-live="polite"></p>
+<ul id="counts" class="counts" hidden></ul>
+<label class="mainlabel" for="result" data-i18n="outputLabel">Κείμενο με προτεινόμενες αντικαταστάσεις</label>
+<textarea id="result" rows="8" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off" readonly aria-describedby="resultHelp"></textarea>
+<p id="resultHelp" class="small" data-i18n="resultHelp">Μπορείς να επεξεργαστείς το αντίγραφο. Έλεγξε και όσα δεν εντοπίστηκαν αυτόματα.</p>
+<label class="manual"><input type="checkbox" id="reviewed" disabled><span data-i18n="review">Έκανα χειροκίνητο έλεγχο και αφαίρεσα τις πληροφορίες που δεν χρειάζονται.</span></label>
+<div class="toolbar"><button type="button" id="copy" disabled data-i18n="copy">Αντιγραφή κειμένου</button></div>
+<p class="small" id="copyStatus" role="status"></p>
+</section>
+</div>
+<section class="panel" aria-labelledby="manualTitle">
+<h2 id="manualTitle" data-i18n="manualTitle">Τι πρέπει να ελέγξεις και μόνος σου</h2>
+<ul class="checklist">
+<li data-i18n="m1">Ονόματα παιδιών, συγγενών, εκπαιδευτικών και συμμαθητών, ακόμη και χωρίς ετικέτα «Όνομα».</li>
+<li data-i18n="m2">Σχολείο, τμήμα, διεύθυνση, ημερομηνίες και πληροφορίες που σε συνδυασμό μπορούν να ταυτοποιήσουν κάποιον.</li>
+<li data-i18n="m3">Υγεία, αναπηρία, οικογενειακές πληροφορίες, αξιολογήσεις μαθητών, σύνδεσμοι με ιδιωτικά διακριτικά και κωδικοί.</li>
+<li data-i18n="m4">Εικόνες, έγγραφα, μεταδεδομένα αρχείων και ηχογραφήσεις δεν ελέγχονται από αυτό το εργαλείο.</li>
+</ul>
+<p data-i18n="manualEnd">Αν το κείμενο αφορά μαθητές ή τρίτους, προτίμησε να γράψεις ένα γενικό, φανταστικό παράδειγμα. Το εργαλείο δεν υποκαθιστά τους κανόνες του σχολείου, ούτε αποφασίζει αν είναι νόμιμη ή ασφαλής η χρήση μιας υπηρεσίας.</p>
+</section>
+</main>
+<footer><p data-i18n="footer">Ανεξάρτητο εκπαιδευτικό βοήθημα. Σε αυτό το εργαλείο δεν υπάρχουν analytics, σχόλια, αποθήκευση ή κλήσεις δικτύου από τον κώδικα της ανάλυσης. Ο browser και οι επεκτάσεις του παραμένουν εκτός του ελέγχου μας.</p><div class="links"><a href="/privacy-policy.html" data-i18n="privacy">Πολιτική Απορρήτου</a><a href="/school-ai-use.html" data-i18n="school">Χρήση AI στο σχολείο</a><a href="/study.html" data-i18n="study">AI Μελέτη</a></div></footer>
+<script>
+(function(){
+"use strict";
+const LABELS={
+el:{email:"ΗΛΕΚΤΡΟΝΙΚΟ ΤΑΧΥΔΡΟΜΕΙΟ",phone:"ΤΗΛΕΦΩΝΟ",id:"ΠΙΘΑΝΟΣ ΑΡΙΘΜΟΣ ΤΑΥΤΟΠΟΙΗΣΗΣ",iban:"ΤΡΑΠΕΖΙΚΟΣ ΛΟΓΑΡΙΑΣΜΟΣ",name:"ΟΝΟΜΑ",address:"ΔΙΕΥΘΥΝΣΗ",school:"ΣΧΟΛΕΙΟ",birth:"ΗΜΕΡΟΜΗΝΙΑ ΓΕΝΝΗΣΗΣ",secret:"ΚΩΔΙΚΟΣ Ή ΜΥΣΤΙΚΟ"},
+en:{email:"EMAIL",phone:"PHONE",id:"POSSIBLE IDENTIFIER",iban:"BANK ACCOUNT",name:"NAME",address:"ADDRESS",school:"SCHOOL",birth:"DATE OF BIRTH",secret:"PASSWORD OR SECRET"}
+};
+const rules=[
+["secret",/(?:^|[\s;])(?:κωδικ[όο][ςσ](?:\s+πρ[όο]σβασης)?|συνθηματικ[όο]|password|passphrase|api[ _-]?key|access[ _-]?token|secret)\s*[:=]\s*[^\r\n;]+/gimu],
+["email",/[\p{L}\p{N}._%+-]+@[\p{L}\p{N}.-]+\.[\p{L}]{2,}/gu],
+["iban",/(?<![\p{L}\p{N}])GR(?:[ -]?\d){25}(?!\d)/giu],
+["id",/(?:\bAMKA\b|ΑΜΚΑ|\bAFM\b|ΑΦΜ|\bVAT\b|αριθμ[όο][ςσ]\s+(?:ταυτ[όο]τητας|μητρ[ώω]ου)|(?:national|student|identity)\s+ID)\s*[:=]?\s*(?:[A-ZΑ-Ω]{0,3}[ -]?)?\d(?:[ -]?\d){5,14}(?!\d)/giu],
+["phone",/(?<![\d\p{L}])(?:(?:\+30|0030)[ .-]?)?(?:69|2\d)(?:[ .-]?\d){8}(?!\d)/gu],
+["id",/(?<![\d\p{L}])\d{11}(?![\d\p{L}])/gu],
+["name",/(?:^|[\s;])(?:ονοματεπ[ώω]νυμο|[όο]νομα(?:\s+(?:μαθητ[ήη]|μαθ[ήη]τριας))?|επ[ώω]νυμο|full\s+name|student\s+name|name)\s*[:=]\s*[^\r\n;]+/gimu],
+["address",/(?:^|[\s;])(?:διε[ύυ]θυνση(?:\s+κατοικ[ίι]ας)?|οδ[όο][ςσ]|address|street)\s*[:=]\s*[^\r\n;]+/gimu],
+["school",/(?:^|[\s;])(?:σχολε[ίι]ο|σχολικ[ήη]\s+μον[άα]δα|school(?:\s+name)?)\s*[:=]\s*[^\r\n;]+/gimu],
+["birth",/(?:^|[\s;])(?:ημ(?:ερομην[ίι]α)?\.?\s+γ[έε]ννησης|date\s+of\s+birth|DOB)\s*[:=]\s*[^\r\n;]+/gimu]
+];
+const MAX=50000;
+function analyze(value,lang="el"){
+ const input=String(value??"");if(input.length>MAX)throw new RangeError("limit");
+ const labels=LABELS[lang]||LABELS.el;
+ const candidates=[];
+ for(const [type,expression] of rules){
+  const re=new RegExp(expression.source,expression.flags);
+  for(const match of input.matchAll(re)){
+   // Preserve the delimiter before a labelled field.
+   const trim=/^[\s;]/u.test(match[0])?1:0;
+   candidates.push({type,start:match.index+trim,end:match.index+match[0].length});
+  }
+ }
+ // Prefer the longest matching field at the same or earlier offset. Merge overlaps
+ // so that no suffix of an overlapping candidate inadvertently survives.
+ candidates.sort((a,b)=>a.start-b.start||b.end-a.end);
+ const spans=[];
+ for(const m of candidates){
+   const last=spans.at(-1);
+   if(last&&m.start<last.end){last.end=Math.max(last.end,m.end);continue}
+   spans.push({...m});
+ }
+ let cursor=0,out="";const counts={};
+ for(const m of spans){out+=input.slice(cursor,m.start)+"["+labels[m.type]+"]";cursor=m.end;counts[m.type]=(counts[m.type]||0)+1}
+ out+=input.slice(cursor);
+ return {text:out,counts,total:spans.length};
+}
+if(typeof module==="object"&&module.exports){module.exports={analyze,MAX};return}
+const T={
+el:{skip:"Μετάβαση στο περιεχόμενο",back:"Ασφαλής χρήση AI",title:"Έλεγξε το κείμενο πριν το στείλεις σε AI",lead:"Το εργαλείο εντοπίζει ορισμένες μορφές πιθανών προσωπικών δεδομένων και δημιουργεί ένα αντίγραφο με αντικαταστάσεις. Η επεξεργασία γίνεται στη συσκευή σου, χωρίς αποστολή του κειμένου, λογαριασμό ή API.",warnTitle:"Δεν είναι εγγύηση ανωνυμοποίησης.",warn:"Ο έλεγχος βασίζεται σε μοτίβα κειμένου. Μπορεί να παραλείψει ονόματα, διευθύνσεις, ευαίσθητα στοιχεία και έμμεσες ταυτοποιήσεις ή να επισημάνει αθώους αριθμούς. Μην χρησιμοποιείς πραγματικά ευαίσθητα αρχεία ή στοιχεία παιδιών για δοκιμή.",inputTitle:"1. Κείμενο προς έλεγχο",inputLabel:"Κείμενο ή prompt",placeholder:"Πληκτρολόγησε ή επικόλλησε ένα κείμενο…",inputHelp:"Έως 50.000 χαρακτήρες. Μην επικολλάς κωδικούς, πραγματικά ιατρικά στοιχεία, εμπιστευτικά έγγραφα ή αρχεία μαθητών.",check:"Έλεγχος κειμένου",example:"Δοκιμή με παράδειγμα",clear:"Καθαρισμός",outputTitle:"2. Αντίγραφο για επανέλεγχο",outputLabel:"Κείμενο με προτεινόμενες αντικαταστάσεις",resultHelp:"Μπορείς να επεξεργαστείς το αντίγραφο. Έλεγξε και όσα δεν εντοπίστηκαν αυτόματα.",review:"Έκανα χειροκίνητο έλεγχο και αφαίρεσα τις πληροφορίες που δεν χρειάζονται.",copy:"Αντιγραφή κειμένου",manualTitle:"Τι πρέπει να ελέγξεις και μόνος σου",m1:"Ονόματα παιδιών, συγγενών, εκπαιδευτικών και συμμαθητών, ακόμη και χωρίς ετικέτα «Όνομα».",m2:"Σχολείο, τμήμα, διεύθυνση, ημερομηνίες και πληροφορίες που σε συνδυασμό μπορούν να ταυτοποιήσουν κάποιον.",m3:"Υγεία, αναπηρία, οικογενειακές πληροφορίες, αξιολογήσεις μαθητών, σύνδεσμοι με ιδιωτικά διακριτικά και κωδικοί.",m4:"Εικόνες, έγγραφα, μεταδεδομένα αρχείων και ηχογραφήσεις δεν ελέγχονται από αυτό το εργαλείο.",manualEnd:"Αν το κείμενο αφορά μαθητές ή τρίτους, προτίμησε να γράψεις ένα γενικό, φανταστικό παράδειγμα. Το εργαλείο δεν υποκαθιστά τους κανόνες του σχολείου, ούτε αποφασίζει αν είναι νόμιμη ή ασφαλής η χρήση μιας υπηρεσίας.",footer:"Ανεξάρτητο εκπαιδευτικό βοήθημα. Σε αυτό το εργαλείο δεν υπάρχουν analytics, σχόλια, αποθήκευση ή κλήσεις δικτύου από τον κώδικα της ανάλυσης. Ο browser και οι επεκτάσεις του παραμένουν εκτός του ελέγχου μας.",privacy:"Πολιτική Απορρήτου",school:"Χρήση AI στο σχολείο",study:"AI Μελέτη",empty:"Πρόσθεσε πρώτα κείμενο.",none:"Δεν βρέθηκε κάποιο από τα γνωστά μοτίβα. Αυτό δεν σημαίνει ότι το κείμενο είναι ασφαλές.",found:n=>`Βρέθηκαν ${n} πιθανές αναφορές. Έλεγξε το αντίγραφο.`,copied:"Αντιγράφηκε.",copyFail:"Επίλεξε το κείμενο και αντέγραψέ το χειροκίνητα.",long:"Το κείμενο είναι πολύ μεγάλο.",exampleText:"Ονοματεπώνυμο: Δοκιμαστικός Μαθητής\nEmail: student@example.invalid\nΣχολείο: Φανταστικό σχολείο\nΘέλω μια υπόδειξη για τα κλάσματα."},
+en:{skip:"Skip to content",back:"Safer AI use",title:"Check your text before sending it to AI",lead:"This tool detects some patterns of possible personal information and creates a copy with replacements. Processing happens on your device, without transmitting the text, an account or an API.",warnTitle:"Not a guarantee of anonymisation.",warn:"The check uses text patterns. It may miss names, addresses, sensitive details and indirect identifiers, or flag ordinary numbers. Do not use real sensitive files or children's information for testing.",inputTitle:"1. Text to check",inputLabel:"Text or prompt",placeholder:"Type or paste text…",inputHelp:"Up to 50,000 characters. Do not paste passwords, real medical information, confidential documents or student files.",check:"Check text",example:"Try an example",clear:"Clear",outputTitle:"2. Copy to review",outputLabel:"Text with suggested replacements",resultHelp:"You can edit the copy. Look for anything the automatic check missed.",review:"I manually reviewed the text and removed unnecessary information.",copy:"Copy text",manualTitle:"What to check yourself",m1:"Names of children, relatives, teachers and classmates, even without a “Name” label.",m2:"School, class, address, dates and details that could identify someone when combined.",m3:"Health, disability, family information, student assessments, links with private tokens and passwords.",m4:"Images, documents, file metadata and recordings are not checked by this tool.",manualEnd:"If the text concerns learners or other people, use a general fictional example instead. This tool does not replace school rules or determine whether a service is safe or lawful to use.",footer:"Independent educational aid. This tool has no analytics, feedback, storage or network calls from the analysis code. Your browser and extensions remain outside our control.",privacy:"Privacy policy",school:"AI use at school",study:"AI Study",empty:"Add text first.",none:"None of the known patterns were found. This does not mean the text is safe.",found:n=>`Found ${n} possible references. Review the copy.`,copied:"Copied.",copyFail:"Select the text and copy it manually.",long:"The text is too long.",exampleText:"Full name: Example Student\nEmail: student@example.invalid\nSchool: Fictional school\nGive me a hint about fractions."}
+};
+let lang="el",hasResult=false;
+const $=id=>document.getElementById(id);
+function clearResult(){$("result").value="";$("result").readOnly=true;$("counts").replaceChildren();$("counts").hidden=true;$("status").textContent="";$("copyStatus").textContent="";$("reviewed").checked=false;$("reviewed").disabled=true;$("copy").disabled=true;hasResult=false}
+function clearAll(){$("original").value="";$("example").disabled=false;clearResult()}
+function setLanguage(next){lang=next;document.documentElement.lang=lang;for(const e of document.querySelectorAll("[data-i18n]"))e.textContent=T[lang][e.dataset.i18n];$("original").placeholder=T[lang].placeholder;$("el").setAttribute("aria-pressed",String(lang==="el"));$("en").setAttribute("aria-pressed",String(lang==="en"));clearResult()}
+function syncCopy(){$("copy").disabled=!hasResult||!$("reviewed").checked||!$("result").value.trim()}
+function run(){
+ clearResult();const value=$("original").value;
+ if(!value.trim()){$("status").textContent=T[lang].empty;return}
+ if(value.length>MAX){$("status").textContent=T[lang].long;return}
+ const a=analyze(value,lang);$("result").value=a.text;$("result").readOnly=false;
+ $("status").textContent=a.total?T[lang].found(a.total):T[lang].none;
+ for(const [k,n] of Object.entries(a.counts)){const li=document.createElement("li");li.textContent=LABELS[lang][k]+": "+n;$("counts").append(li)}
+ $("counts").hidden=!a.total;hasResult=true;$("reviewed").disabled=false;
+}
+$("el").addEventListener("click",()=>setLanguage("el"));
+$("en").addEventListener("click",()=>setLanguage("en"));
+$("original").addEventListener("input",clearResult);
+$("check").addEventListener("click",run);
+$("example").addEventListener("click",()=>{if($("original").value.trim())return;$("original").value=T[lang].exampleText;$("example").disabled=true;run()});
+$("original").addEventListener("input",()=>{$("example").disabled=!!$("original").value.trim()});
+$("clear").addEventListener("click",()=>{clearAll();$("example").disabled=false;$("original").focus()});
+$("result").addEventListener("input",()=>{$("reviewed").checked=false;$("copyStatus").textContent="";syncCopy()});
+$("reviewed").addEventListener("change",syncCopy);
+$("copy").addEventListener("click",async()=>{if($("copy").disabled)return;try{await navigator.clipboard.writeText($("result").value);$("copyStatus").textContent=T[lang].copied}catch(_){$("result").focus();$("result").select();$("copyStatus").textContent=T[lang].copyFail}});
+window.addEventListener("pagehide",clearAll);
+setLanguage("el");
+})();
+</script>
+</body>
+</html>

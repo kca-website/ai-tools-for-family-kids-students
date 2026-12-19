@@ -28,7 +28,7 @@
 
     #adultTools,#pendingTools{margin-top:30px}.tools-advanced{margin:0 0 24px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:#fff}.tools-advanced summary{cursor:pointer;font-weight:800}.tools-advanced p{color:var(--muted);font-size:.87rem;margin:10px 0}.tools-facets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:end}.tools-facets label{display:grid;gap:5px;font-weight:700;font-size:.85rem;min-width:0}.tools-facets select{min-width:0;width:100%;border:1px solid var(--line);border-radius:8px;padding:9px;background:#fff;font:inherit}.tools-facets button{justify-content:center;cursor:pointer}.tool-card .tool-card__age-note,.tool-card .tool-card__account,.tool-card .tool-card__access,.tool-card .tool-card__risk{font-size:.82rem;margin-top:8px;overflow-wrap:anywhere}.tool-card .tool-card__risk{color:#8f2d10;font-weight:700}.tool-card .tool-card__restrictions{font-size:.82rem;color:#824019;font-weight:700;margin-top:8px}.tool-card__tag{max-width:65%;overflow-wrap:anywhere}.tools-advanced :focus-visible{outline:2px solid #1d5d8c;outline-offset:3px}
     @media(max-width:740px){.tools-facets{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.tools-facets{grid-template-columns:1fr}}
-  </style>
+  .tools-register-control{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}.tools-register-control button[aria-pressed=true]{background:#1d5d8c;color:white}.limits-record{padding:16px;border:1px solid var(--line);border-radius:12px;background:white;margin:10px 0}.limits-record h3{margin:0 0 8px;font-size:1.12rem}.limits-record dl{margin:0;display:grid;grid-template-columns:minmax(110px,.6fr) minmax(0,2fr);gap:8px 14px}.limits-record dt{font-weight:750}.limits-record dd{margin:0;overflow-wrap:anywhere}.limits-record ul{margin:0;padding-left:1.2em}.limits-record a{overflow-wrap:anywhere}@media(max-width:600px){.limits-record dl{grid-template-columns:1fr;gap:4px}.limits-record dd{margin-bottom:8px}}[hidden]{display:none!important}</style>
   <link rel="stylesheet" href="/site-chrome.css">
   <script defer src="/site-chrome.js"></script>
 <meta property="og:title" content="Εργαλεία | aitools4kids.gr">
@@ -88,6 +88,15 @@
       <button id="resetFacets" class="tools-btn" type="button" data-el="Καθαρισμός φίλτρων" data-en="Clear filters">Καθαρισμός φίλτρων</button>
     </div>
   </details>
+  <div class="tools-register-control">
+    <button id="limitationsToggle" class="tools-btn" type="button" aria-pressed="false" aria-controls="limitationsRegister" data-el="Προβολή περιορισμών και πηγών" data-en="View limitations and sources">Προβολή περιορισμών και πηγών</button>
+    <button id="limitationsExport" class="tools-btn" type="button" hidden data-el="Λήψη ορατών εγγραφών (JSON)" data-en="Download visible records (JSON)">Λήψη ορατών εγγραφών (JSON)</button>
+  </div>
+  <section id="limitationsRegister" class="tools-section" hidden aria-labelledby="limitationsTitle">
+    <h2 id="limitationsTitle" data-el="Περιορισμοί και πηγές εργαλείων" data-en="Tool limitations and sources">Περιορισμοί και πηγές εργαλείων</h2>
+    <p data-el="Τα στοιχεία προέρχονται από τον υπάρχοντα κατάλογο. Οι ημερομηνίες αφορούν καταγεγραμμένες πηγές, όχι νέο πλήρη επανέλεγχο. Η απουσία τεκμηρίωσης δεν σημαίνει ότι το εργαλείο είναι ασφαλές ή ότι δεν έχει περιορισμούς." data-en="These records come from the existing catalogue. Review dates refer to recorded evidence, not a new complete audit. Missing evidence does not mean a tool is safe or unrestricted.">Τα στοιχεία προέρχονται από τον υπάρχοντα κατάλογο. Οι ημερομηνίες αφορούν καταγεγραμμένες πηγές, όχι νέο πλήρη επανέλεγχο. Η απουσία τεκμηρίωσης δεν σημαίνει ότι το εργαλείο είναι ασφαλές ή ότι δεν έχει περιορισμούς.</p>
+    <p id="limitationsCount" aria-live="polite"></p><div id="limitationsList"></div>
+  </section>
   <p id="catalogueEmpty" role="status" hidden data-el="Δεν βρέθηκαν εργαλεία με αυτά τα φίλτρα. Δοκίμασε άλλες επιλογές." data-en="No tools match these filters. Try different options.">Δεν βρέθηκαν εργαλεία με αυτά τα φίλτρα. Δοκίμασε άλλες επιλογές.</p>
 
   <section class="tools-section" id="builtinSection">
@@ -246,8 +255,21 @@ function matchesAge(f,age,id){
  if(id==='khan-academy-kids'&&n>8)return false;
  return true;
 }
+
+// Public limitations register: only existing reviewed catalogue evidence. No inferred safety.
+function limitationRecord(id,name,f=catalogueFacts(id)){
+ const t=f.t||{},sa=t.independentSafety||{},rawSources=[...(Array.isArray(t.sourceRecheck?.sources)?t.sourceRecheck.sources:[]),...(Array.isArray(t.nutritionSources)?t.nutritionSources:[]),t.auditSource,sa.url];
+ const sources=[...new Set(rawSources.filter(x=>typeof x==='string'&&/^https?:\/\/[^\s]+$/i.test(x)))];
+ const age=langText(t.guideAgeNoteEl||t.ageAccessEl||t.minAgeNote||f.ageNote.el,t.guideAgeNoteEn||t.ageAccessEn||t.minAgeNoteEn||f.ageNote.en);
+ return {id,name,guidePath:'/tools/'+id+'.html',age,restriction:f.restriction,account:f.accountNote,cost:f.costNote,
+  privacy:langText(t.privacyReviewEl||'Δεν έχει καταγραφεί ειδικός έλεγχος απορρήτου στο μητρώο.',t.privacyReviewEn||'No dedicated privacy review recorded in the registry.'),
+  accessibility:accessibilityLabels[f.access]||unknown,
+  risk:{rating:f.risk,scope:sa.scope||null,policy:langText(sa.policyEl||(f.risk==='unknown'?'Δεν υπάρχει καταγεγραμμένη ανεξάρτητη εκτίμηση για αυτό το πεδίο.':'Δεν υπάρχει ειδική σύσταση στο μητρώο.'),sa.policyEn||(f.risk==='unknown'?'No recorded independent assessment for this scope.':'No specific recommendation in the registry.'))},
+  sourceReview:t.sourceRecheck?.date||null,sourceScope:t.sourceRecheck?.scope||null,sources};
+}
 const externalGrid=document.getElementById('externalGrid');
 const factsByCard=new Map();
+const limitationsByCard=new Map();
 function bilingual(el,labels){el.dataset.el=labels.el;el.dataset.en=labels.en;el.textContent=labels.el;return el;}
 function cardLine(card,cls,labels){const line=bilingual(document.createElement('p'),labels);line.className=cls;card.insertBefore(line,card.querySelector('.tool-card__go'));return line;}
 externalTools.forEach(([name,file,tags,desc,descEn])=>{
@@ -274,36 +296,75 @@ externalTools.forEach(([name,file,tags,desc,descEn])=>{
  const access=accessibilityLabels[facts.access]||unknown;
  cardLine(a,'tool-card__access',langText('Προσβασιμότητα: '+access.el,'Accessibility: '+access.en));
  if(id==='digital-tutoring'){a.id='digital-tutoring-card';bilingual(a.querySelector('h3'),langText('Ψηφιακό Φροντιστήριο (ΥΠΑΙΘΑ)','Public Digital Tutoring (Greek Ministry)'));}
- (facts.unavailable?document.getElementById('pendingGrid'):facts.adult||facts.school?document.getElementById('adultGrid'):externalGrid).appendChild(a);factsByCard.set(a,facts);
+ (facts.unavailable?document.getElementById('pendingGrid'):facts.adult||facts.school?document.getElementById('adultGrid'):externalGrid).appendChild(a);factsByCard.set(a,facts);limitationsByCard.set(a,limitationRecord(id,name,facts));
 });
 let activeFilter='all';
+let showLimitations=false;
 const search=document.getElementById('toolSearch');
 const filterBtns=[...document.querySelectorAll('.tools-filter button')];
 const facets=['ageFilter','accountFilter','costFilter','riskFilter','accessFilter'].map(id=>document.getElementById(id));
 for(let age=4;age<=18;age++){const o=document.createElement('option');o.value=String(age);o.textContent=age===18?'18+':String(age);facets[0].appendChild(o);}
 const allCards=()=>[...document.querySelectorAll('.tool-card')];
+
+function renderLimitations(records,en){
+ const list=document.getElementById('limitationsList');list.replaceChildren();
+ const lang=en?'en':'el';
+ document.getElementById('limitationsCount').textContent=en?records.length+' tool records shown':records.length+' εγγραφές εργαλείων';
+ document.getElementById('limitationsExport').disabled=!records.length;
+ for(const r of records){
+  const card=document.createElement('article');card.className='limits-record';
+  const heading=document.createElement('h3'),link=document.createElement('a');link.href=r.guidePath;link.textContent=r.name;heading.append(link);card.append(heading);
+  const dl=document.createElement('dl');
+  function row(label,value){const dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=label;if(typeof value==='string')dd.textContent=value;else dd.append(value);dl.append(dt,dd)}
+  row(en?'Age and conditions':'Ηλικία και όροι',r.age[lang]);
+  if(r.restriction)row(en?'Restriction':'Περιορισμός',r.restriction[lang]);
+  row(en?'Access':'Πρόσβαση',r.account[lang]);row(en?'Cost':'Κόστος',r.cost[lang]);row(en?'Privacy evidence':'Στοιχεία απορρήτου',r.privacy[lang]);row(en?'Accessibility evidence':'Στοιχεία προσβασιμότητας',r.accessibility[lang]);
+  if(r.risk.rating!=='unknown')row(en?'Independent risk assessment':'Ανεξάρτητη αξιολόγηση', (riskLabels[r.risk.rating]?.[lang]||r.risk.rating)+(r.risk.scope?' · '+r.risk.scope:'')+'. '+r.risk.policy[lang]);
+  else row(en?'Independent risk assessment':'Ανεξάρτητη αξιολόγηση',r.risk.policy[lang]);
+  row(en?'Scoped source review':'Μερικός επανέλεγχος πηγών',r.sourceReview||unknown[lang]);
+  if(r.sources.length){const ul=document.createElement('ul');for(const url of r.sources){const li=document.createElement('li'),a=document.createElement('a');a.href=url;a.textContent=url;a.target='_blank';a.rel='noopener noreferrer';li.append(a);ul.append(li)}row(en?'Recorded source links':'Καταγεγραμμένες πηγές',ul)}else row(en?'Recorded source links':'Καταγεγραμμένες πηγές',unknown[lang]);
+  card.append(dl);list.append(card);
+ }
+}
+function visibleLimitations(){return [...limitationsByCard].filter(([card])=>!card.hidden).map(([,record])=>record)}
 function applyFilters(){
  const q=search.value.trim().toLowerCase(),[age,account,cost,risk,access]=facets.map(el=>el.value);
  const hasFacets=facets.some(el=>el.value);
  let visibleExternal=0,visibleAny=0;
  allCards().forEach(card=>{
    const f=factsByCard.get(card),tags=(card.dataset.tags||'').split(' ');
-   const hay=((card.dataset.search||'')+' '+card.textContent).toLowerCase();
+   const extra=showLimitations&&limitationsByCard.has(card)?JSON.stringify(limitationsByCard.get(card)):'';
+   const hay=((card.dataset.search||'')+' '+card.textContent+' '+extra).toLowerCase();
    const facetOk=!hasFacets||!!f&&matchesAge(f,age,card.dataset.toolId)&&(!account||f.account===account)&&(!cost||f.cost===cost)&&(!risk||f.risk===risk)&&(!access||f.access===access);
    const show=(activeFilter==='all'||tags.includes(activeFilter))&&(!q||hay.includes(q))&&facetOk;
    card.hidden=!show;if(show){visibleAny++;if(f)visibleExternal++;}
  });
  const en=document.documentElement.lang==='en';
  document.getElementById('toolCount').textContent=en?visibleExternal+' external tools shown':visibleExternal+' εξωτερικά εργαλεία εμφανίζονται';
- document.getElementById('builtinSection').hidden=!document.querySelector('#builtinGrid .tool-card:not([hidden])');
- document.getElementById('externalSection').hidden=!visibleExternal;
+ document.getElementById('builtinSection').hidden=showLimitations||!document.querySelector('#builtinGrid .tool-card:not([hidden])');
+ document.getElementById('externalSection').hidden=showLimitations||!visibleExternal;
  for(const [section,grid] of [['learnerTools','externalGrid'],['adultTools','adultGrid'],['pendingTools','pendingGrid']])document.getElementById(section).hidden=!document.querySelector('#'+grid+' .tool-card:not([hidden])');
- document.getElementById('catalogueEmpty').hidden=visibleAny>0;
+ document.getElementById('catalogueEmpty').hidden=showLimitations?visibleExternal>0:visibleAny>0;
+ document.getElementById('limitationsRegister').hidden=!showLimitations;
+ document.getElementById('limitationsExport').hidden=!showLimitations;
+ if(showLimitations)renderLimitations(visibleLimitations(),en);
 }
 filterBtns.forEach(btn=>{btn.setAttribute('aria-pressed',String(btn.classList.contains('active')));btn.addEventListener('click',()=>{filterBtns.forEach(b=>{b.classList.toggle('active',b===btn);b.setAttribute('aria-pressed',String(b===btn));});activeFilter=btn.dataset.filter;applyFilters();});});
 search.addEventListener('input',applyFilters);
 facets.forEach(el=>el.addEventListener('change',applyFilters));
 document.getElementById('resetFacets').addEventListener('click',()=>{facets.forEach(el=>el.value='');search.value='';filterBtns.find(btn=>btn.dataset.filter==='all').click();});
+document.getElementById('limitationsToggle').addEventListener('click',()=>{
+ showLimitations=!showLimitations;
+ const toggle=document.getElementById('limitationsToggle');toggle.setAttribute('aria-pressed',String(showLimitations));
+ toggle.dataset.el=showLimitations?'Επιστροφή στον κατάλογο':'Προβολή περιορισμών και πηγών';
+ toggle.dataset.en=showLimitations?'Return to catalogue':'View limitations and sources';
+ toggle.textContent=toggle.dataset[document.documentElement.lang==='en'?'en':'el'];applyFilters();
+});
+document.getElementById('limitationsExport').addEventListener('click',()=>{
+ const records=visibleLimitations();if(!records.length)return;
+ const payload={schemaVersion:1,scope:'Recorded catalogue evidence; not a new audit or a safety certification.',records};
+ const url=URL.createObjectURL(new Blob([JSON.stringify(payload,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='aitools4kids-tool-limitations.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
+});
 applyFilters();
 function setLang(lang){
  document.documentElement.lang=lang;

@@ -140,5 +140,5 @@
     if (initialSearch) search.value = initialSearch.slice(0, 120);
   } catch (_error) {}
   renderCards();
-  try { if (localStorage.getItem("aitools4kids_lang") === "en") setLang("en"); } catch (_error) {}
+  try { const requestedLang = new URLSearchParams(location.search).get("lang"); if (requestedLang === "el" || requestedLang === "en") setLang(requestedLang); else if (localStorage.getItem("aitools4kids_lang") === "en") setLang("en"); } catch (_error) {}
 })();

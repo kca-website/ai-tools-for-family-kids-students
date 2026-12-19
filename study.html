@@ -198,9 +198,9 @@
               <button class="v9i v9i-copy" id="copyStudyResult" type="button" data-el="Αντιγραφή" data-en="Copy">Αντιγραφή</button>
             </div>
             <div id="altAi" class="alt-ai hidden">
-              <h4 data-el="Άλλα AI που αξίζει να δοκιμάσεις για αυτή τη δουλειά" data-en="Other AI tools worth trying for this task">Άλλα AI που αξίζει να δοκιμάσεις για αυτή τη δουλειά</h4>
+              <h4 data-el="Συμπληρωματικά εργαλεία μελέτης" data-en="Complementary study tools">Συμπληρωματικά εργαλεία μελέτης</h4>
               <div id="altAiGrid" class="alt-ai-grid"></div>
-              <div class="alt-ai-note" data-el="Εξωτερικά και ανεξάρτητα εργαλεία. Μπορεί να απαιτούν λογαριασμό ή να έχουν δωρεάν και επί πληρωμή δυνατότητες." data-en="External, independent tools. They may require an account or include free and paid features.">Εξωτερικά και ανεξάρτητα εργαλεία. Μπορεί να απαιτούν λογαριασμό ή να έχουν δωρεάν και επί πληρωμή δυνατότητες.</div>
+              <div class="alt-ai-note" data-el="Εξωτερικά εργαλεία, όχι απαραίτητα AI. Οι στοχευμένες δραστηριότητες είναι προτάσεις του οδηγού, όχι επίσημη έγκριση ή πλήρης κάλυψη της ύλης. Μην κοινοποιείς προσωπικά δεδομένα." data-en="External tools, not necessarily AI. Unit activities are guide suggestions, not official endorsement or full curriculum coverage. Do not share personal data.">Εξωτερικά εργαλεία, όχι απαραίτητα AI. Οι στοχευμένες δραστηριότητες είναι προτάσεις του οδηγού, όχι επίσημη έγκριση ή πλήρης κάλυψη της ύλης. Μην κοινοποιείς προσωπικά δεδομένα.</div>
             </div>
           </div>
         </div>
@@ -959,9 +959,15 @@
     if(!P){ $('altAiGrid').replaceChildren(); $('altAi').classList.add('hidden'); return; }
     // Reviewed catalog tools, filtered by the student's age (never below the age a tool's terms allow).
     const sel=$('subject');
-    const items=P.pick({action,zone:$('zone').value,grade:$('grade').value,subject:sel.value,subjectLabel:sel.selectedOptions?.[0]?.textContent||'',lang});
-    const badge=x=>(x.age?x.age+'+':(lang==='en'?'All ages':'Όλες οι ηλικίες'))+(x.parent?(lang==='en'?' · account by a parent':' · λογαριασμός από γονέα'):'');
-    $('altAiGrid').innerHTML=items.map(x=>'<a class="alt-ai-card" data-tool="'+esc(x.id)+'" href="'+esc(x.url)+'" target="_blank" rel="noopener noreferrer"><strong>'+esc(x.name)+'</strong><span>'+esc(x.desc)+'</span><small class="alt-ai-age">'+esc(badge(x))+'</small></a>').join('');
+    const topic=$('topicPick').selectedOptions?.[0]?.dataset?.label||'';
+    const canonicalSubject=selectedSubjectId();
+    const verifiedUnit=!!(topic && $('topicPick').value && !$('topicCustom').value.trim() && !isEpal() && !attached?.text &&
+      ['middle','high'].includes($('zone').value) &&
+      [sel.value,canonicalSubject].some(id=>window.AITOOLSKIDS_SECONDARY_GROUNDING_AVAILABILITY?.has?.(id,topic)));
+    const items=P.pick({action,zone:$('zone').value,grade:$('grade').value,subject:sel.value,subjectLabel:sel.selectedOptions?.[0]?.textContent||'',topic,canonicalSubject,verifiedUnit,lang});
+    const badge=x=>(x.age?(lang==='en'?'Guide age: ':'Ηλικία οδηγού: ')+x.age+'+':(lang==='en'?'No fixed age recorded':'Δεν έχει καταχωριστεί σταθερό όριο'))+(x.parent?(lang==='en'?' · account by a parent':' · λογαριασμός από γονέα'):'');
+    const alignment=x=>x.alignment==='unit'?(lang==='en'?'Activity for the selected unit':'Δραστηριότητα για την επιλεγμένη ενότητα'):x.alignment==='subject'?(lang==='en'?'General subject suggestion':'Γενική πρόταση για το μάθημα'):(lang==='en'?'General study suggestion':'Γενική πρόταση μελέτης');
+    $('altAiGrid').innerHTML=items.map(x=>'<a class="alt-ai-card" data-tool="'+esc(x.id)+'" href="'+esc(x.url)+'" target="_blank" rel="noopener noreferrer"><small class="alt-ai-age">'+esc(alignment(x))+'</small><strong>'+esc(x.name)+'</strong><span>'+esc(x.desc)+'</span><small class="alt-ai-age">'+esc(badge(x))+'</small></a>').join('');
     $('altAi').classList.toggle('hidden',!items.length);
   }
 

@@ -56,3 +56,17 @@ const route=config.headers.find(x=>x.source==="/elegxos-aporritou.html");
 assert.ok(route);
 const policy=route.headers.find(x=>x.key==="Content-Security-Policy").value;
 assert.equal(policy,html.match(/<meta http-equiv="Content-Security-Policy" content="([^"]+)"/)[1]+"; frame-ancestors 'none'");
+
+assert.match(html, /<meta property="og:image" content="https:\/\/www\.aitools4kids\.gr\/social-preview-20260926\.png">/);
+assert.match(html, /<meta name="twitter:card" content="summary_large_image">/);
+const sitemap=fs.readFileSync(new URL("../sitemap.xml",import.meta.url),"utf8");
+assert.ok(sitemap.includes("<loc>https://www.aitools4kids.gr/elegxos-aporritou.html</loc>"));
+for(const page of ["school-ai-use.html","en/school-ai-use.html"]){
+ const school=fs.readFileSync(new URL("../"+page,import.meta.url),"utf8");
+ assert.ok(school.includes('href="#schoolToolkit"') && school.includes('id="schoolToolkit"'),page);
+ assert.equal((school.match(/class="kit-fields"/g)||[]).length,2,page);
+ const section=school.split('id="schoolToolkit"')[1].split("</section>")[0];
+ assert.equal((section.match(/<details>/g)||[]).length,3,page);
+ assert.doesNotMatch(section,/<(?:form|input|textarea|script)\b/,page);
+ assert.ok(section.includes("https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-4"),page);
+}

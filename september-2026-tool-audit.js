@@ -220,6 +220,9 @@
   // Retain original audit dates; newer scoped facts take precedence over historical patches.
   if(typeof applyDecemberToolRecheck === 'function') Object.values(TOOLS).forEach(applyDecemberToolRecheck);
 
+  // Catalogue consumes the reviewed records without starting homepage UI enrichment.
+  if (document.currentScript?.hasAttribute("data-catalogue-data-only")) return;
+
   function language(){
     return document.documentElement.lang === "en" ? "en" : "el";
   }

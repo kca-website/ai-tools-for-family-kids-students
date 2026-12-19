@@ -33,7 +33,7 @@
 
   const COPY = {
     el: {
-      subtitle: "Δες πού χρειάζεται λίγο περισσότερη εξάσκηση ο μαθητής, μελέτησε με βάση τη σχολική ύλη και βρες το σωστό AI για κάθε ανάγκη. Για μαθητές 6–18, γονείς και εκπαιδευτικούς.",
+      subtitle: "Δες πού χρειάζεται λίγο περισσότερη εξάσκηση ο μαθητής, μελέτησε με βάση τη σχολική ύλη και βρες το σωστό AI για κάθε ανάγκη. Για μαθητές 4–18, γονείς και εκπαιδευτικούς.",
       identity: ["Δωρεάν", "Ανεξάρτητο", "Ελληνικά / English"],
       question: "Τι θέλεις να κάνεις σήμερα;",
       questionHint: "Διάλεξε ένα. Θα σου δείξουμε από πού να ξεκινήσεις.",
@@ -105,7 +105,7 @@
       selected: "Επιλεγμένο"
     },
     en: {
-      subtitle: "See where a student needs a little more practice, study from the school curriculum and find the right AI for every need. For students aged 6–18, parents and educators.",
+      subtitle: "See where a student needs a little more practice, study from the school curriculum and find the right AI for every need. For students aged 4–18, parents and educators.",
       identity: ["Free", "Independent", "Ελληνικά / English"],
       question: "What do you want to do today?",
       questionHint: "Pick one. We will show you where to start.",

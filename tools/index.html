@@ -25,6 +25,9 @@
     footer{border-top:1px solid var(--line);margin-top:48px;padding:22px 0;color:var(--muted);font-size:.86rem}[hidden]{display:none!important}
     @media(max-width:900px){.tools-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tools-nav{display:none}.tools-toolbar{grid-template-columns:1fr}}
     @media(max-width:580px){.tools-shell{padding-left:14px;padding-right:14px}.tools-head__in{padding-left:14px;padding-right:14px}.tools-grid{grid-template-columns:1fr}.tools-hero{padding-top:34px}.tools-hero h1{font-size:2rem}}
+
+    #adultTools,#pendingTools{margin-top:30px}.tools-advanced{margin:0 0 24px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:#fff}.tools-advanced summary{cursor:pointer;font-weight:800}.tools-advanced p{color:var(--muted);font-size:.87rem;margin:10px 0}.tools-facets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:end}.tools-facets label{display:grid;gap:5px;font-weight:700;font-size:.85rem;min-width:0}.tools-facets select{min-width:0;width:100%;border:1px solid var(--line);border-radius:8px;padding:9px;background:#fff;font:inherit}.tools-facets button{justify-content:center;cursor:pointer}.tool-card .tool-card__age-note,.tool-card .tool-card__account,.tool-card .tool-card__access,.tool-card .tool-card__risk{font-size:.82rem;margin-top:8px;overflow-wrap:anywhere}.tool-card .tool-card__risk{color:#8f2d10;font-weight:700}.tool-card .tool-card__restrictions{font-size:.82rem;color:#824019;font-weight:700;margin-top:8px}.tool-card__tag{max-width:65%;overflow-wrap:anywhere}.tools-advanced :focus-visible{outline:2px solid #1d5d8c;outline-offset:3px}
+    @media(max-width:740px){.tools-facets{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.tools-facets{grid-template-columns:1fr}}
   </style>
   <link rel="stylesheet" href="/site-chrome.css">
   <script defer src="/site-chrome.js"></script>
@@ -50,7 +53,7 @@
   <section class="tools-hero">
     <div class="tools-kicker" data-el="Όλα τα εργαλεία σε ένα σημείο" data-en="All tools in one place">Όλα τα εργαλεία σε ένα σημείο</div>
     <h1 data-el="Τι θέλεις να κάνεις; Βρες το κατάλληλο εργαλείο." data-en="What do you want to do? Find the right tool.">Τι θέλεις να κάνεις; Βρες το κατάλληλο εργαλείο.</h1>
-    <p data-el="Εδώ συγκεντρώνουμε όλες τις λειτουργίες του aitools4kids και όλα τα εξωτερικά εργαλεία που προτείνουμε. Δεν χρειάζεται να ξέρεις ποιο AI να διαλέξεις· ξεκίνα από την ανάγκη σου." data-en="Here you can find every aitools4kids feature and every external tool we recommend. You do not need to know which AI to choose; start from what you need.">Εδώ συγκεντρώνουμε όλες τις λειτουργίες του aitools4kids και όλα τα εξωτερικά εργαλεία που προτείνουμε. Δεν χρειάζεται να ξέρεις ποιο AI να διαλέξεις· ξεκίνα από την ανάγκη σου.</p>
+    <p data-el="Εδώ συγκεντρώνουμε όλες τις λειτουργίες του aitools4kids και τα εξωτερικά εργαλεία που έχουμε καταγράψει. Δεν χρειάζεται να ξέρεις ποιο AI να διαλέξεις· ξεκίνα από την ανάγκη σου." data-en="Here you can find every aitools4kids feature and the external tools we have reviewed. You do not need to know which AI to choose; start from what you need.">Εδώ συγκεντρώνουμε όλες τις λειτουργίες του aitools4kids και τα εξωτερικά εργαλεία που έχουμε καταγράψει. Δεν χρειάζεται να ξέρεις ποιο AI να διαλέξεις· ξεκίνα από την ανάγκη σου.</p>
     <div class="tools-hero__cta">
       <a class="tools-btn primary" href="/#open-tools" data-el="Δεν ξέρω τι χρειάζομαι · Βρες το σωστό AI" data-en="I'm not sure what I need · Find the right AI">Δεν ξέρω τι χρειάζομαι · Βρες το σωστό AI</a>
       <a class="tools-btn" href="/study.html" data-el="Άνοιξε την AI Μελέτη" data-en="Open AI Study">Άνοιξε την AI Μελέτη</a>
@@ -73,6 +76,20 @@
     </div>
   </div>
 
+  <details class="tools-advanced" id="advancedFilters">
+    <summary data-el="Φίλτρα ηλικίας, πρόσβασης, κόστους και ασφάλειας" data-en="Age, access, cost and safety filters">Φίλτρα ηλικίας, πρόσβασης, κόστους και ασφάλειας</summary>
+    <p data-el="Αφορούν τα εξωτερικά εργαλεία. Η ηλικία είναι συντηρητικό φίλτρο του οδηγού, όχι άδεια χρήσης ή πιστοποίηση ασφάλειας." data-en="These apply to external tools. Age is a conservative guide filter, not permission to use a service or safety certification.">Αφορούν τα εξωτερικά εργαλεία. Η ηλικία είναι συντηρητικό φίλτρο του οδηγού, όχι άδεια χρήσης ή πιστοποίηση ασφάλειας.</p>
+    <div class="tools-facets">
+      <label><span data-el="Ηλικία μαθητή" data-en="Learner age">Ηλικία μαθητή</span><select id="ageFilter"><option value="" data-el="Οποιαδήποτε" data-en="Any">Οποιαδήποτε</option></select></label>
+      <label><span data-el="Πρόσβαση" data-en="Access">Πρόσβαση</span><select id="accountFilter"><option value="" data-el="Όλες" data-en="All">Όλες</option><option value="no" data-el="Βασική χρήση χωρίς λογαριασμό" data-en="Basic use without account">Βασική χρήση χωρίς λογαριασμό</option><option value="account" data-el="Με λογαριασμό" data-en="Account required">Με λογαριασμό</option><option value="school" data-el="Σχολική/εκπαιδευτικού" data-en="School / educator access">Σχολική/εκπαιδευτικού</option><option value="unknown" data-el="Μη επιβεβαιωμένη" data-en="Not verified">Μη επιβεβαιωμένη</option></select></label>
+      <label><span data-el="Κόστος" data-en="Cost">Κόστος</span><select id="costFilter"><option value="" data-el="Όλα" data-en="All">Όλα</option><option value="free" data-el="Δωρεάν δυνατότητα με όρους" data-en="Free option with conditions">Δωρεάν δυνατότητα με όρους</option><option value="limited" data-el="Δοκιμή/πληρωμή/ιδρυματική άδεια" data-en="Trial / paid / institutional">Δοκιμή/πληρωμή/ιδρυματική άδεια</option><option value="unknown" data-el="Μη επιβεβαιωμένο" data-en="Not verified">Μη επιβεβαιωμένο</option></select></label>
+      <label><span data-el="Ανεξάρτητη αξιολόγηση κινδύνου" data-en="Independent risk assessment">Ανεξάρτητη αξιολόγηση κινδύνου</span><select id="riskFilter"><option value="" data-el="Όλες" data-en="All">Όλες</option><option value="unacceptable" data-el="Μη αποδεκτός κίνδυνος" data-en="Unacceptable risk">Μη αποδεκτός κίνδυνος</option><option value="high" data-el="Υψηλός κίνδυνος" data-en="High risk">Υψηλός κίνδυνος</option><option value="unknown" data-el="Χωρίς καταγεγραμμένη αξιολόγηση" data-en="No recorded assessment">Χωρίς καταγεγραμμένη αξιολόγηση</option></select></label>
+      <label><span data-el="Προσβασιμότητα" data-en="Accessibility">Προσβασιμότητα</span><select id="accessFilter"><option value="" data-el="Όλες" data-en="All">Όλες</option><option value="good" data-el="Τεκμηριωμένη υποστήριξη" data-en="Documented support">Τεκμηριωμένη υποστήριξη</option><option value="partial" data-el="Μερική τεκμηρίωση" data-en="Partial evidence">Μερική τεκμηρίωση</option><option value="caution" data-el="Τεκμηριωμένη ανησυχία" data-en="Documented concern">Τεκμηριωμένη ανησυχία</option><option value="none" data-el="Χωρίς τεκμηρίωση" data-en="No evidence">Χωρίς τεκμηρίωση</option></select></label>
+      <button id="resetFacets" class="tools-btn" type="button" data-el="Καθαρισμός φίλτρων" data-en="Clear filters">Καθαρισμός φίλτρων</button>
+    </div>
+  </details>
+  <p id="catalogueEmpty" role="status" hidden data-el="Δεν βρέθηκαν εργαλεία με αυτά τα φίλτρα. Δοκίμασε άλλες επιλογές." data-en="No tools match these filters. Try different options.">Δεν βρέθηκαν εργαλεία με αυτά τα φίλτρα. Δοκίμασε άλλες επιλογές.</p>
+
   <section class="tools-section" id="builtinSection">
     <h2 data-el="Λειτουργίες του aitools4kids" data-en="aitools4kids features">Λειτουργίες του aitools4kids</h2>
     <p class="tools-section__intro" data-el="Ξεκίνα από εδώ για μελέτη, βοήθεια, εξάσκηση και οργάνωση." data-en="Start here for study, help, practice and organization.">Ξεκίνα από εδώ για μελέτη, βοήθεια, εξάσκηση και οργάνωση.</p>
@@ -88,10 +105,12 @@
   </section>
 
   <section class="tools-section" id="externalSection">
-    <h2 data-el="Όλα τα εξωτερικά εργαλεία που προτείνουμε" data-en="All external tools we recommend">Όλα τα εξωτερικά εργαλεία που προτείνουμε</h2>
+    <h2 data-el="Κατάλογος εξωτερικών εργαλείων" data-en="External tool catalogue">Κατάλογος εξωτερικών εργαλείων</h2>
     <p class="tools-section__intro" data-el="Ο πλήρης κατάλογος, οργανωμένος με φίλτρα και αναζήτηση. Κάθε κάρτα οδηγεί στη δική μας σελίδα με ηλικίες, χρήση, κόστος και παρατηρήσεις." data-en="The full list, organized with filters and search. Each card opens our page with age guidance, uses, cost and notes.">Ο πλήρης κατάλογος, οργανωμένος με φίλτρα και αναζήτηση. Κάθε κάρτα οδηγεί στη δική μας σελίδα με ηλικίες, χρήση, κόστος και παρατηρήσεις.</p>
-    <p class="tools-count" id="toolCount"></p>
-    <div class="tools-grid" id="externalGrid"></div>
+    <p class="tools-count" id="toolCount" aria-live="polite"></p>
+    <div id="learnerTools"><h3 data-el="Εργαλεία ανά ηλικία και προϋποθέσεις" data-en="Tools by age and access conditions">Εργαλεία ανά ηλικία και προϋποθέσεις</h3><div class="tools-grid" id="externalGrid"></div></div>
+    <div id="adultTools"><h3 data-el="Για γονείς, εκπαιδευτικούς, ενήλικες ή σχολική πρόσβαση" data-en="For parents, educators, adults or school access">Για γονείς, εκπαιδευτικούς, ενήλικες ή σχολική πρόσβαση</h3><div class="tools-grid" id="adultGrid"></div></div>
+    <div id="pendingTools"><h3 data-el="Μη διαθέσιμες υπηρεσίες" data-en="Unavailable services">Μη διαθέσιμες υπηρεσίες</h3><div class="tools-grid" id="pendingGrid"></div></div>
   </section>
 
   <section class="tools-note">
@@ -102,151 +121,198 @@
   <footer>aitools4kids.gr · Δωρεάν οδηγός επιλογής και χρήσης εκπαιδευτικών εργαλείων AI</footer>
 </main>
 
+<script src="/data.js"></script>
+<script src="/accessibility-data.js"></script>
+<script src="/greek-support-data.js" data-catalogue-data-only></script>
+<script src="/september-2026-tool-audit.js" data-catalogue-data-only></script>
 <script>
 const externalTools = [
-  ["dwrean Voice Studio","dwrean-voice-studio.html","access teacher create","Ελληνική αφήγηση κειμένων σε MP3 ή WAV σε υπολογιστή Windows.","Greek text-to-speech narration to MP3 or WAV on Windows.",18,"Δωρεάν τοπικά","Free locally","18+ ως σύσταση του οδηγού: εγκατάσταση και χειρισμός από ενήλικα. Δεν είναι όρος της άδειας MIT.","18+ guide recommendation: installation and operation by an adult, not a condition of the MIT licence.","18+ · Μόνο ενήλικες","18+ · Adults only"],
-  ["Audacity + OpenVINO","audacity-openvino.html","teacher access create","Επεξεργασία ήχου, μείωση θορύβου και απομαγνητοφώνηση με συμβατά πρόσθετα AI.","Audio editing, noise reduction and transcription with compatible AI plugins.",18,"Δωρεάν τοπικά","Free locally","18+ ως σύσταση για εγκατάσταση και χειρισμό των πρόσθετων από ενήλικα.","18+ recommendation for adult installation and operation of plugins.","18+ · Μόνο ενήλικες","18+ · Adults only"],
-  ["Stellarium (desktop)","stellarium.html","study create","Ψηφιακό πλανητάριο για παρατήρηση του ουρανού και της κίνησης των ουράνιων σωμάτων.","Desktop planetarium for observing the sky and celestial motion.",9,"Δωρεάν υπολογιστή","Free desktop","9+ παιδαγωγική σύσταση, με ενήλικα για εγκατάσταση και καθοδήγηση στο Δημοτικό. Δεν αποτελεί όρο άδειας.","9+ educational recommendation, with adult installation and guidance in primary school. Not a licence condition.","9+ · Σύσταση οδηγού","9+ · Guide recommendation"],
-  ["Avogadro","avogadro.html","study research","Κατασκευή και τρισδιάστατη προβολή μοριακών μοντέλων για Χημεία.","Build and view three-dimensional molecular models for chemistry.",13,"Δωρεάν υπολογιστή","Free desktop","13+ παιδαγωγική σύσταση για Γυμνάσιο και Λύκειο· δεν είναι όρος της άδειας. Εγκατάσταση με ενήλικα.","13+ educational recommendation for secondary school, not a licence condition. Adult-assisted installation.","13+ · Σύσταση οδηγού","13+ · Guide recommendation"],
-  ["OpenBoard","openboard.html","teacher create","Διαδραστικός πίνακας για παρουσίαση, σχεδίαση και σημειώσεις πάνω σε εκπαιδευτικό υλικό.","Interactive whiteboard for presenting, drawing and annotating teaching material.",18,"Δωρεάν υπολογιστή","Free desktop","18+ ως σύσταση για προετοιμασία και χειρισμό από γονέα ή εκπαιδευτικό. Οι μαθητές συμμετέχουν στην καθοδηγούμενη δραστηριότητα.","18+ recommendation for parent/teacher preparation and operation. Pupils take part in the guided activity.","18+ · Μόνο ενήλικες","18+ · Adults only"],
-  ["Tux Paint","tux-paint.html","create study","Τοπική ζωγραφική με πινέλα, σφραγίδες και εφέ για παιδιά.","Local drawing with brushes, stamps and effects for children.",3,"Δωρεάν υπολογιστή","Free desktop","3–12 ετών: ηλικιακό κοινό που αναφέρει ο δημιουργός, όχι περιορισμός άδειας. Εγκατάσταση από ενήλικα· καθοδήγηση για μικρότερα παιδιά.","Ages 3–12: intended audience stated by the developer, not a licence restriction. Adult installation and guidance for younger children.","3–12 · Με ενήλικα","3–12 · With an adult"],
-  ["Crossword Labs","crossword-labs.html","teacher practice create","Δημιουργία και εκτύπωση σταυρολέξων με λέξεις και ορισμούς που εισάγει ο ενήλικας.","Create and print crosswords with words and clues supplied by an adult.",18,"Δωρεάν δημόσια σταυρόλεξα","Free public crosswords","Ο πάροχος απαγορεύει εγγραφή κάτω των 13. Ο οδηγός προτείνει 18+ για δημιουργία/εκτύπωση από ενήλικα και επίλυση στο χαρτί από παιδιά.","The provider prohibits registration under 13. The guide recommends 18+ for adult creation/printing, with children solving on paper.","18+ · Μόνο ενήλικες","18+ · Adults only"],
-  ["Whisper (local installation)","whisper.html","access teacher create coding","Απομαγνητοφώνηση και υπότιτλοι με τοπική επεξεργασία.","Local transcription and captions.",18,"Δωρεάν τοπικά","Free locally","18+ ως σύσταση του οδηγού για εγκατάσταση και χειρισμό από ενήλικα, όχι όρος της άδειας MIT.","18+ guide recommendation for adult installation and operation, not a licence condition."],
-  ["Google Scholar","google-scholar.html","research study","Αναζήτηση επιστημονικών δημοσιεύσεων και παραπομπών. Δεν είναι γενετική AI.","Search scholarly publications and citations. Not generative AI.",15,"Δωρεάν αναζήτηση","Free search","15+ ως παιδαγωγική σύσταση για Λύκειο και ΑΕΙ. Προσωπικός λογαριασμός Google στην Ελλάδα: 15+.","15+ educational recommendation for upper secondary and university. Personal Google Account in Greece: 15+."],
-  ["Microsoft Clipchamp","clipchamp.html","create teacher access","Μοντάζ εκπαιδευτικού βίντεο και υπότιτλοι.","Edit educational videos and add captions.",18,"Δωρεάν βασικό πλάνο","Free basic plan","18+ ως συντηρητική σύσταση για χειρισμό από ενήλικα. Δεν επιβεβαιώθηκε ενιαίο ειδικό ηλικιακό όριο για όλες τις λειτουργίες.","18+ conservative guide recommendation for adult operation. A single product-specific minimum for all features has not been verified."],
-  ["Adobe Podcast","adobe-podcast.html","teacher access create","Καθαρισμός ηχογραφήσεων μαθημάτων και podcast.","Clean recordings for lessons and podcasts.",18,"Δωρεάν με όρια","Free with limits","18+ ως σύσταση για χειρισμό από ενήλικα. Οι γενικοί όροι Adobe επιτρέπουν Adobe ID από 13 ετών με συναίνεση κηδεμόνα για μη ενηλίκους.","18+ guide recommendation for adult operation. Adobe general terms permit Adobe ID from age 13 with guardian consent for minors."],
-  ["Microsoft Designer","microsoft-designer.html","teacher create","Σχεδίαση αφισών και εικονογραφημένων καρτελών.","Design posters and illustrated teaching cards.",18,"Δωρεάν με πιστώσεις","Free with credits","18+ ως σύσταση για προετοιμασία από ενήλικα. Ο πάροχος αναφέρει ηλικιακές απαιτήσεις ανά περιοχή και λειτουργία. Δεν επιβεβαιώθηκε ενιαίο όριο για όλες τις λειτουργίες στην Ελλάδα.","18+ guide recommendation for adult preparation. Provider reports regional and feature-specific age requirements. A single minimum for all features in Greece has not been verified."],
-  ["ElevenLabs","elevenlabs.html","teacher access create","Σύνθεση αφήγησης από κείμενο, μόνο από ενήλικες.","Text-to-speech narration, adults only.",18,"Δωρεάν με όρια · μη εμπορικά","Free with limits · non-commercial","18+ υποχρεωτικό όριο των όρων ElevenLabs για τον ΕΟΧ. Δεν επιτρέπεται άμεση χρήση από ανηλίκους ούτε με συναίνεση γονέα.","18+ mandatory under ElevenLabs EEA terms. No direct use by minors even with guardian consent."],
-  ['Ψηφιακό Φροντιστήριο (ΥΠΑΙΘΑ)','digital-tutoring.html','study practice teacher access','Δωρεάν βιντεομαθήματα Ε΄ Δημοτικού–Β΄ Λυκείου και ζωντανή προετοιμασία Πανελλαδικών Γ΄ Λυκείου.'],
-  ['Anki','anki.html','study practice','Κάρτες επανάληψης και spaced repetition.'],
-  ['AutoDraw','autodraw.html','create','Γρήγορο σχέδιο και εικονογράφηση με υποβοήθηση.'],
-  ['Brisk Teaching','brisk.html','teacher create','Υποστήριξη εκπαιδευτικών για υλικό, ανατροφοδότηση και προσαρμογές.'],
-  ['Canva Magic','canva-magic.html','create teacher','Παρουσιάσεις, αφίσες, εικόνες και δημιουργικό υλικό με AI.'],
-  ['ChatGPT Edu','chatgpt-edu.html','study teacher research','Εκπαιδευτική έκδοση ChatGPT για ιδρύματα και οργανισμούς.'],
-  ['ChatGPT','chatgpt.html','study research create','Γενικός AI βοηθός για εξήγηση, ιδέες, έρευνα και δημιουργία.'],
-  ['Chrome Music Lab','chrome-music-lab.html','create','Πειραματισμός με μουσική και ήχο.'],
-  ['Class Companion','class-companion.html','teacher practice','AI ανατροφοδότηση και εξάσκηση για μαθητικές εργασίες.'],
-  ['Claude Academy','claude-academy.html','study research','Εκπαιδευτικό υλικό για χρήση του Claude και AI δεξιότητες.'],
-  ['Claude','claude.html','study research create','AI βοηθός για κατανόηση, ανάλυση και γραφή.'],
-  ['CodeAI','codeai.html','coding study','Βοήθεια προγραμματισμού και κατανόησης κώδικα.'],
-  ['Microsoft Copilot','copilot.html','study research create','AI βοηθός για αναζήτηση, κείμενο και δημιουργία.'],
-  ['DeepL','deepl.html','study access','Μετάφραση και γλωσσική υποστήριξη.'],
-  ['Desmos','desmos.html','study practice','Γραφικές παραστάσεις και διερεύνηση μαθηματικών.'],
-  ['Diffit','diffit.html','teacher access study','Προσαρμογή κειμένων και εκπαιδευτικού υλικού σε διαφορετικά επίπεδα.'],
-  ['Duolingo','duolingo.html','study practice','Εξάσκηση ξένων γλωσσών.'],
-  ['EduAI — υπό ανάπτυξη','eduai-digital-tutoring.html','research','Ανακοινωμένη μελλοντική AI υπηρεσία, όχι ακόμη διαθέσιμος γενικός βοηθός μελέτης.'],
-  ['Elements of AI','elements-of-ai.html','study research','Δωρεάν εισαγωγή στις βασικές έννοιες της τεχνητής νοημοσύνης.'],
-  ['Elicit','elicit.html','research','Αναζήτηση και οργάνωση επιστημονικής βιβλιογραφίας.'],
-  ['ELSA Speak','elsa-speak.html','study access','Εξάσκηση αγγλικής προφοράς και ομιλίας.'],
-  ['Erla','erla.html','study access','Γλωσσική και μαθησιακή υποστήριξη.'],
-  ['Formative','formative.html','teacher practice','Διαμορφωτική αξιολόγηση και δραστηριότητες τάξης.'],
-  ['Gamma','gamma.html','create teacher','Παρουσιάσεις και οπτικό περιεχόμενο με AI.'],
-  ['Gemini for Education','gemini-education.html','teacher study research','Σχολική πρόσβαση· υψηλός κίνδυνος στην αξιολόγηση Gemini K–12, προετοιμασία εκπαιδευτικού.'],
-  ['Gemini','gemini.html','study research create','Υψηλός κίνδυνος σε ανεξάρτητη αξιολόγηση εφήβων· προετοιμασία από ενήλικα.'],
-  ['GeoGebra','geogebra.html','study practice','Δυναμικά μαθηματικά, γεωμετρία και γραφικές παραστάσεις.'],
-  ['GitHub Copilot','github-copilot.html','coding','AI βοηθός προγραμματισμού.'],
-  ['Google Arts & Culture','google-arts-culture.html','study create','Πολιτισμός, τέχνη και εκπαιδευτική εξερεύνηση.'],
-  ['Google Lens','google-lens.html','study access research','Αναζήτηση και κατανόηση μέσω εικόνας και κάμερας.'],
-  ['Grammarly','grammarly.html','study create','Προτάσεις γραφής σε πολλές γλώσσες, όχι ελληνικά.'],
-  ['Hemingway Editor','hemingway.html','study create','Έλεγχος σαφήνειας και αναγνωσιμότητας κειμένου.'],
-  ['Immersive Reader','immersive-reader.html','access study','Υποστήριξη ανάγνωσης και προσβασιμότητας.'],
-  ['Khan Academy Kids','khan-academy-kids.html','study practice','Δραστηριότητες 2–8 ετών· δεν επιβεβαιώθηκαν ελληνικά.'],
-  ['MagicSchool','magicschool.html','teacher create','AI εργαλεία για σχεδιασμό μαθημάτων και εκπαιδευτικό υλικό.'],
-  ['Math Progress','math-progress.html','practice study','Μαθηματική εξάσκηση και παρακολούθηση προόδου.'],
-  ['MindMup','mindmup.html','study create','Δημιουργία mind maps και οργάνωση ιδεών.'],
-  ['Miro AI','miro-ai.html','create study','Οπτική οργάνωση, πίνακες και ιδέες με AI.'],
-  ['NotebookLM','notebooklm.html','study research create','Μελέτη πάνω στις δικές σου πηγές με σύνοψη, κάρτες, quiz, audio, Mind Map, infographic και διαφάνειες.'],
-  ['Notion','notion.html','study create','Οργάνωση σημειώσεων, εργασιών και προσωπικής μελέτης.'],
-  ['Perplexity','perplexity.html','research study','AI αναζήτηση με πηγές και γρήγορη έρευνα.'],
-  ['PhET','phet.html','study practice','Διαδραστικές προσομοιώσεις φυσικών επιστημών και μαθηματικών.'],
-  ['Photomath','photomath.html','study practice','Βήμα προς βήμα υποστήριξη σε μαθηματικές ασκήσεις.'],
-  ['Quizlet','quizlet.html','study practice','Κάρτες, επανάληψη και quiz.'],
-  ['Reading Coach','reading-coach.html','access study practice','Εξάσκηση ανάγνωσης και προφορικού λόγου.'],
-  ['Replit AI','replit-ai.html','coding create','Προγραμματισμός και δημιουργία εφαρμογών με AI βοήθεια.'],
-  ['SciSpace','scispace.html','research study','Κατανόηση επιστημονικών άρθρων και βιβλιογραφίας με AI.'],
-  ['Scite','scite.html','research','Έλεγχος επιστημονικών παραπομπών και βιβλιογραφικής τεκμηρίωσης.'],
-  ['Scratch','scratch.html','coding create','Οπτικός προγραμματισμός και δημιουργικά projects.'],
-  ['Scribbr','scribbr.html','research study','Υποστήριξη ακαδημαϊκής γραφής, παραπομπών και ελέγχων.'],
-  ['Snorkl','snorkl.html','teacher practice','Μαθητικές εξηγήσεις και AI ανατροφοδότηση.'],
-  ['Study & Learn','study-learn.html','study practice','Υποστήριξη μελέτης και επανάληψης.'],
-  ['Symbolab','symbolab.html','study practice','Βήμα προς βήμα επίλυση και κατανόηση μαθηματικών.'],
-  ['Teachable Machine','teachable-machine.html','create coding','Πειραματισμός με απλά μοντέλα machine learning.'],
-  ['Wayground','wayground.html','teacher practice','Διαδραστικά quiz και δραστηριότητες μάθησης.'],
-  ['Wolfram Alpha','wolfram-alpha.html','study research practice','Υπολογισμοί, μαθηματικά και επιστημονικά δεδομένα.'],
-  ['Zotero','zotero.html','research study','Οργάνωση βιβλιογραφίας και πηγών.']
+  ["dwrean Voice Studio","dwrean-voice-studio.html","access teacher create","Ελληνική αφήγηση κειμένων σε MP3 ή WAV σε υπολογιστή Windows.","Greek text-to-speech narration to MP3 or WAV on Windows."],
+  ["Audacity + OpenVINO","audacity-openvino.html","teacher access create","Επεξεργασία ήχου, μείωση θορύβου και απομαγνητοφώνηση με συμβατά πρόσθετα AI.","Audio editing, noise reduction and transcription with compatible AI plugins."],
+  ["Stellarium (desktop)","stellarium.html","study create","Ψηφιακό πλανητάριο για παρατήρηση του ουρανού και της κίνησης των ουράνιων σωμάτων.","Desktop planetarium for observing the sky and celestial motion."],
+  ["Avogadro","avogadro.html","study research","Κατασκευή και τρισδιάστατη προβολή μοριακών μοντέλων για Χημεία.","Build and view three-dimensional molecular models for chemistry."],
+  ["OpenBoard","openboard.html","teacher create","Διαδραστικός πίνακας για παρουσίαση, σχεδίαση και σημειώσεις πάνω σε εκπαιδευτικό υλικό.","Interactive whiteboard for presenting, drawing and annotating teaching material."],
+  ["Tux Paint","tux-paint.html","create study","Τοπική ζωγραφική με πινέλα, σφραγίδες και εφέ για παιδιά.","Local drawing with brushes, stamps and effects for children."],
+  ["Crossword Labs","crossword-labs.html","teacher practice create","Δημιουργία και εκτύπωση σταυρολέξων με λέξεις και ορισμούς που εισάγει ο ενήλικας.","Create and print crosswords with words and clues supplied by an adult."],
+  ["Whisper (local installation)","whisper.html","access teacher create coding","Απομαγνητοφώνηση και υπότιτλοι με τοπική επεξεργασία.","Local transcription and captions."],
+  ["Google Scholar","google-scholar.html","research study","Αναζήτηση επιστημονικών δημοσιεύσεων και παραπομπών. Δεν είναι γενετική AI.","Search scholarly publications and citations. Not generative AI."],
+  ["Microsoft Clipchamp","clipchamp.html","create teacher access","Μοντάζ εκπαιδευτικού βίντεο και υπότιτλοι.","Edit educational videos and add captions."],
+  ["Adobe Podcast","adobe-podcast.html","teacher access create","Καθαρισμός ηχογραφήσεων μαθημάτων και podcast.","Clean recordings for lessons and podcasts."],
+  ["Microsoft Designer","microsoft-designer.html","teacher create","Σχεδίαση αφισών και εικονογραφημένων καρτελών.","Design posters and illustrated teaching cards."],
+  ["ElevenLabs","elevenlabs.html","teacher access create","Σύνθεση αφήγησης από κείμενο, μόνο από ενήλικες.","Text-to-speech narration, adults only."],
+  ["Ψηφιακό Φροντιστήριο (ΥΠΑΙΘΑ)","digital-tutoring.html","study practice teacher access","Δωρεάν βιντεομαθήματα Ε΄ Δημοτικού–Β΄ Λυκείου και ζωντανή προετοιμασία Πανελλαδικών Γ΄ Λυκείου."],
+  ["Anki","anki.html","study practice","Κάρτες επανάληψης και spaced repetition."],
+  ["AutoDraw","autodraw.html","create","Γρήγορο σχέδιο και εικονογράφηση με υποβοήθηση."],
+  ["Brisk Teaching","brisk.html","teacher create","Υποστήριξη εκπαιδευτικών για υλικό, ανατροφοδότηση και προσαρμογές."],
+  ["Canva Magic","canva-magic.html","create teacher","Παρουσιάσεις, αφίσες, εικόνες και δημιουργικό υλικό με AI."],
+  ["ChatGPT Edu","chatgpt-edu.html","study teacher research","Εκπαιδευτική έκδοση ChatGPT για ιδρύματα και οργανισμούς."],
+  ["ChatGPT","chatgpt.html","study research create","Γενικός AI βοηθός για εξήγηση, ιδέες, έρευνα και δημιουργία."],
+  ["Chrome Music Lab","chrome-music-lab.html","create","Πειραματισμός με μουσική και ήχο."],
+  ["Class Companion","class-companion.html","teacher practice","AI ανατροφοδότηση και εξάσκηση για μαθητικές εργασίες."],
+  ["Claude Academy","claude-academy.html","study research","Εκπαιδευτικό υλικό για χρήση του Claude και AI δεξιότητες."],
+  ["Claude","claude.html","study research create","AI βοηθός για κατανόηση, ανάλυση και γραφή."],
+  ["CodeAI","codeai.html","coding study","Βοήθεια προγραμματισμού και κατανόησης κώδικα."],
+  ["Microsoft Copilot","copilot.html","study research create","AI βοηθός για αναζήτηση, κείμενο και δημιουργία."],
+  ["DeepL","deepl.html","study access","Μετάφραση και γλωσσική υποστήριξη."],
+  ["Desmos","desmos.html","study practice","Γραφικές παραστάσεις και διερεύνηση μαθηματικών."],
+  ["Diffit","diffit.html","teacher access study","Προσαρμογή κειμένων και εκπαιδευτικού υλικού σε διαφορετικά επίπεδα."],
+  ["Duolingo","duolingo.html","study practice","Εξάσκηση ξένων γλωσσών."],
+  ["EduAI — υπό ανάπτυξη","eduai-digital-tutoring.html","research","Ανακοινωμένη μελλοντική AI υπηρεσία, όχι ακόμη διαθέσιμος γενικός βοηθός μελέτης."],
+  ["Elements of AI","elements-of-ai.html","study research","Δωρεάν εισαγωγή στις βασικές έννοιες της τεχνητής νοημοσύνης."],
+  ["Elicit","elicit.html","research","Αναζήτηση και οργάνωση επιστημονικής βιβλιογραφίας."],
+  ["ELSA Speak","elsa-speak.html","study access","Εξάσκηση αγγλικής προφοράς και ομιλίας."],
+  ["Erla","erla.html","study access","Γλωσσική και μαθησιακή υποστήριξη."],
+  ["Formative","formative.html","teacher practice","Διαμορφωτική αξιολόγηση και δραστηριότητες τάξης."],
+  ["Gamma","gamma.html","create teacher","Παρουσιάσεις και οπτικό περιεχόμενο με AI."],
+  ["Gemini for Education","gemini-education.html","teacher study research","Σχολική πρόσβαση· υψηλός κίνδυνος στην αξιολόγηση Gemini K–12, προετοιμασία εκπαιδευτικού."],
+  ["Gemini","gemini.html","study research create","Υψηλός κίνδυνος σε ανεξάρτητη αξιολόγηση εφήβων· προετοιμασία από ενήλικα."],
+  ["GeoGebra","geogebra.html","study practice","Δυναμικά μαθηματικά, γεωμετρία και γραφικές παραστάσεις."],
+  ["GitHub Copilot","github-copilot.html","coding","AI βοηθός προγραμματισμού."],
+  ["Google Arts & Culture","google-arts-culture.html","study create","Πολιτισμός, τέχνη και εκπαιδευτική εξερεύνηση."],
+  ["Google Lens","google-lens.html","study access research","Αναζήτηση και κατανόηση μέσω εικόνας και κάμερας."],
+  ["Grammarly","grammarly.html","study create","Προτάσεις γραφής σε πολλές γλώσσες, όχι ελληνικά."],
+  ["Hemingway Editor","hemingway.html","study create","Έλεγχος σαφήνειας και αναγνωσιμότητας κειμένου."],
+  ["Immersive Reader","immersive-reader.html","access study","Υποστήριξη ανάγνωσης και προσβασιμότητας."],
+  ["Khan Academy Kids","khan-academy-kids.html","study practice","Δραστηριότητες 2–8 ετών· δεν επιβεβαιώθηκαν ελληνικά."],
+  ["MagicSchool","magicschool.html","teacher create","AI εργαλεία για σχεδιασμό μαθημάτων και εκπαιδευτικό υλικό."],
+  ["Math Progress","math-progress.html","practice study","Μαθηματική εξάσκηση και παρακολούθηση προόδου."],
+  ["MindMup","mindmup.html","study create","Δημιουργία mind maps και οργάνωση ιδεών."],
+  ["Miro AI","miro-ai.html","create study","Οπτική οργάνωση, πίνακες και ιδέες με AI."],
+  ["NotebookLM","notebooklm.html","study research create","Μελέτη πάνω στις δικές σου πηγές με σύνοψη, κάρτες, quiz, audio, Mind Map, infographic και διαφάνειες."],
+  ["Notion","notion.html","study create","Οργάνωση σημειώσεων, εργασιών και προσωπικής μελέτης."],
+  ["Perplexity","perplexity.html","research study","AI αναζήτηση με πηγές και γρήγορη έρευνα."],
+  ["PhET","phet.html","study practice","Διαδραστικές προσομοιώσεις φυσικών επιστημών και μαθηματικών."],
+  ["Photomath","photomath.html","study practice","Βήμα προς βήμα υποστήριξη σε μαθηματικές ασκήσεις."],
+  ["Quizlet","quizlet.html","study practice","Κάρτες, επανάληψη και quiz."],
+  ["Reading Coach","reading-coach.html","access study practice","Εξάσκηση ανάγνωσης και προφορικού λόγου."],
+  ["Replit AI","replit-ai.html","coding create","Προγραμματισμός και δημιουργία εφαρμογών με AI βοήθεια."],
+  ["SciSpace","scispace.html","research study","Κατανόηση επιστημονικών άρθρων και βιβλιογραφίας με AI."],
+  ["Scite","scite.html","research","Έλεγχος επιστημονικών παραπομπών και βιβλιογραφικής τεκμηρίωσης."],
+  ["Scratch","scratch.html","coding create","Οπτικός προγραμματισμός και δημιουργικά projects."],
+  ["Scribbr","scribbr.html","research study","Υποστήριξη ακαδημαϊκής γραφής, παραπομπών και ελέγχων."],
+  ["Snorkl","snorkl.html","teacher practice","Μαθητικές εξηγήσεις και AI ανατροφοδότηση."],
+  ["Study & Learn","study-learn.html","study practice","Υποστήριξη μελέτης και επανάληψης."],
+  ["Symbolab","symbolab.html","study practice","Βήμα προς βήμα επίλυση και κατανόηση μαθηματικών."],
+  ["Teachable Machine","teachable-machine.html","create coding","Πειραματισμός με απλά μοντέλα machine learning."],
+  ["Wayground","wayground.html","teacher practice","Διαδραστικά quiz και δραστηριότητες μάθησης."],
+  ["Wolfram Alpha","wolfram-alpha.html","study research practice","Υπολογισμοί, μαθηματικά και επιστημονικά δεδομένα."],
+  ["Zotero","zotero.html","research study","Οργάνωση βιβλιογραφίας και πηγών."]
 ];
 
-// Explicit documented costs only, not inferred from descriptions.
-const reviewedCatalogueFacts={"dwrean-voice-studio":{"el":"Δωρεάν τοπικά","en":"Free locally","ageEl":"18+ · Δες τους όρους και τη σύσταση","ageEn":"18+ · See terms and guidance"},"audacity-openvino":{"el":"Δωρεάν τοπικά","en":"Free locally","ageEl":"18+ · Δες τους όρους και τη σύσταση","ageEn":"18+ · See terms and guidance"},"stellarium":{"el":"Δωρεάν υπολογιστή","en":"Free desktop","ageEl":"9+ · Δες τους όρους και τη σύσταση","ageEn":"9+ · See terms and guidance"},"avogadro":{"el":"Δωρεάν υπολογιστή","en":"Free desktop","ageEl":"13+ · Δες τους όρους και τη σύσταση","ageEn":"13+ · See terms and guidance"},"openboard":{"el":"Δωρεάν υπολογιστή","en":"Free desktop","ageEl":"18+ · Δες τους όρους και τη σύσταση","ageEn":"18+ · See terms and guidance"},"tux-paint":{"el":"Δωρεάν υπολογιστή","en":"Free desktop","ageEl":"3+ · Δες τους όρους και τη σύσταση","ageEn":"3+ · See terms and guidance"},"crossword-labs":{"el":"Δωρεάν δημόσια σταυρόλεξα","en":"Free public crosswords","ageEl":"18+ · Δες τους όρους και τη σύσταση","ageEn":"18+ · See terms and guidance"},"whisper":{"el":"Δωρεάν τοπικά","en":"Free locally","ageEl":"18+ · Δες τους όρους και τη σύσταση","ageEn":"18+ · See terms and guidance"},"google-scholar":{"el":"Δωρεάν αναζήτηση","en":"Free search","ageEl":"15+ · Δες τους όρους και τη σύσταση","ageEn":"15+ · See terms and guidance"},"clipchamp":{"el":"Δωρεάν βασικό πλάνο","en":"Free basic plan","ageEl":"18+ · Δες τους όρους και τη σύσταση","ageEn":"18+ · See terms and guidance"},"adobe-podcast":{"el":"Δωρεάν με όρια","en":"Free with limits","ageEl":"18+ · Δες τους όρους και τη σύσταση","ageEn":"18+ · See terms and guidance"},"microsoft-designer":{"el":"Δωρεάν με πιστώσεις","en":"Free with credits","ageEl":"18+ · Δες τους όρους και τη σύσταση","ageEn":"18+ · See terms and guidance"},"elevenlabs":{"el":"Δωρεάν με όρια · μη εμπορικά","en":"Free with limits · non-commercial","ageEl":"18+ · Δες τους όρους και τη σύσταση","ageEn":"18+ · See terms and guidance"},"digital-tutoring":{"el":"Δωρεάν δημόσιο εκπαιδευτικό υλικό Ε΄ Δημοτικού–Β΄ Λυκείου και προετοιμασία Πανελλαδικών.","en":"Free public lessons for primary year 5 through upper-secondary year 2 and national exam preparation.","ageEl":"10+ · Δες τους όρους και τη σύσταση","ageEn":"10+ · See terms and guidance"},"anki":{"el":"Δωρεάν desktop, AnkiWeb συγχρονισμός και AnkiDroid· επίσημο AnkiMobile για iOS επί πληρωμή.","en":"Free desktop, AnkiWeb sync and AnkiDroid; official AnkiMobile for iOS is paid.","ageEl":"13+ · Δες τους όρους και τη σύσταση","ageEn":"13+ · See terms and guidance"},"autodraw":{"el":"Δωρεάν εργαλείο σχεδίασης στο browser, χωρίς λήψη εφαρμογής.","en":"Free browser drawing tool, no app download.","ageEl":"6+ · Δες τους όρους και τη σύσταση","ageEn":"6+ · See terms and guidance"},"brisk":{"el":"Δωρεάν Educator Free με βασικά εργαλεία· Pro/σχολικά πλάνα επί πληρωμή.","en":"Free Educator Free core tools; paid Pro/school plans.","ageEl":"Σχολική/διαχειριζόμενη πρόσβαση","ageEn":"School-managed access"},"canva-magic":{"el":"Δωρεάν βασικό πλάνο με όρια AI. Δωρεάν Canva Education για επιλέξιμους εκπαιδευτικούς και μαθητές K–12· όχι γενική δωρεάν πρόσβαση ΑΕΙ.","en":"Free basic plan with AI limits. Free Canva Education for eligible K–12 teachers and pupils, not general free university access.","ageEl":"15+ · Δες τους όρους και τη σύσταση","ageEn":"15+ · See terms and guidance"},"chatgpt-edu":{"el":"Πρόσβαση μέσω συμμετεχόντων Λυκείων, όχι γενική δωρεάν προσωπική συνδρομή.","en":"Access via participating upper-secondary pilot schools, not a general free personal subscription.","ageEl":"15+ · Δες τους όρους και τη σύσταση","ageEn":"15+ · See terms and guidance"},"chatgpt":{"el":"Δωρεάν βασικό πλάνο με όρια· προαιρετικές πληρωμένες εκδόσεις.","en":"Free basic plan with limits; optional paid plans.","ageEl":"13+ · Δες τους όρους και τη σύσταση","ageEn":"13+ · See terms and guidance"},"chrome-music-lab":{"el":"Δημόσια μουσικά πειράματα στο browser χωρίς λογαριασμό.","en":"Public browser music experiments without account.","ageEl":"6+ · Δες τους όρους και τη σύσταση","ageEn":"6+ · See terms and guidance"},"class-companion":{"el":"Δωρεάν πλάνο για μεμονωμένους εκπαιδευτικούς και προσκεκλημένους μαθητές· πληρωμένα σχολικά πλάνα.","en":"Free plan for individual teachers and invited pupils; paid school plans.","ageEl":"Σχολική/διαχειριζόμενη πρόσβαση","ageEn":"School-managed access"},"claude-academy":{"el":"Δωρεάν εισαγωγικά μαθήματα AI Fluency, όχι απεριόριστη πρόσβαση στο Claude.","en":"Free introductory AI Fluency courses, not unlimited Claude access.","ageEl":"15+ · Δες τους όρους και τη σύσταση","ageEn":"15+ · See terms and guidance"},"claude":{"el":"Κόστος υπό επανέλεγχο","en":"Cost pending recheck","ageEl":"18+ · Δες τους όρους και τη σύσταση","ageEn":"18+ · See terms and guidance"},"codeai":{"el":"Δωρεάν εκπαιδευτικά curricula. Δεν προτείνεται ο AI Tutor ως διαθέσιμος γενικός βοηθός στην Ελλάδα.","en":"Free educational curricula. The AI Tutor is not recommended as a generally available helper in Greece.","ageEl":"6+ · Δες τους όρους και τη σύσταση","ageEn":"6+ · See terms and guidance"},"copilot":{"el":"Δωρεάν βασική εμπειρία· πρόσθετες λειτουργίες σε πληρωμένα Microsoft 365 πλάνα.","en":"Free baseline experience; additional features in paid Microsoft 365 plans.","ageEl":"15+ · Δες τους όρους και τη σύσταση","ageEn":"15+ · See terms and guidance"},"deepl":{"el":"Δωρεάν Translator/Write με όρια. Απαγορεύεται η εισαγωγή προσωπικών δεδομένων στη δωρεάν έκδοση.","en":"Free Translator/Write with limits. Personal data must not be submitted in the free version.","ageEl":"14+ · Δες τους όρους και τη σύσταση","ageEn":"14+ · See terms and guidance"},"desmos":{"el":"Κόστος υπό επανέλεγχο","en":"Cost pending recheck","ageEl":"5+ · Δες τους όρους και τη σύσταση","ageEn":"5+ · See terms and guidance"},"diffit":{"el":"Δωρεάν βασική έκδοση με εκτύπωση/PDF· πρόσθετες εξαγωγές και λειτουργίες σχολικών πλάνων επί πληρωμή.","en":"Free basic version with printing/PDF; additional exports and school features are paid.","ageEl":"Σχολική/διαχειριζόμενη πρόσβαση","ageEn":"School-managed access"},"duolingo":{"el":"Δωρεάν μαθήματα με διαφημίσεις και προαιρετικές πληρωμένες λειτουργίες. Δεν προτείνεται δοκιμή συνδρομής.","en":"Free courses with ads and optional paid features. Do not start a subscription trial.","ageEl":"5+ · Δες τους όρους και τη σύσταση","ageEn":"5+ · See terms and guidance"},"eduai-digital-tutoring":{"el":"Υπό ανάπτυξη · όχι διαθέσιμο εργαλείο","en":"In development · not available","ageEl":"Δεν είναι διαθέσιμο","ageEn":"Not available"},"elements-of-ai":{"el":"Δωρεάν μαθήματα και ασκήσεις· ορισμένα πιστοποιητικά επί πληρωμή.","en":"Free courses and exercises; some certificates are paid.","ageEl":"13+ · Δες τους όρους και τη σύσταση","ageEn":"13+ · See terms and guidance"},"elicit":{"el":"Δωρεάν Basic με όρια χρήσης· επιπλέον λειτουργίες σε πληρωμένα πλάνα.","en":"Free Basic with usage limits; additional features on paid plans.","ageEl":"13+ · Δες τους όρους και τη σύσταση","ageEn":"13+ · See terms and guidance"},"elsa-speak":{"el":"Δωρεάν περιορισμένες δραστηριότητες προφοράς. Η 7ήμερη δοκιμή δεν προτείνεται.","en":"Free limited pronunciation activities. The 7-day trial is not recommended.","ageEl":"13+ · Δες τους όρους και τη σύσταση","ageEn":"13+ · See terms and guidance"},"erla":{"el":"Δωρεάν λειτουργίες και Premium συνδρομή. Μόνιμα δωρεάν όρια ανεπιβεβαίωτα· όχι δοκιμή συνδρομής.","en":"Free features and Premium subscription; ongoing free limits unverified; no subscription trial.","ageEl":"13+ · Δες τους όρους και τη σύσταση","ageEn":"13+ · See terms and guidance"},"formative":{"el":"Δωρεάν Free Teacher για βασικές ερωτήσεις, εργασίες και απαντήσεις. Προηγμένες λειτουργίες επί πληρωμή.","en":"Free Teacher for basic questions, assignments and responses; advanced features paid.","ageEl":"Σχολική/διαχειριζόμενη πρόσβαση","ageEn":"School-managed access"},"gamma":{"el":"Δωρεάν αρχικές πιστώσεις AI, χωρίς ανανέωση. Δεν προτείνεται αγορά πιστώσεων.","en":"Free initial AI credits, no reset. Do not buy extra credits.","ageEl":"18+ · Δες τους όρους και τη σύσταση","ageEn":"18+ · See terms and guidance"},"gemini-education":{"el":"Χωρίς επιπλέον κόστος σε επιλέξιμο Google Workspace for Education με ενεργοποίηση από διαχειριστή σχολείου. Όχι προσωπική συνδρομή.","en":"No extra cost in eligible Google Workspace for Education with administrator-enabled school access. Not a personal subscription.","ageEl":"Σχολική πρόσβαση · σύσταση προετοιμασίας εκπαιδευτικού","ageEn":"School access · teacher preparation recommended"},"gemini":{"el":"Δωρεάν βασική χρήση με όρια· πληρωμένα Google AI πλάνα μόνο 18+ στον ΕΟΧ.","en":"Free basic access with limits; paid Google AI plans only 18+ in the EEA.","ageEl":"15+ προσωπικός λογαριασμός · σύσταση μόνο για ενήλικη προετοιμασία","ageEn":"15+ personal account · adult preparation recommendation"},"geogebra":{"el":"Δωρεάν για μη εμπορική εκπαιδευτική χρήση. Άλλες άδειες για εμπορική χρήση.","en":"Free for non-commercial educational use; separate commercial licence.","ageEl":"6+ · Δες τους όρους και τη σύσταση","ageEn":"6+ · See terms and guidance"},"github-copilot":{"el":"Copilot Free: 2.000 συμπληρώσεις κώδικα μηνιαίως και περιορισμένες AI πιστώσεις· ξεχωριστή πρόσβαση για επαληθευμένους φοιτητές. Μην ενεργοποιείς πληρωμένες υπερβάσεις.","en":"Copilot Free: 2,000 code completions per month and limited AI credits; separate verified student access. Do not enable paid overages.","ageEl":"15+ · Δες τους όρους και τη σύσταση","ageEn":"15+ · See terms and guidance"},"google-arts-culture":{"el":"Κόστος υπό επανέλεγχο","en":"Cost pending recheck","ageEl":"6+ · Δες τους όρους και τη σύσταση","ageEn":"6+ · See terms and guidance"},"google-lens":{"el":"Κόστος υπό επανέλεγχο","en":"Cost pending recheck","ageEl":"15+ · Δες τους όρους και τη σύσταση","ageEn":"15+ · See terms and guidance"},"grammarly":{"el":"Δωρεάν βασικό πλάνο· προηγμένες προτάσεις στο πληρωμένο Pro.","en":"Free basic plan; advanced suggestions on paid Pro.","ageEl":"16+ · Δες τους όρους και τη σύσταση","ageEn":"16+ · See terms and guidance"},"hemingway":{"el":"Δωρεάν βασικός online έλεγχος αναγνωσιμότητας. Οι λειτουργίες AI απαιτούν Editor Plus.","en":"Free basic online readability checker. AI tools require Editor Plus.","ageEl":"18+ · Δες τους όρους και τη σύσταση","ageEn":"18+ · See terms and guidance"},"immersive-reader":{"el":"Δωρεάν ενσωματωμένο εργαλείο ανάγνωσης σε υποστηριζόμενες εφαρμογές. Οι εφαρμογές/Azure έχουν χωριστούς όρους.","en":"Free built-in reading tool in supported apps; host apps/Azure have separate terms.","ageEl":"Ηλικιακή σύσταση υπό επανέλεγχο","ageEn":"Age guidance pending recheck"},"khan-academy-kids":{"el":"Δωρεάν εφαρμογή για 2–8 ετών, με αρχική ρύθμιση από ενήλικα.","en":"Free app for ages 2–8, set up by an adult.","ageEl":"2+ · Δες τους όρους και τη σύσταση","ageEn":"2+ · See terms and guidance"},"magicschool":{"el":"Δωρεάν βασικά εργαλεία εκπαιδευτικού και σχολικά Student Rooms· πρόσθετες λειτουργίες επί πληρωμή.","en":"Free core teacher tools and school Student Rooms; paid additional features.","ageEl":"18+ · Δες τους όρους και τη σύσταση","ageEn":"18+ · See terms and guidance"},"math-progress":{"el":"Μέσω υπάρχοντος σχολικού Microsoft Teams for Education· όχι αγορά άδειας.","en":"Via existing school Microsoft Teams for Education; no licence purchase.","ageEl":"Σχολική/διαχειριζόμενη πρόσβαση","ageEn":"School-managed access"},"mindmup":{"el":"Υπάρχει δωρεάν πλάνο. Οι όροι παλαιών δημόσιων χαρτών και του MindMup 3.0 διαφέρουν· έλεγξε την αποθήκευση και μη βάζεις προσωπικά δεδομένα.","en":"A free tier exists. Legacy public maps and MindMup 3.0 differ; check storage and omit personal data.","ageEl":"12+ · Δες τους όρους και τη σύσταση","ageEn":"12+ · See terms and guidance"},"miro-ai":{"el":"Δωρεάν βασική χρήση με περιορισμούς· Education για επιλέξιμα ιδρύματα. Όχι δοκιμή Business.","en":"Free basic access with limits; Education for eligible institutions. No Business trial.","ageEl":"16+ · Δες τους όρους και τη σύσταση","ageEn":"16+ · See terms and guidance"},"notebooklm":{"el":"Δωρεάν Gemini Notebook με όρια· μεγαλύτερα όρια σε πληρωμένα ή επιλέξιμα ιδρυματικά πλάνα.","en":"Free Gemini Notebook with limits; higher limits on paid or eligible institutional plans.","ageEl":"15+ · Δες τους όρους και τη σύσταση","ageEn":"15+ · See terms and guidance"},"notion":{"el":"Δωρεάν οργάνωση σημειώσεων. Το Notion AI έχει περιορισμένη δοκιμαστική χρήση, όχι μόνιμο δωρεάν AI.","en":"Free note organisation; Notion AI is a limited trial, not permanently free AI.","ageEl":"18+ · Δες τους όρους και τη σύσταση","ageEn":"18+ · See terms and guidance"},"perplexity":{"el":"Δωρεάν Standard με όρια, προαιρετικές συνδρομές. Επιλογή εξαίρεσης από εκπαίδευση μοντέλων.","en":"Free Standard with limits, optional subscriptions and AI-training opt-out.","ageEl":"13+ · Δες τους όρους και τη σύσταση","ageEn":"13+ · See terms and guidance"},"phet":{"el":"Δωρεάν βασικές προσομοιώσεις για μη εμπορική εκπαίδευση· οι μαθητές δεν χρειάζονται λογαριασμό.","en":"Free basic simulations for non-commercial learning; students need no account.","ageEl":"6+ · Δες τους όρους και τη σύσταση","ageEn":"6+ · See terms and guidance"},"photomath":{"el":"Δωρεάν Basic με εξηγήσεις βήμα-βήμα. Πρόσθετα βοηθήματα Plus επί πληρωμή.","en":"Free Basic step-by-step explanations; extra Plus aids are paid.","ageEl":"13+ · Δες τους όρους και τη σύσταση","ageEn":"13+ · See terms and guidance"},"quizlet":{"el":"Δωρεάν κάρτες και βασικές λειτουργίες· περιορισμένοι γύροι Learn χωρίς συνδρομή.","en":"Free flashcards and basic features; limited Learn rounds without subscription.","ageEl":"13+ · Δες τους όρους και τη σύσταση","ageEn":"13+ · See terms and guidance"},"reading-coach":{"el":"Δωρεάν με προσωπικό ή σχολικό λογαριασμό Microsoft. Διατίθενται ελληνικές ρυθμίσεις ανάγνωσης.","en":"Free with personal or school Microsoft account; Greek reading settings available.","ageEl":"6+ · Δες τους όρους και τη σύσταση","ageEn":"6+ · See terms and guidance"},"replit-ai":{"el":"Δωρεάν Starter με περιορισμένη ημερήσια χρήση Agent· μην ενεργοποιείς billing ή υπερβάσεις.","en":"Free Starter with limited daily Agent usage; do not enable billing or overages.","ageEl":"13+ · Δες τους όρους και τη σύσταση","ageEn":"13+ · See terms and guidance"},"scispace":{"el":"Δωρεάν Basic με όρια· η τεκμηρίωση αναφέρει 100 μηνιαίες πιστώσεις Agent. Δεν προτείνεται αναβάθμιση.","en":"Free Basic with limits; documentation states 100 monthly Agent credits. No upgrade recommended.","ageEl":"18+ · Δες τους όρους και τη σύσταση","ageEn":"18+ · See terms and guidance"},"scite":{"el":"Η πλήρης αναζήτηση και ο Assistant είναι επί πληρωμή ή μέσω ιδρύματος. Δεν προτείνεται δοκιμαστική συνδρομή. Περιορισμένες δωρεάν λειτουργίες δεν ισοδυναμούν με πλήρη πρόσβαση.","en":"Full search and Assistant require a paid plan or institution. Do not start a subscription trial. Limited free features are not full access.","ageEl":"13+ · Δες τους όρους και τη σύσταση","ageEn":"13+ · See terms and guidance"},"scratch":{"el":"Κόστος υπό επανέλεγχο","en":"Cost pending recheck","ageEl":"8+ · Δες τους όρους και τη σύσταση","ageEn":"8+ · See terms and guidance"},"scribbr":{"el":"Δωρεάν παραπομπές και περιορισμένη εκτίμηση λογοκλοπής· πλήρης αναφορά επί πληρωμή.","en":"Free citations and limited plagiarism risk estimate; full report paid.","ageEl":"18+ προσωρινή σύσταση","ageEn":"18+ temporary recommendation"},"snorkl":{"el":"Δωρεάν επιλογή εκπαιδευτικού με όρια· απεριόριστη πρόσβαση σε σχολικό Premium.","en":"Free teacher option with limits; unlimited access on school Premium.","ageEl":"Σχολική/διαχειριζόμενη πρόσβαση","ageEn":"School-managed access"},"study-learn":{"el":"Χωρίς επιπλέον κόστος για επιλέξιμη Microsoft 365 Education άδεια, όχι γενική προσωπική πρόσβαση.","en":"No additional cost with eligible Microsoft 365 Education licence, not general personal access.","ageEl":"Σχολική/διαχειριζόμενη πρόσβαση","ageEn":"School-managed access"},"symbolab":{"el":"Πλήρης πρόσβαση στα βήματα απαιτεί συνδρομή. Μην ενεργοποιείς αυτόματη ανανέωση.","en":"Full solution steps require subscription. Do not enable automatic renewal.","ageEl":"16+ · Δες τους όρους και τη σύσταση","ageEn":"16+ · See terms and guidance"},"teachable-machine":{"el":"Κόστος υπό επανέλεγχο","en":"Cost pending recheck","ageEl":"10+ · Δες τους όρους και τη σύσταση","ageEn":"10+ · See terms and guidance"},"wayground":{"el":"Δωρεάν Starter με όρια αποθήκευσης και λειτουργιών.","en":"Free Starter with storage and feature limits.","ageEl":"Σχολική/διαχειριζόμενη πρόσβαση","ageEn":"School-managed access"},"wolfram-alpha":{"el":"Δωρεάν βασικοί μη εμπορικοί υπολογισμοί· βήμα-βήμα λύσεις και πρόσθετα Pro μπορεί να απαιτούν πληρωμή.","en":"Free basic non-commercial calculations; step-by-step and additional Pro features may require payment.","ageEl":"13+ · Δες τους όρους και τη σύσταση","ageEn":"13+ · See terms and guidance"},"zotero":{"el":"Δωρεάν ανοικτού κώδικα εφαρμογή· προαιρετικός επιπλέον χώρος συγχρονισμού επί πληρωμή.","en":"Free open-source app; optional paid extra sync storage.","ageEl":"15+ · Δες τους όρους και τη σύσταση","ageEn":"15+ · See terms and guidance"}};
-const icons={study:'📘',practice:'🎯',create:'🎨',teacher:'🧑‍🏫',access:'♿',research:'🔎',coding:'💻'};
-const externalGrid=document.getElementById('externalGrid');
-externalTools.forEach(([name,file,tags,desc,descEn,age,costEl,costEn,ageEl,ageEn,ageBadgeEl,ageBadgeEn])=>{
-  const first=tags.split(' ')[0];
-  const a=document.createElement('a');
-  a.className='tool-card';
-  a.href='/tools/'+file;
-  a.dataset.tags=tags+' external';
-  a.dataset.search=(name+' '+desc+' '+tags+(file==='digital-tutoring.html'?' digital tutoring digital school digitalschool δωρεάν κρατικό δημόσιο φροντιστήριο πανελλαδικές βίντεο σχολείο':'')).toLowerCase();
-  if(file==='digital-tutoring.html')a.id='digital-tutoring-card';
-  a.innerHTML=`<div class="tool-card__top"><span class="tool-card__icon">${icons[first]||'✨'}</span><span class="tool-card__tag">εξωτερικό</span></div><h3>${name}</h3><p>${desc}</p><span class="tool-card__go">Περισσότερα →</span>`;
-  const facts=reviewedCatalogueFacts[file.replace('.html','')];
-  if(!costEl && facts){costEl=facts.el;costEn=facts.en;ageBadgeEl=facts.ageEl;ageBadgeEn=facts.ageEn;}
-  if(costEl){
-    const badge=a.querySelector('.tool-card__tag'),description=a.querySelector('p');
-    if(costEl.length>38 || (costEn||'').length>38){
-      badge.textContent='Κόστος';badge.dataset.el='Κόστος';badge.dataset.en='Cost';
-      const cost=document.createElement('p');cost.className='tool-card__cost';
-      cost.textContent=costEl;cost.dataset.el=costEl;cost.dataset.en=costEn||costEl;
-      description.after(cost);
-    }else{badge.textContent=costEl;badge.dataset.el=costEl;badge.dataset.en=costEn||costEl;}
-    if(descEn){description.dataset.el=desc;description.dataset.en=descEn;}
-    const ageNote=document.createElement('p');ageNote.className='tool-card__age-note';
-    ageNote.dataset.el=ageBadgeEl || (age+'+ · '+(age===18?'Μόνο ενήλικες':'Σύσταση για Λύκειο και ΑΕΙ'));
-    ageNote.dataset.en=ageBadgeEn || (age+'+ · '+(age===18?'Adults only':'Recommended for upper secondary and university'));
-    ageNote.textContent=ageNote.dataset.el;
-    a.insertBefore(ageNote,a.querySelector('.tool-card__go'));
-    a.dataset.search+=' '+[descEn,costEl,costEn,ageEl,ageEn].join(' ').toLowerCase();
-  }
-  if(file==='digital-tutoring.html'){
-    const badge=a.querySelector('.tool-card__tag'),title=a.querySelector('h3'),description=a.querySelector('p');
-    badge.textContent='δωρεάν δημόσιο';badge.setAttribute('data-el','δωρεάν δημόσιο');badge.setAttribute('data-en','free public service');
-    title.setAttribute('data-el','Ψηφιακό Φροντιστήριο (ΥΠΑΙΘΑ)');title.setAttribute('data-en','Public Digital Tutoring (Greek Ministry)');
-    description.setAttribute('data-el',desc);description.setAttribute('data-en','Free public recorded lessons from primary year 5 to upper-secondary year 2, and live Panhellenic exam preparation for year 3.');
-  }
-  externalGrid.appendChild(a);
-});
+// Additional public tool pages from the reviewed registry. Keep the site-owned AI Help
+// in the built-in section; do not promote the excluded Daskalakos alternative.
+const registryExtras={
+ 'google-antigravity':'coding create','eur-lex':'research','curia':'research','hudoc':'research','ssrn':'research','heinonline':'research','vlex-vincent':'research','lexis-plus-ai':'research','westlaw-ai':'research','consensus':'research','semantic-scholar':'research','pubmed':'research','alphafold-db':'research study','uniprot':'research study','ncbi-blast':'research study','biorender':'research create','google-colab':'coding research','astra-ai':'study practice','google-earth':'study create','goblin-tools':'access study','questionwell':'teacher create','eduaide':'teacher create'
+};
+if(typeof TOOLS!=='undefined')for(const [id,tags] of Object.entries(registryExtras)){
+ const t=TOOLS[id];if(t)externalTools.push([t.name,id+'.html',tags,t.shortDescEl,t.shortDescEn]);
+}
 
+const icons={study:'📘',practice:'🎯',create:'🎨',teacher:'🧑‍🏫',access:'♿',research:'🔎',coding:'💻'};
+const langText=(el,en)=>({el,en});
+const unknown=langText('Δεν έχει επιβεβαιωθεί','Not yet verified');
+const riskLabels={unacceptable:langText('Μη αποδεκτός κίνδυνος','Unacceptable risk'),high:langText('Υψηλός κίνδυνος','High risk')};
+const accessibilityLabels={good:langText('Τεκμηριωμένη υποστήριξη','Documented support'),partial:langText('Μερική τεκμηρίωση','Partial evidence'),caution:langText('Τεκμηριωμένη ανησυχία','Documented concern'),none:langText('Χωρίς τεκμηρίωση','No evidence found')};
+// Only use explicit evidence fields, not free-text claims of safety. Unknown never becomes safe.
+function catalogueFacts(id){
+ const t=typeof TOOLS!=='undefined'?TOOLS[id]:null;
+ const f=t?.nutritionFacts||{};
+ const ageValues=[t?.minAge,t?.guideMinAge].filter(Number.isFinite);
+ const minimum=ageValues.length?Math.max(...ageValues):null;
+ const risk=t?.independentSafety?.rating||'unknown';
+ const adult=t?.minorRecommendation==='adult_preparation_only'||['high','unacceptable'].includes(risk)||minimum>=18;
+ const unavailable=id==='eduai-digital-tutoring'||t?.pending===true;
+ const accountText=f.accountEn||'';
+ const costText=f.costEn||'';
+ // Access classification applies to the explicitly documented route, not every feature.
+ const school=t?.schoolOnly===true||/school.managed|teacher.managed|educator account|teacher invitation|school microsoft|school access/i.test(accountText+' '+(t?.ageAccessEn||''))||id==='chatgpt-edu';
+ const noAccount=/^(no account|optional account|no registration|many tutorials without account)/i.test(accountText)||/without an account|students need no account|without account/i.test(costText)||/^(free,? )?without account/i.test(t?.minAgeNoteEn||'')||/δωρεάν, χωρίς λογαριασμό απαιτούμενο για βασική χρήση|δεν απαιτείται λογαριασμός|χωρίς λογαριασμό· τα δεδομένα/i.test(t?.minAgeNote||'');
+ const account=school?'school':noAccount?'no':/\baccount\b/i.test(accountText)&&!/without|no separate|optional/i.test(accountText)?'account':'unknown';
+ // A trial or one-off credits are not an ongoing free route. Preserve exact cost note on card.
+ const limited=t?.guideNoCostEligible===false||/^(no extra cost|no additional cost|access via participating|via existing school|full solution steps require|paid|professional subscription)/i.test(costText)||/limited trial|initial AI credits|no reset/i.test(costText);
+ const free=!limited&&/^(free\b|freely\b|open free\b|public browser\b|public access\b|MIT open source\b|the desktop version is free\b)/i.test(costText);
+ const access=typeof ACCESSIBILITY_INFO==='undefined'?'none':(ACCESSIBILITY_INFO[id]?.status||'none');
+ return {t,minimum,risk,adult,unavailable,school,account,cost:limited?'limited':free?'free':'unknown',access,
+  costNote:langText(f.costEl||(unavailable?'Μη διαθέσιμο':unknown.el),f.costEn||(unavailable?'Unavailable':unknown.en)),
+  accountNote:langText(f.accountEl||(school?'Σχολική ή εκπαιδευτικού πρόσβαση':noAccount?'Βασική χρήση χωρίς λογαριασμό':unknown.el),f.accountEn||(school?'School or educator access':noAccount?'Basic use without account':unknown.en)),
+  ageNote: t?.ageAccessEl&&t?.ageAccessEn?langText(t.ageAccessEl,t.ageAccessEn):minimum!==null?langText(minimum+'+ · ηλικιακό πλαίσιο οδηγού',minimum+'+ · guide age criteria'):unknown,
+  restriction:unavailable?langText('Δεν διατίθεται ακόμη','Not available yet'):adult?langText('Μόνο για ενήλικα / προετοιμασία από ενήλικα','Adults only / adult preparation'):school?langText('Μόνο μέσω εκπαιδευτικού ή σχολείου','Educator or school route only'):null};
+}
+function matchesAge(f,age,id){
+ if(!age)return true;
+ const n=Number(age);
+ if(f.unavailable||f.minimum===null||f.minimum>n)return false;
+ if(n<18&&(f.adult||f.school))return false;
+ if(id==='khan-academy-kids'&&n>8)return false;
+ return true;
+}
+const externalGrid=document.getElementById('externalGrid');
+const factsByCard=new Map();
+function bilingual(el,labels){el.dataset.el=labels.el;el.dataset.en=labels.en;el.textContent=labels.el;return el;}
+function cardLine(card,cls,labels){const line=bilingual(document.createElement('p'),labels);line.className=cls;card.insertBefore(line,card.querySelector('.tool-card__go'));return line;}
+externalTools.forEach(([name,file,tags,desc,descEn])=>{
+ const id=file.replace('.html',''), facts=catalogueFacts(id);
+ const a=document.createElement('a');a.className='tool-card';a.href='/tools/'+file;a.dataset.tags=tags+' external';a.dataset.toolId=id;
+ const t=facts.t;
+ const descriptionEl=t?.shortDescEl||desc,descriptionEn=t?.shortDescEn||descEn||desc;
+ a.dataset.search=[name,desc,descriptionEl,descriptionEn,tags,facts.costNote.el,facts.costNote.en,facts.accountNote.el,facts.accountNote.en,t?.minAgeNote].join(' ').toLowerCase();
+ a.innerHTML='<div class="tool-card__top"><span class="tool-card__icon"></span><span class="tool-card__tag"></span></div><h3></h3><p></p><span class="tool-card__go"></span>';
+ a.querySelector('.tool-card__icon').textContent=icons[tags.split(' ')[0]]||'✨';
+ a.querySelector('h3').textContent=name;
+ bilingual(a.querySelector('p'),langText(descriptionEl,descriptionEn));
+ bilingual(a.querySelector('.tool-card__go'),langText('Περισσότερα →','Learn more →'));
+ bilingual(a.querySelector('.tool-card__tag'),facts.cost==='free'?langText('Δωρεάν επιλογή','Free option'):facts.cost==='limited'?langText('Με προϋποθέσεις','Conditions apply'):langText('Κόστος: βλέπε στοιχεία','Cost: see details'));
+ cardLine(a,'tool-card__cost',facts.costNote);
+ cardLine(a,'tool-card__age-note',facts.ageNote);
+ if(facts.restriction)cardLine(a,'tool-card__restrictions',facts.restriction);
+ if(facts.risk!=='unknown'){
+   const label=riskLabels[facts.risk]||langText(facts.risk,facts.risk);
+   const scope=t?.independentSafety?.scope||'';
+   cardLine(a,'tool-card__risk',langText(label.el+' · '+scope,label.en+' · '+scope));
+ }
+ cardLine(a,'tool-card__account',langText('Πρόσβαση: '+facts.accountNote.el,'Access: '+facts.accountNote.en));
+ const access=accessibilityLabels[facts.access]||unknown;
+ cardLine(a,'tool-card__access',langText('Προσβασιμότητα: '+access.el,'Accessibility: '+access.en));
+ if(id==='digital-tutoring'){a.id='digital-tutoring-card';bilingual(a.querySelector('h3'),langText('Ψηφιακό Φροντιστήριο (ΥΠΑΙΘΑ)','Public Digital Tutoring (Greek Ministry)'));}
+ (facts.unavailable?document.getElementById('pendingGrid'):facts.adult||facts.school?document.getElementById('adultGrid'):externalGrid).appendChild(a);factsByCard.set(a,facts);
+});
 let activeFilter='all';
 const search=document.getElementById('toolSearch');
 const filterBtns=[...document.querySelectorAll('.tools-filter button')];
+const facets=['ageFilter','accountFilter','costFilter','riskFilter','accessFilter'].map(id=>document.getElementById(id));
+for(let age=4;age<=18;age++){const o=document.createElement('option');o.value=String(age);o.textContent=age===18?'18+':String(age);facets[0].appendChild(o);}
 const allCards=()=>[...document.querySelectorAll('.tool-card')];
 function applyFilters(){
-  const q=search.value.trim().toLowerCase();
-  let visibleExternal=0;
-  allCards().forEach(card=>{
-    const tags=(card.dataset.tags||'').split(' ');
-    const hay=((card.dataset.search||'')+' '+card.textContent).toLowerCase();
-    const filterOk=activeFilter==='all'||tags.includes(activeFilter);
-    const searchOk=!q||hay.includes(q);
-    const show=filterOk&&searchOk;
-    card.hidden=!show;
-    if(show&&card.closest('#externalGrid')) visibleExternal++;
-  });
-  document.getElementById('toolCount').textContent=`${visibleExternal} εξωτερικά εργαλεία εμφανίζονται`;
-  document.getElementById('builtinSection').hidden=!document.querySelector('#builtinGrid .tool-card:not([hidden])');
-  document.getElementById('externalSection').hidden=!document.querySelector('#externalGrid .tool-card:not([hidden])');
+ const q=search.value.trim().toLowerCase(),[age,account,cost,risk,access]=facets.map(el=>el.value);
+ const hasFacets=facets.some(el=>el.value);
+ let visibleExternal=0,visibleAny=0;
+ allCards().forEach(card=>{
+   const f=factsByCard.get(card),tags=(card.dataset.tags||'').split(' ');
+   const hay=((card.dataset.search||'')+' '+card.textContent).toLowerCase();
+   const facetOk=!hasFacets||!!f&&matchesAge(f,age,card.dataset.toolId)&&(!account||f.account===account)&&(!cost||f.cost===cost)&&(!risk||f.risk===risk)&&(!access||f.access===access);
+   const show=(activeFilter==='all'||tags.includes(activeFilter))&&(!q||hay.includes(q))&&facetOk;
+   card.hidden=!show;if(show){visibleAny++;if(f)visibleExternal++;}
+ });
+ const en=document.documentElement.lang==='en';
+ document.getElementById('toolCount').textContent=en?visibleExternal+' external tools shown':visibleExternal+' εξωτερικά εργαλεία εμφανίζονται';
+ document.getElementById('builtinSection').hidden=!document.querySelector('#builtinGrid .tool-card:not([hidden])');
+ document.getElementById('externalSection').hidden=!visibleExternal;
+ for(const [section,grid] of [['learnerTools','externalGrid'],['adultTools','adultGrid'],['pendingTools','pendingGrid']])document.getElementById(section).hidden=!document.querySelector('#'+grid+' .tool-card:not([hidden])');
+ document.getElementById('catalogueEmpty').hidden=visibleAny>0;
 }
-filterBtns.forEach(btn=>btn.addEventListener('click',()=>{filterBtns.forEach(b=>b.classList.remove('active'));btn.classList.add('active');activeFilter=btn.dataset.filter;applyFilters();}));
+filterBtns.forEach(btn=>{btn.setAttribute('aria-pressed',String(btn.classList.contains('active')));btn.addEventListener('click',()=>{filterBtns.forEach(b=>{b.classList.toggle('active',b===btn);b.setAttribute('aria-pressed',String(b===btn));});activeFilter=btn.dataset.filter;applyFilters();});});
 search.addEventListener('input',applyFilters);
+facets.forEach(el=>el.addEventListener('change',applyFilters));
+document.getElementById('resetFacets').addEventListener('click',()=>{facets.forEach(el=>el.value='');search.value='';filterBtns.find(btn=>btn.dataset.filter==='all').click();});
 applyFilters();
-
 function setLang(lang){
-  document.documentElement.lang=lang;
-  document.querySelectorAll('[data-el][data-en]').forEach(el=>{el.textContent=el.dataset[lang]||el.textContent});
-  document.getElementById('elBtn').classList.toggle('active',lang==='el');
-  document.getElementById('enBtn').classList.toggle('active',lang==='en');
-  search.placeholder=lang==='el'?'Αναζήτηση εργαλείου ή ανάγκης…':'Search tool or need…';
-  applyFilters();
+ document.documentElement.lang=lang;
+ document.querySelectorAll('[data-el][data-en]').forEach(el=>{el.textContent=el.dataset[lang]||el.textContent;});
+ document.getElementById('elBtn').classList.toggle('active',lang==='el');
+ document.getElementById('enBtn').classList.toggle('active',lang==='en');
+ search.placeholder=lang==='el'?'Αναζήτηση εργαλείου ή ανάγκης…':'Search tool or need…';
+ search.setAttribute('aria-label',lang==='el'?'Αναζήτηση εργαλείων':'Search tools');
+ applyFilters();
 }
 document.getElementById('elBtn').addEventListener('click',()=>setLang('el'));
 document.getElementById('enBtn').addEventListener('click',()=>setLang('en'));

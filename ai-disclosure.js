@@ -12,7 +12,19 @@ function paint(){
   if(el.textContent!==value)el.textContent=value;
  }
 }
-function load(){if(requested)return;requested=true;fetch('/api/tutor-assistant',{cache:'no-store',credentials:'same-origin'}).then(async r=>{if(!r.ok)throw Error('status');const d=await r.json();if(!Array.isArray(d.providers))throw Error('schema');state=d;paint();}).catch(()=>{failed=true;paint();});}
+async function load(){
+ if(requested)return;requested=true;
+ const controller=new AbortController();
+ const timeout=setTimeout(()=>controller.abort(),8000);
+ try{
+  const r=await fetch('/api/tutor-assistant',{cache:'no-store',credentials:'same-origin',signal:controller.signal});
+  if(!r.ok)throw Error('status');
+  const d=await r.json();
+  if(!Array.isArray(d.providers))throw Error('schema');
+  state=d;
+ }catch{failed=true;}
+ finally{clearTimeout(timeout);paint();}
+}
 function refresh(){paint();if(targets().some(el=>!el.closest('details')||el.closest('details').open))load();}
 document.addEventListener('toggle',e=>{if(e.target instanceof HTMLDetailsElement&&e.target.open&&e.target.querySelector('[data-ai-provider-status]'))refresh();},true);
 new MutationObserver(records=>{if(records.some(r=>r.type==='attributes'||Array.from(r.addedNodes).some(n=>n.nodeType===1&&(n.matches?.('[data-ai-provider-status]')||n.querySelector?.('[data-ai-provider-status]')))))refresh();}).observe(document.documentElement,{subtree:true,childList:true,attributes:true,attributeFilter:['lang']});

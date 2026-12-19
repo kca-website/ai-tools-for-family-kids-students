@@ -182,6 +182,9 @@ ids.forEach(id=>{const v=O[id];I[id]=Object.freeze(v?{status:v[0],noteEl:v[1],no
 window.GREEK_SUPPORT_INFO=Object.freeze(I);
 window.AITOOLSKIDS_GREEK_SUPPORT_META=Object.freeze({version:3,reviewed:"2026-10-06",canonicalCount:ids.length});
 
+// The standalone catalogue needs the registry and language records only.
+if(document.currentScript?.hasAttribute("data-catalogue-data-only"))return;
+
 /* Catalogue UX: teacher/executive-function quick filters + Greek filter in High School. */
 const quickState={teacher:false,executive:false};
 const teacherIds=new Set(["magicschool","brisk","diffit","snorkl","questionwell","eduaide"]);

@@ -50,9 +50,32 @@ assert.equal(P.pick({ action: "quiz", zone: "special", grade: "c" })[0].id, "imm
 assert.ok(P.pick({ action: "explain", zone: "middle", grade: "b", subject: "geografia-b-gymnasiou" }).some((p) => p.id === "google-earth"));
 assert.ok(catalog["google-earth"].auditSource && catalog["google-earth"].minAgeNote);
 
+// A unit-level activity is matched only by the exact verified curriculum label and class.
+const availability = require("../secondary-grounding-availability-2026-2027.js");
+assert.ok(P.unitActivities.length >= 25);
+for (const row of P.unitActivities) {
+  assert.ok(availability.has(row.subject, row.topic), row.subject + ": " + row.topic);
+  const input = { action: "explain", zone: row.zone, grade: row.grade, subject: row.subject, topic: row.topic, verifiedUnit: true };
+  for (const lang of ["el","en"]) {
+    const pick = P.pick({ ...input, lang })[0];
+    assert.equal(pick.alignment, "unit");
+    assert.equal(pick.id, row.tool);
+    assert.equal(pick.url, row.url);
+    assert.ok(pick.desc.length > 10);
+  }
+  assert.equal(P.unitActivity({...input, verifiedUnit: false}), null);
+  assert.equal(P.unitActivity({...input, topic: row.topic + "?"}), null);
+  assert.equal(P.unitActivity({...input, grade: "d"}), null);
+  assert.equal(P.unitActivity({...input, zone: "special"}), null);
+  assert.ok(P.pick({...input, verifiedUnit: false}).every(x => x.alignment !== "unit"));
+}
+assert.equal(P.pick({action:"explain",zone:"middle",grade:"c",subject:"fysiki-g-gymnasiou",topic:"not an official label",verifiedUnit:true}).find(x=>x.alignment==="unit"),undefined);
+
 const study = fs.readFileSync(new URL("../study.html", import.meta.url), "utf8");
 assert.doesNotMatch(study, /daskalakos\.ai|Δασκαλάκος AI/i, "no retired fallback recommendation");
 assert.match(study, /<script src="\/study-tool-picks\.js"><\/script>/);
+assert.match(study, /id="unitToolActivity"/);
+assert.match(study, /function renderUnitToolActivity/);
 assert.match(study, /P\.pick\(\{action,zone:\$\('zone'\)\.value,grade:\$\('grade'\)\.value/);
 assert.match(study, /data-tool="'\+esc\(x\.id\)/);
 const reader = fs.readFileSync(new URL("../pdf-text-reader.js", import.meta.url), "utf8");

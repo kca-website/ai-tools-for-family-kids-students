@@ -3,7 +3,7 @@
 //   node scripts/phase10/build.mjs --check  fail if the committed files differ from the data-driven output
 import fs from 'node:fs';
 import path from 'node:path';
-import { REPO, ORIGIN, MODIFIED, loadData, renderPage } from './lib.mjs';
+import { REPO, ORIGIN, modifiedFor, loadData, renderPage } from './lib.mjs';
 import { subjectPages } from './pages-subjects.mjs';
 import { audiencePages } from './pages-audience.mjs';
 
@@ -26,12 +26,12 @@ export function buildSitemap(slugs) {
   let xml = fs.readFileSync(sitemapPath, 'utf8');
   for (const slug of slugs) {
     const loc = `${ORIGIN}/${slug}.html`;
-    const entry = `  <url>\n    <loc>${loc}</loc>\n    <lastmod>${MODIFIED}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>\n`;
+    const entry = `  <url>\n    <loc>${loc}</loc>\n    <lastmod>${modifiedFor(slug)}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>\n`;
     const re = new RegExp(`  <url>\\s*<loc>${loc.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}</loc>[\\s\\S]*?</url>\\n`);
     xml = re.test(xml) ? xml.replace(re, entry) : xml.replace('</urlset>', `${entry}</urlset>`);
   }
   let idx = fs.readFileSync(indexPath, 'utf8');
-  idx = idx.replace(/(<loc>https:\/\/www\.aitools4kids\.gr\/seo-sitemap\.xml<\/loc><lastmod>)[^<]*(<\/lastmod>)/, `$1${MODIFIED}$2`);
+  idx = idx.replace(/(<loc>https:\/\/www\.aitools4kids\.gr\/seo-sitemap\.xml<\/loc><lastmod>)[^<]*(<\/lastmod>)/, `$1${slugs.map(modifiedFor).sort().at(-1)}$2`);
   return { xml, idx };
 }
 

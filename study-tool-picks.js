@@ -85,7 +85,7 @@
    "phet": {
     "name": "PhET Interactive Simulations",
     "url": "https://phet.colorado.edu/el/",
-    "minAge": 0,
+    "minAge": 6,
     "parentAccountRequired": false,
     "el": "Δωρεάν προσομοιώσεις Φυσικής, Χημείας, Βιολογίας, Γης και Μαθηματικών. Δεν είναι chatbot AI: είναι συμπληρωματικό εργαλείο κατανόησης μέσω πειραματισμού.",
     "en": "Free Physics, Chemistry, Biology, Earth Science and Math simulations. Not an AI chatbot: a complementary learning tool based on exploration.",
@@ -94,7 +94,7 @@
    "google-arts-culture": {
     "name": "Google Arts & Culture Learn",
     "url": "https://artsandculture.google.com/project/education",
-    "minAge": 0,
+    "minAge": 6,
     "parentAccountRequired": false,
     "el": "Ψηφιακές συλλογές, ιστορικά θέματα, επιστήμες και εικονικές επισκέψεις. Ορισμένες εμπειρίες χρησιμοποιούν AI/ML, αλλά η υπηρεσία δεν είναι AI tutor.",
     "en": "Digital collections, history and science topics, plus virtual field trips. Some experiences use AI/ML, but the service is not an AI tutor.",
@@ -138,6 +138,312 @@
    }
   };
   // TOOLS-END
+
+  // Independently curated learning activities, not official endorsement or full chapter coverage.
+  // Exact labels are checked against secondary-grounding-availability-2026-2027.js.
+  const UNIT_ACTIVITIES = [
+  {
+    "zone": "middle",
+    "grade": "b",
+    "subject": "mathimatika-b-gymnasiou",
+    "topic": "Μέρος Α · 3.3 — Η συνάρτηση y = α·x",
+    "tool": "geogebra",
+    "url": "https://www.geogebra.org/graphing",
+    "el": "Σχεδίασε την ευθεία για δύο τιμές του συντελεστή. Πρόβλεψε πρώτα πώς θα αλλάξει η γραφική παράσταση.",
+    "en": "Graph a line for two coefficient values. First predict how its graph changes."
+  },
+  {
+    "zone": "middle",
+    "grade": "b",
+    "subject": "mathimatika-b-gymnasiou",
+    "topic": "Μέρος Α · 3.4 — Η συνάρτηση y = α·x + β",
+    "tool": "geogebra",
+    "url": "https://www.geogebra.org/graphing",
+    "el": "Σχεδίασε την ευθεία για δύο τιμές του συντελεστή. Πρόβλεψε πρώτα πώς θα αλλάξει η γραφική παράσταση.",
+    "en": "Graph a line for two coefficient values. First predict how its graph changes."
+  },
+  {
+    "zone": "middle",
+    "grade": "b",
+    "subject": "mathimatika-b-gymnasiou",
+    "topic": "Μέρος Α · 3.2 — Καρτεσιανές συντεταγμένες - Γραφική παράσταση συνάρτησης",
+    "tool": "geogebra",
+    "url": "https://www.geogebra.org/graphing",
+    "el": "Τοποθέτησε σημεία με γνωστές συντεταγμένες και έλεγξε αν ανήκουν στη γραφική παράσταση που σχεδίασες.",
+    "en": "Plot points with known coordinates and check whether they lie on your graph."
+  },
+  {
+    "zone": "middle",
+    "grade": "b",
+    "subject": "mathimatika-b-gymnasiou",
+    "topic": "Μέρος Β · 1.4 — Πυθαγόρειο θεώρημα",
+    "tool": "geogebra",
+    "url": "https://www.geogebra.org/calculator",
+    "el": "Κατασκεύασε ορθογώνιο τρίγωνο, μέτρησε τις πλευρές και έλεγξε τη σχέση τους με το Πυθαγόρειο θεώρημα.",
+    "en": "Construct a right triangle, measure the sides and check the Pythagorean relationship."
+  },
+  {
+    "zone": "middle",
+    "grade": "b",
+    "subject": "mathimatika-b-gymnasiou",
+    "topic": "Μέρος Β · 3.3 — Μήκος κύκλου",
+    "tool": "geogebra",
+    "url": "https://www.geogebra.org/calculator",
+    "el": "Κατασκεύασε κύκλο, άλλαξε την ακτίνα και σύγκρινε τις μετρήσεις περιμέτρου και εμβαδού με τους τύπους του βιβλίου.",
+    "en": "Construct a circle, vary its radius and compare circumference and area with the textbook formulas."
+  },
+  {
+    "zone": "middle",
+    "grade": "b",
+    "subject": "mathimatika-b-gymnasiou",
+    "topic": "Μέρος Β · 3.5 — Εμβαδόν κυκλικού δίσκου",
+    "tool": "geogebra",
+    "url": "https://www.geogebra.org/calculator",
+    "el": "Κατασκεύασε κύκλο, άλλαξε την ακτίνα και σύγκρινε τις μετρήσεις περιμέτρου και εμβαδού με τους τύπους του βιβλίου.",
+    "en": "Construct a circle, vary its radius and compare circumference and area with the textbook formulas."
+  },
+  {
+    "zone": "high",
+    "grade": "a",
+    "subject": "mathimatika-a-lykeiou",
+    "topic": "3.3 Εξισώσεις δευτέρου βαθμού",
+    "tool": "geogebra",
+    "url": "https://www.geogebra.org/graphing",
+    "el": "Βρες τις ρίζες με το χέρι και μετά σχεδίασε το τριώνυμο για να ελέγξεις τα σημεία τομής με τον άξονα x.",
+    "en": "Find the roots by hand, then graph the quadratic to check its x-intercepts."
+  },
+  {
+    "zone": "high",
+    "grade": "a",
+    "subject": "mathimatika-a-lykeiou",
+    "topic": "6.3 Η συνάρτηση f(x)=αx+β",
+    "tool": "geogebra",
+    "url": "https://www.geogebra.org/graphing",
+    "el": "Πρόβλεψε την κλίση και την τομή με τον κατακόρυφο άξονα πριν σχεδιάσεις τη συνάρτηση.",
+    "en": "Predict the slope and y-intercept before graphing the function."
+  },
+  {
+    "zone": "high",
+    "grade": "b",
+    "subject": "algebra-b-lykeiou",
+    "topic": "2.2 Κατακόρυφες και οριζόντιες μετατοπίσεις καμπύλης",
+    "tool": "geogebra",
+    "url": "https://www.geogebra.org/graphing",
+    "el": "Σχεδίασε μια συνάρτηση και τη μετατοπισμένη εκδοχή της. Εξήγησε ποια αλλαγή παρατηρείς.",
+    "en": "Graph a function and its shifted version. Explain the change you observe."
+  },
+  {
+    "zone": "high",
+    "grade": "b",
+    "subject": "algebra-b-lykeiou",
+    "topic": "3.4 Τριγωνομετρικές συναρτήσεις",
+    "tool": "geogebra",
+    "url": "https://www.geogebra.org/graphing",
+    "el": "Σύγκρινε τις γραφικές παραστάσεις ημιτόνου και συνημιτόνου. Βρες την περίοδο πριν ελέγξεις το διάγραμμα.",
+    "en": "Compare sine and cosine graphs. Find the period before checking the graph."
+  },
+  {
+    "zone": "middle",
+    "grade": "c",
+    "subject": "fysiki-g-gymnasiou",
+    "topic": "Αντίσταση, νόμος του Ohm και συνδεσμολογία",
+    "tool": "phet",
+    "url": "https://phet.colorado.edu/el/simulations/ohms-law",
+    "el": "Άλλαξε την τάση και την αντίσταση μία κάθε φορά. Πρόβλεψε την ένταση του ρεύματος πριν την παρατήρηση.",
+    "en": "Change voltage and resistance one at a time. Predict the current before observing it."
+  },
+  {
+    "zone": "middle",
+    "grade": "c",
+    "subject": "fysiki-g-gymnasiou",
+    "topic": "Ηλεκτρικό ρεύμα και κυκλώματα",
+    "tool": "phet",
+    "url": "https://phet.colorado.edu/el/simulations/circuit-construction-kit-dc",
+    "el": "Φτιάξε ένα απλό κλειστό κύκλωμα και εξήγησε τι συμβαίνει όταν ανοίγεις τον διακόπτη.",
+    "en": "Build a simple closed circuit and explain what happens when you open the switch."
+  },
+  {
+    "zone": "middle",
+    "grade": "c",
+    "subject": "fysiki-g-gymnasiou",
+    "topic": "Κεφάλαιο 2 — Ηλεκτρικό ρεύμα",
+    "tool": "phet",
+    "url": "https://phet.colorado.edu/el/simulations/circuit-construction-kit-dc",
+    "el": "Φτιάξε ένα απλό κλειστό κύκλωμα και εξήγησε τι συμβαίνει όταν ανοίγεις τον διακόπτη.",
+    "en": "Build a simple closed circuit and explain what happens when you open the switch."
+  },
+  {
+    "zone": "middle",
+    "grade": "c",
+    "subject": "fysiki-g-gymnasiou",
+    "topic": "Διάθλαση, ανάλυση φωτός και χρώμα",
+    "tool": "phet",
+    "url": "https://phet.colorado.edu/el/simulations/bending-light",
+    "el": "Άλλαξε τη γωνία πρόσπτωσης και παρατήρησε την πορεία της ανακλώμενης και της διαθλώμενης ακτίνας.",
+    "en": "Change the incidence angle and observe the reflected and refracted rays."
+  },
+  {
+    "zone": "middle",
+    "grade": "c",
+    "subject": "fysiki-g-gymnasiou",
+    "topic": "Κεφάλαιο 7 — Ανάκλαση του φωτός",
+    "tool": "phet",
+    "url": "https://phet.colorado.edu/el/simulations/bending-light",
+    "el": "Άλλαξε τη γωνία πρόσπτωσης και παρατήρησε την πορεία της ανακλώμενης και της διαθλώμενης ακτίνας.",
+    "en": "Change the incidence angle and observe the reflected and refracted rays."
+  },
+  {
+    "zone": "middle",
+    "grade": "c",
+    "subject": "fysiki-g-gymnasiou",
+    "topic": "Κεφάλαιο 8 — Διάθλαση του φωτός",
+    "tool": "phet",
+    "url": "https://phet.colorado.edu/el/simulations/bending-light",
+    "el": "Άλλαξε τη γωνία πρόσπτωσης και παρατήρησε την πορεία της ανακλώμενης και της διαθλώμενης ακτίνας.",
+    "en": "Change the incidence angle and observe the reflected and refracted rays."
+  },
+  {
+    "zone": "middle",
+    "grade": "c",
+    "subject": "fysiki-g-gymnasiou",
+    "topic": "Ταλαντώσεις και εκκρεμές",
+    "tool": "phet",
+    "url": "https://phet.colorado.edu/el/simulations/pendulum-lab",
+    "el": "Άλλαξε το μήκος του εκκρεμούς και μέτρησε την περίοδο. Κράτησε τις υπόλοιπες μεταβλητές σταθερές.",
+    "en": "Change pendulum length and measure the period, keeping other variables fixed."
+  },
+  {
+    "zone": "middle",
+    "grade": "c",
+    "subject": "fysiki-g-gymnasiou",
+    "topic": "Κεφάλαιο 4 — Ταλαντώσεις",
+    "tool": "phet",
+    "url": "https://phet.colorado.edu/el/simulations/pendulum-lab",
+    "el": "Άλλαξε το μήκος του εκκρεμούς και μέτρησε την περίοδο. Κράτησε τις υπόλοιπες μεταβλητές σταθερές.",
+    "en": "Change pendulum length and measure the period, keeping other variables fixed."
+  },
+  {
+    "zone": "middle",
+    "grade": "b",
+    "subject": "physics-gymnasiou",
+    "topic": "3.4 — Δύναμη και ισορροπία",
+    "tool": "phet",
+    "url": "https://phet.colorado.edu/el/simulations/forces-and-motion-basics",
+    "el": "Εφάρμοσε αντίθετες δυνάμεις, σύγκρινε τη συνισταμένη και πρόβλεψε τη μεταβολή της κίνησης.",
+    "en": "Apply opposing forces, compare their net force and predict the change in motion."
+  },
+  {
+    "zone": "middle",
+    "grade": "b",
+    "subject": "physics-gymnasiou",
+    "topic": "3.6 — Δύναμη και μεταβολή της ταχύτητας",
+    "tool": "phet",
+    "url": "https://phet.colorado.edu/el/simulations/forces-and-motion-basics",
+    "el": "Εφάρμοσε αντίθετες δυνάμεις, σύγκρινε τη συνισταμένη και πρόβλεψε τη μεταβολή της κίνησης.",
+    "en": "Apply opposing forces, compare their net force and predict the change in motion."
+  },
+  {
+    "zone": "high",
+    "grade": "a",
+    "subject": "fysiki-a-lykeiou",
+    "topic": "1.2.4 Δεύτερος νόμος του Νεύτωνα",
+    "tool": "phet",
+    "url": "https://phet.colorado.edu/el/simulations/forces-and-motion-basics",
+    "el": "Άλλαξε τη συνισταμένη δύναμη ή τη μάζα και σύγκρινε την επιτάχυνση με την πρόβλεψή σου από τον δεύτερο νόμο.",
+    "en": "Vary net force or mass and compare acceleration with your prediction from Newton’s second law."
+  },
+  {
+    "zone": "high",
+    "grade": "a",
+    "subject": "fysiki-a-lykeiou",
+    "topic": "1.3.7 Τριβή",
+    "tool": "phet",
+    "url": "https://phet.colorado.edu/el/simulations/forces-and-motion-basics",
+    "el": "Σύγκρινε την κίνηση με και χωρίς τριβή, χωρίς να αλλάξεις τη μάζα.",
+    "en": "Compare motion with and without friction, keeping mass fixed."
+  },
+  {
+    "zone": "middle",
+    "grade": "b",
+    "subject": "physics-gymnasiou",
+    "topic": "5.2 — Δυναμική-κινητική ενέργεια, δύο βασικές μορφές ενέργειας",
+    "tool": "phet",
+    "url": "https://phet.colorado.edu/el/simulations/energy-skate-park-basics",
+    "el": "Πρόβλεψε πού μεγιστοποιείται η κινητική ή η δυναμική ενέργεια και έλεγξε το διάγραμμα.",
+    "en": "Predict where kinetic or potential energy is greatest and check the diagram."
+  },
+  {
+    "zone": "middle",
+    "grade": "b",
+    "subject": "physics-gymnasiou",
+    "topic": "5.3 — Η μηχανική ενέργεια και η διατήρησή της",
+    "tool": "phet",
+    "url": "https://phet.colorado.edu/el/simulations/energy-skate-park-basics",
+    "el": "Πρόβλεψε πού μεγιστοποιείται η κινητική ή η δυναμική ενέργεια και έλεγξε το διάγραμμα.",
+    "en": "Predict where kinetic or potential energy is greatest and check the diagram."
+  },
+  {
+    "zone": "high",
+    "grade": "a",
+    "subject": "fysiki-a-lykeiou",
+    "topic": "2.1.4 Μηχανική ενέργεια",
+    "tool": "phet",
+    "url": "https://phet.colorado.edu/el/simulations/energy-skate-park-basics",
+    "el": "Έλεγξε πώς μεταβάλλονται οι μορφές ενέργειας κατά την κίνηση και σύγκρινε το άθροισμα χωρίς τριβή.",
+    "en": "Check how energy forms change during motion and compare their sum without friction."
+  },
+  {
+    "zone": "middle",
+    "grade": "b",
+    "subject": "chimeia-b-gymnasiou",
+    "topic": "Γενική Ενότητα 1 · 1.2 — Καταστάσεις των υλικών",
+    "tool": "phet",
+    "url": "https://phet.colorado.edu/el/simulations/states-of-matter-basics",
+    "el": "Σύγκρινε τη διάταξη και την κίνηση των σωματιδίων σε στερεό, υγρό και αέριο.",
+    "en": "Compare particle arrangement and motion in solids, liquids and gases."
+  },
+  {
+    "zone": "middle",
+    "grade": "b",
+    "subject": "chimeia-b-gymnasiou",
+    "topic": "Γενική Ενότητα 2 · 2.9 — Υποατομικά σωματίδια - Ιόντα",
+    "tool": "phet",
+    "url": "https://phet.colorado.edu/el/simulations/build-an-atom",
+    "el": "Άλλαξε τον αριθμό πρωτονίων και ηλεκτρονίων και παρατήρησε πότε αλλάζει το στοιχείο ή το φορτίο.",
+    "en": "Change the proton and electron counts and observe when the element or charge changes."
+  },
+  {
+    "zone": "middle",
+    "grade": "b",
+    "subject": "chimeia-b-gymnasiou",
+    "topic": "Γενική Ενότητα 2 · 2.11 — Χημική εξίσωση",
+    "tool": "phet",
+    "url": "https://phet.colorado.edu/el/simulations/balancing-chemical-equations",
+    "el": "Ισοστάθμισε πρώτα στο χαρτί και μετά έλεγξε αν ο αριθμός ατόμων κάθε στοιχείου παραμένει ίδιος.",
+    "en": "Balance an equation on paper first, then check whether each element has the same atom count on both sides."
+  },
+  {
+    "zone": "middle",
+    "grade": "c",
+    "subject": "chimeia-g-gymnasiou",
+    "topic": "Οξέα, βάσεις και κλίμακα pH",
+    "tool": "phet",
+    "url": "https://phet.colorado.edu/el/simulations/ph-scale",
+    "el": "Σύγκρινε το pH διαφορετικών διαλυμάτων και ταξινόμησέ τα σε όξινα, ουδέτερα ή βασικά.",
+    "en": "Compare the pH of different solutions and classify them as acidic, neutral or basic."
+  }
+];
+
+  function unitActivity({ zone, grade, subject, topic, verifiedUnit, lang = "el" } = {}) {
+    if (!verifiedUnit || !topic || !subject) return null;
+    const age = ageFor(zone, grade);
+    if (age === null) return null;
+    const row = UNIT_ACTIVITIES.find(r => r.zone === zone && r.grade === grade && r.subject === subject && r.topic === topic);
+    if (!row || !allowed(row.tool, age)) return null;
+    const t = TOOLS[row.tool];
+    return { id: row.tool, name: t.name, url: row.url, desc: lang === "en" ? row.en : row.el,
+      age: t.minAge, parent: t.parentAccountRequired, reviewed: t.reviewed, alignment: "unit", topic: row.topic };
+  }
 
   // Youngest typical age at the start of the school year for each grade.
   const AGES = {
@@ -188,22 +494,25 @@
   }
 
   // → [{ id, name, url, desc, age, parent, reviewed }] — at most 3 (2 for special education).
-  function pick({ action, zone, grade, subject = "", subjectLabel = "", lang = "el" } = {}) {
+  function pick({ action, zone, grade, subject = "", subjectLabel = "", topic = "", canonicalSubject = "", verifiedUnit = false, lang = "el" } = {}) {
     const age = ageFor(zone, grade);
     const special = zone === "special";
     const max = special ? 2 : 3;
     const actionIds = (ACTIONS[action] || FALLBACK).filter((id) => allowed(id, age));
     const order = [];
+    const unit = unitActivity({zone, grade, subject: canonicalSubject || subject, topic, verifiedUnit, lang}) || unitActivity({zone, grade, subject, topic, verifiedUnit, lang});
+    if (unit) order.push(unit.id);
     if (special && allowed("immersive-reader", age)) order.push("immersive-reader");
     order.push(...actionIds.slice(0, 2));
     order.push(...subjectTools(subject, subjectLabel).filter((id) => allowed(id, age)).slice(0, 1));
     order.push(...actionIds.slice(2));
     const ids = [...new Set(order)].slice(0, max);
     return ids.map((id) => {
+      if (unit?.id === id) return unit;
       const t = TOOLS[id];
-      return { id, name: t.name, url: t.url, desc: lang === "en" ? t.en : t.el, age: t.minAge, parent: t.parentAccountRequired, reviewed: t.reviewed };
+      return { alignment: subjectTools(subject, subjectLabel).includes(id) ? "subject" : "activity", id, name: t.name, url: t.url, desc: lang === "en" ? t.en : t.el, age: t.minAge, parent: t.parentAccountRequired, reviewed: t.reviewed };
     });
   }
 
-  return Object.freeze({ tools: TOOLS, actions: ACTIONS, ageFor, allowed, pick });
+  return Object.freeze({ tools: TOOLS, actions: ACTIONS, ageFor, allowed, pick, unitActivity, unitActivities: Object.freeze(UNIT_ACTIVITIES.map(Object.freeze)) });
 });

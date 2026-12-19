@@ -24,8 +24,8 @@ function picksData(T = loadCatalog()) {
   for (const id of IDS) {
     const t = T[id];
     if (!t) throw new Error("tool missing from catalog: " + id);
-    if (t.minorRecommendation === "adult_preparation_only") continue;
-    tools[id] = { name: t.name, url: t.url, minAge: Number.isInteger(t.minAge) ? t.minAge : 0,
+    if (t.minorRecommendation === "adult_preparation_only" || t.schoolOnly || ["high","unacceptable"].includes(t.independentSafety?.rating)) continue;
+    tools[id] = { name: t.name, url: t.url, minAge: Math.max(Number.isInteger(t.minAge) ? t.minAge : 0, Number.isInteger(t.guideMinAge) ? t.guideMinAge : 0),
       parentAccountRequired: !!t.parentAccountRequired, el: t.shortDescEl, en: t.shortDescEn, reviewed: t.lastReviewed || "" };
   }
   return tools;

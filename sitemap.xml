@@ -20,7 +20,7 @@
   </url>
   <url>
     <loc>https://www.aitools4kids.gr/school-ai-use.html</loc>
-    <lastmod>2026-09-27</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -409,7 +409,7 @@
   </url>
   <url>
     <loc>https://www.aitools4kids.gr/en/school-ai-use.html</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -504,5 +504,11 @@
   <url>
     <loc>https://www.aitools4kids.gr/tools/crossword-labs.html</loc>
     <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://www.aitools4kids.gr/elegxos-aporritou.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 </urlset>

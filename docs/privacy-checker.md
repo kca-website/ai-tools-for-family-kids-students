@@ -1,0 +1,6 @@
+# Privacy checker
+This standalone client-side page applies heuristic text patterns, not an anonymisation guarantee. No network I/O, external assets, analytics, persistent storage, accounts, API or server-side processing is used by the checker. The public-site builder excludes the page from feedback-script injection. The CSP hash pins its sole inline script and prohibits fetch/connect, form submission and external resources. Ordinary page loading still uses the website host; browser extensions, keyboard software and the system clipboard are outside the site's control.
+
+Labels, telephone/email and identifier patterns are incomplete; unlabelled names, addresses, semantic context, handwriting and images require human review. Review is required before the copy button is enabled. Never use real sensitive learner data to test this page, and follow school rules for all educational processing.
+
+References: [EDPB data protection principles](https://www.edpb.europa.eu/sme-data-protection-guide/data-protection-basics_en); [MDN connect-src](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Content-Security-Policy/connect-src); [MDN form-action](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Content-Security-Policy/form-action).

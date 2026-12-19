@@ -7,7 +7,7 @@ const context=vm.createContext({console,document:{currentScript:{hasAttribute:()
 context.window=context;context.addEventListener=noop;
 const html=read('tools/index.html');
 const script=html.slice(html.indexOf('const externalTools'),html.indexOf("const externalGrid=document.getElementById"));
-vm.runInContext(read('data.js')+';'+read('accessibility-data.js')+';'+read('greek-support-data.js')+';'+read('september-2026-tool-audit.js')+';'+script+';this.test={catalogueFacts,matchesAge,externalTools}',context);
+vm.runInContext(read('data.js')+';'+read('accessibility-data.js')+';'+read('greek-support-data.js')+';'+read('september-2026-tool-audit.js')+';'+script+';this.test={catalogueFacts,matchesAge,externalTools,limitationRecord}',context);
 const {catalogueFacts:f,matchesAge:a,externalTools:rows}=context.test;
 assert.equal(new Set(rows.map(r=>r[1])).size,rows.length);
 assert.ok(rows.length>=90);
@@ -34,3 +34,13 @@ assert.match(html,/id="catalogueEmpty"/);
 assert.match(html,/id="adultGrid"/);
 assert.match(html,/aria-live="polite"/);
 console.log('Catalogue facets passed:',rows.length,'external entries; restrictive age/access, costs, unknowns and risk');
+
+const records=rows.map(([name,file])=>context.test.limitationRecord(file.replace('.html',''),name));
+assert.equal(records.length,rows.length);
+for(const rec of records){assert.ok(rec.id&&rec.name&&rec.guidePath&&rec.age.el&&rec.age.en,rec.id);assert.ok(rec.privacy.el&&rec.privacy.en,rec.id);assert.ok(rec.sources.every(s=>/^https?:\/\//.test(s)),rec.id);}
+assert.equal(records.find(x=>x.id==='chatgpt').risk.rating,'unacceptable');
+assert.equal(records.find(x=>x.id==='chatgpt').risk.scope,'ChatGPT for Teens');
+assert.equal(context.test.limitationRecord('unknown-tool','Unknown').risk.rating,'unknown');
+assert.equal(context.test.limitationRecord('unknown-tool','Unknown').sourceReview,null);
+assert.match(html,/id="limitationsToggle"/);assert.match(html,/id="limitationsExport"/);assert.match(html,/id="limitationsRegister"/);
+console.log('Public limitations register:',records.length,'records;',records.filter(r=>r.sourceReview).length,'scoped review dates');

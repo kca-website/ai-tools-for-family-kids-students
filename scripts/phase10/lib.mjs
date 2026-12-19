@@ -12,6 +12,21 @@ export const REPO = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '
 export const ORIGIN = 'https://www.aitools4kids.gr';
 export const SITE_NAME = 'AI Tools for Family, Kids & Students';
 export const MODIFIED = '2026-09-30';
+export const modifiedFor = slug => slug === 'ai-gia-goneis' ? '2026-12-19' : MODIFIED;
+
+// The family widget is part of the authored parent landing page, not a manual HTML patch.
+const FAMILY_AGREEMENT_HEAD = `<style>
+#familyAgreement{border:1px solid #c9d9e8;border-radius:14px;padding:20px;margin-block:24px;background:#f6fafc;color:#172c3c}
+#familyAgreement h2{margin-top:0}.family-agreement-langs{display:flex;gap:8px;flex-wrap:wrap}
+.family-agreement-langs button{border:1px solid #56748a;border-radius:7px;background:white;padding:7px 12px;color:#172c3c;cursor:pointer}
+.family-agreement-langs button[aria-pressed=true]{background:#244a66;color:white}
+.family-agreement-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-block:16px}
+.family-agreement-grid label{display:block;font-weight:600;min-width:0}.family-agreement-grid select{display:block;width:100%;margin-top:6px;border:1px solid #768c99;border-radius:7px;background:white;color:#172c3c;padding:10px;font:inherit;min-height:44px}
+.family-agreement-result{margin-top:16px}.family-agreement-result textarea{display:block;width:100%;box-sizing:border-box;font:inherit;line-height:1.55;border:1px solid #768c99;border-radius:7px;padding:12px;background:white;color:#172c3c;resize:vertical;margin-bottom:12px}
+#familyAgreement button:focus-visible,#familyAgreement select:focus-visible,#familyAgreement textarea:focus-visible{outline:3px solid #116c99;outline-offset:3px}.family-agreement-note{font-size:.92em}
+@media(max-width:600px){.family-agreement-grid{grid-template-columns:1fr}#familyAgreement{padding:14px}}
+</style><script defer src="/family-ai-agreement.js"></script>`;
+const FAMILY_AGREEMENT_SECTION = `<section id="familyAgreement" aria-labelledby="familyAgreementTitle"><h2 id="familyAgreementTitle">Η δική μας συμφωνία χρήσης AI</h2><p>Ενεργοποίησε JavaScript για να δημιουργήσεις τη συμφωνία. Μπορείς επίσης να συζητήσεις τους κανόνες ηλικίας, ιδιωτικότητας και προσπάθειας χωρίς AI παρακάτω.</p></section>`;
 export const OG_IMAGE = `${ORIGIN}/assets/og-image.png`;
 
 // Authored quick answers kept in the source generator (previously added directly to HTML).
@@ -134,6 +149,8 @@ function renderDeep(deep) {
 
 export function renderPage(d, spec) {
   const url = `${ORIGIN}/${spec.slug}.html`;
+  const modified = modifiedFor(spec.slug);
+  const family = spec.slug === 'ai-gia-goneis';
   const sections = spec.sections.map((s) => {
     const parts = [`<h2>${s.h2}</h2>`];
     for (const b of s.body) {
@@ -162,7 +179,7 @@ export function renderPage(d, spec) {
   const graph = [
     {
       '@type': 'WebPage', '@id': `${url}#webpage`, url, name: spec.title, description: spec.description, inLanguage: 'el',
-      isAccessibleForFree: true, dateModified: MODIFIED,
+      isAccessibleForFree: true, dateModified: modified,
       isPartOf: { '@type': 'WebSite', name: SITE_NAME, url: `${ORIGIN}/` },
       publisher: { '@type': 'Organization', name: SITE_NAME, url: `${ORIGIN}/` },
       audience: { '@type': 'EducationalAudience', educationalRole: spec.audienceRole },
@@ -193,12 +210,12 @@ export function renderPage(d, spec) {
 <link rel="stylesheet" href="/seo-guide.css"><link rel="stylesheet" href="/seo-landing.css">
 ${jsonLd({ '@context': 'https://schema.org', '@graph': graph })}
 <link rel="stylesheet" href="/site-chrome.css"><script defer src="/site-chrome.js"></script>
-</head><body><header class="top"><div class="top__in"><a class="brand" href="/">🤖 ${esc(SITE_NAME)}</a><a class="home" href="/">Αρχική</a></div></header>
+${family ? FAMILY_AGREEMENT_HEAD : ''}</head><body><header class="top"><div class="top__in"><a class="brand" href="/">🤖 ${esc(SITE_NAME)}</a><a class="home" href="/">Αρχική</a></div></header>
 <main class="wrap" id="main">${crumbHtml}
 <section class="hero"><div class="kicker">${esc(spec.kicker)}</div><h1>${esc(spec.h1)}</h1><p class="lead">${spec.lead}</p><ul class="chips" aria-label="Βασικά στοιχεία" style="list-style:none;padding:0">${spec.chips.map((c) => `<li class="chip">${esc(c)}</li>`).join('')}</ul></section>
 ${QUICK_ANSWERS[spec.slug] || ''}<article><div class="toc"><strong>${spec.quick.title}</strong><ul>${spec.quick.bullets.map((b) => `<li>${b}</li>`).join('')}</ul><div class="buttons"><a class="btn" href="${esc(spec.quick.cta[1])}">${spec.quick.cta[0]}</a></div></div>
-${sections}${faqHtml}${cta}<section class="related"><h2>Σχετικές σελίδες</h2><div class="related-grid">${related}</div></section>
-<p class="meta-line">Τελευταία ενημέρωση: ${MODIFIED.split('-').reverse().join('/')}. ${spec.metaNote || 'Ανεξάρτητο, δωρεάν εκπαιδευτικό έργο· δεν αποτελεί επίσημο προϊόν κανενός παρόχου AI.'}</p></article></main>
+${family ? FAMILY_AGREEMENT_SECTION : ''}${sections}${faqHtml}${cta}<section class="related"><h2>Σχετικές σελίδες</h2><div class="related-grid">${related}</div></section>
+<p class="meta-line">Τελευταία ενημέρωση: ${modified.split('-').reverse().join('/')}${family ? ' (προσθήκη οικογενειακής συμφωνίας)' : ''}. ${spec.metaNote || 'Ανεξάρτητο, δωρεάν εκπαιδευτικό έργο· δεν αποτελεί επίσημο προϊόν κανενός παρόχου AI.'}</p></article></main>
 <footer class="page-foot wrap"><div class="footer-links"><a href="/">Αρχική</a><a href="/methodology.html">Μεθοδολογία</a><a href="/ai-transparency.html">Διαφάνεια AI</a><a href="/accessibility.html">Προσβασιμότητα</a><a href="/privacy-policy.html">Πολιτική Απορρήτου</a></div></footer>
 <script type="module">import{inject}from'https://cdn.jsdelivr.net/npm/@vercel/analytics@1/+esm';inject();</script></body></html>
 `;

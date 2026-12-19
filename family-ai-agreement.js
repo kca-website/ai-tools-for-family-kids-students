@@ -59,7 +59,7 @@
       for(const [key,field,options] of [["age","age","ages"],["need","need","needs"],["access","access","accesses"],["rhythm","rhythm","rhythms"]]){
         const label=cEl("label",c[field]);const select=cEl("select");select.name=key;select.required=true;
         if(key==="age"){const opt=cEl("option",c.choose);opt.value="";opt.disabled=true;select.append(opt)}
-        Object.entries(c[options]).forEach(([value,text])=>{const o=cEl("option",text);o.value=value;select.append(o)});
+        (key==="age"?["4-6","7-11","12-14","15-17","18"].map(value=>[value,c[options][value]]):Object.entries(c[options])).forEach(([value,text])=>{const o=cEl("option",text);o.value=value;select.append(o)});
         select.value=choices[key];select.onchange=()=>{choices[key]=select.value;result.hidden=true;status.textContent=""};label.append(select);grid.append(label);
       }
       const submit=cEl("button",c.make);submit.type="submit";submit.className="btn";

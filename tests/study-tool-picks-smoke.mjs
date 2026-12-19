@@ -74,6 +74,8 @@ assert.equal(P.pick({action:"explain",zone:"middle",grade:"c",subject:"fysiki-g-
 const study = fs.readFileSync(new URL("../study.html", import.meta.url), "utf8");
 assert.doesNotMatch(study, /daskalakos\.ai|Δασκαλάκος AI/i, "no retired fallback recommendation");
 assert.match(study, /<script src="\/study-tool-picks\.js"><\/script>/);
+assert.match(study, /id="unitToolActivity"/);
+assert.match(study, /function renderUnitToolActivity/);
 assert.match(study, /P\.pick\(\{action,zone:\$\('zone'\)\.value,grade:\$\('grade'\)\.value/);
 assert.match(study, /data-tool="'\+esc\(x\.id\)/);
 const reader = fs.readFileSync(new URL("../pdf-text-reader.js", import.meta.url), "utf8");

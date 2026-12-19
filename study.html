@@ -110,6 +110,7 @@
       <div id="standardStudyFields">
       <label for="subject" data-el="Μάθημα" data-en="Subject">Μάθημα</label><select id="subject"></select>
       <label for="topicPick" data-el="Ενότητα / θέμα" data-en="Unit / topic">Ενότητα / θέμα</label><select id="topicPick"></select>
+      <div id="unitToolActivity" class="alt-ai hidden" aria-live="polite"></div>
       <div id="customTopicFields">
         <label for="topicCustom" data-el="Ή γράψε δικό σου θέμα" data-en="Or enter your own topic">Ή γράψε δικό σου θέμα</label><textarea id="topicCustom" placeholder="π.χ. Σύγκριση δεκαδικών"></textarea>
         
@@ -252,7 +253,7 @@
   const $=id=>document.getElementById(id), resolver=()=>window.AITOOLSKIDS_CURRICULUM_RESOLVER;
   const savedStudyContext=window.AITOOLSKIDS_STUDY_CONTEXT?.readPersisted();
   const grades={primary:[['a','Α΄'],['b','Β΄'],['c','Γ΄'],['d','Δ΄'],['e','Ε΄'],['st','ΣΤ΄']],middle:[['a','Α΄'],['b','Β΄'],['c','Γ΄']],high:[['a','Α΄'],['b','Β΄'],['c','Γ΄']],special:[['a','Α΄ Ειδικού Γυμνασίου'],['b','Β΄ Ειδικού Γυμνασίου'],['c','Γ΄ Ειδικού Γυμνασίου'],['la','Α΄ Ειδικού Λυκείου'],['lb','Β΄ Ειδικού Λυκείου'],['lc','Γ΄ Ειδικού Λυκείου'],['ea','Α΄ Λυκείου ΕΝ.Ε.Ε.ΓΥ.-Λ.'],['eb','Β΄ Λυκείου ΕΝ.Ε.Ε.ΓΥ.-Λ.'],['ec','Γ΄ Λυκείου ΕΝ.Ε.Ε.ΓΥ.-Λ.'],['ed','Δ΄ Λυκείου ΕΝ.Ε.Ε.ΓΥ.-Λ.']]};
-  function localize(){document.documentElement.lang=lang;document.querySelectorAll('[data-el][data-en]').forEach(n=>n.textContent=n.dataset[lang]);document.querySelectorAll('option[data-el][data-en]').forEach(n=>n.textContent=n.dataset[lang]);if($('gelPracticeTopic')?.options?.length){const v=$('gelPracticeTopic').value;populateGelPracticeTopics();if([...$('gelPracticeTopic').options].some(o=>o.value===v))$('gelPracticeTopic').value=v;}$('topicCustom').placeholder=lang==='el'?'π.χ. Σύγκριση δεκαδικών':'e.g. Comparing decimals';$('elBtn').classList.toggle('active',lang==='el');$('enBtn').classList.toggle('active',lang==='en');$('elBtn').setAttribute('aria-pressed',String(lang==='el'));$('enBtn').setAttribute('aria-pressed',String(lang==='en'));populateGrades();renderCharacterRoutes();}
+  function localize(){document.documentElement.lang=lang;document.querySelectorAll('[data-el][data-en]').forEach(n=>n.textContent=n.dataset[lang]);document.querySelectorAll('option[data-el][data-en]').forEach(n=>n.textContent=n.dataset[lang]);if($('gelPracticeTopic')?.options?.length){const v=$('gelPracticeTopic').value;populateGelPracticeTopics();if([...$('gelPracticeTopic').options].some(o=>o.value===v))$('gelPracticeTopic').value=v;}$('topicCustom').placeholder=lang==='el'?'π.χ. Σύγκριση δεκαδικών':'e.g. Comparing decimals';$('elBtn').classList.toggle('active',lang==='el');$('enBtn').classList.toggle('active',lang==='en');$('elBtn').setAttribute('aria-pressed',String(lang==='el'));$('enBtn').setAttribute('aria-pressed',String(lang==='en'));populateGrades();renderCharacterRoutes();renderUnitToolActivity();}
   function saveLang(value){try{localStorage.setItem('aitools4kids_lang',value)}catch(_){}}
   $('elBtn').onclick=()=>{lang='el';saveLang(lang);localize()}; $('enBtn').onclick=()=>{lang='en';saveLang(lang);localize()};
 
@@ -575,6 +576,7 @@
     });
   }
   function publishSharedStudyContext(studyAction=''){
+    renderUnitToolActivity();
     const api=window.AITOOLSKIDS_STUDY_CONTEXT,ctx=sharedStudyContext(studyAction);
     return api&&ctx?api.publish(ctx):ctx;
   }
@@ -784,6 +786,7 @@
   }
   document.addEventListener('change',refreshStudyCharacters);
   $('topicCustom').addEventListener('input',refreshStudyCharacters);
+  $('topicCustom').addEventListener('input',renderUnitToolActivity);
 
   let interactiveAction='', interactiveHistory=[], interactiveStep=0, interactiveTotal=0, lastServerPayload=null;
 
@@ -954,16 +957,33 @@
     $('aiOutput').replaceChildren(grid);
   }
 
-  function renderAltAi(action){
-    const P=window.AITOOLSKIDS_STUDY_TOOL_PICKS;
-    if(!P){ $('altAiGrid').replaceChildren(); $('altAi').classList.add('hidden'); return; }
-    // Reviewed catalog tools, filtered by the student's age (never below the age a tool's terms allow).
+  function unitToolContext(){
     const sel=$('subject');
     const topic=$('topicPick').selectedOptions?.[0]?.dataset?.label||'';
     const canonicalSubject=selectedSubjectId();
     const verifiedUnit=!!(topic && $('topicPick').value && !$('topicCustom').value.trim() && !isEpal() && !attached?.text &&
       ['middle','high'].includes($('zone').value) &&
       [sel.value,canonicalSubject].some(id=>window.AITOOLSKIDS_SECONDARY_GROUNDING_AVAILABILITY?.has?.(id,topic)));
+    return {zone:$('zone').value,grade:$('grade').value,subject:sel.value,topic,canonicalSubject,verifiedUnit,lang};
+  }
+  function renderUnitToolActivity(){
+    const mount=$('unitToolActivity'),P=window.AITOOLSKIDS_STUDY_TOOL_PICKS;
+    if(!mount)return;
+    const c=unitToolContext();
+    const x=P?.unitActivity({...c,subject:c.canonicalSubject})||P?.unitActivity(c);
+    mount.replaceChildren();
+    mount.classList.toggle('hidden',!x);
+    if(!x)return;
+    const heading=lang==='en'?'Activity for the selected unit':'Δραστηριότητα για την επιλεγμένη ενότητα';
+    const note=lang==='en'?'Guide suggestion, not official endorsement. You can try it without an AI response.':'Πρόταση του οδηγού, όχι επίσημη έγκριση. Μπορείς να τη δοκιμάσεις χωρίς απάντηση AI.';
+    mount.innerHTML='<h4>'+esc(heading)+'</h4><a class="alt-ai-card" href="'+esc(x.url)+'" target="_blank" rel="noopener noreferrer"><strong>'+esc(x.name)+'</strong><span>'+esc(x.desc)+'</span></a><p class="alt-ai-note">'+esc(note)+'</p>';
+  }
+  function renderAltAi(action){
+    const P=window.AITOOLSKIDS_STUDY_TOOL_PICKS;
+    if(!P){ $('altAiGrid').replaceChildren(); $('altAi').classList.add('hidden'); return; }
+    // Reviewed catalog tools, filtered by the student's age.
+    const sel=$('subject');
+    const {topic,canonicalSubject,verifiedUnit}=unitToolContext();
     const items=P.pick({action,zone:$('zone').value,grade:$('grade').value,subject:sel.value,subjectLabel:sel.selectedOptions?.[0]?.textContent||'',topic,canonicalSubject,verifiedUnit,lang});
     const badge=x=>(x.age?(lang==='en'?'Guide age: ':'Ηλικία οδηγού: ')+x.age+'+':(lang==='en'?'No fixed age recorded':'Δεν έχει καταχωριστεί σταθερό όριο'))+(x.parent?(lang==='en'?' · account by a parent':' · λογαριασμός από γονέα'):'');
     const alignment=x=>x.alignment==='unit'?(lang==='en'?'Activity for the selected unit':'Δραστηριότητα για την επιλεγμένη ενότητα'):x.alignment==='subject'?(lang==='en'?'General subject suggestion':'Γενική πρόταση για το μάθημα'):(lang==='en'?'General study suggestion':'Γενική πρόταση μελέτης');

@@ -1,0 +1,55 @@
+name: Terms source change watch (pilot)
+on:
+  schedule:
+    - cron: '24 6 * * 1'
+  workflow_dispatch:
+  pull_request:
+    branches: [main]
+    paths:
+      - "scripts/terms-watch*.mjs"
+      - ".github/workflows/terms-watch.yml"
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: terms-watch
+  cancel-in-progress: false
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - run: node --test scripts/terms-watch.test.mjs
+  watch:
+    if: github.event_name != 'pull_request'
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Restore last successful observation
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p qa/results/terms-watch-prior
+          prior="$(gh run list --workflow terms-watch.yml --branch main --status success --limit 1 --json databaseId --jq '.[0].databaseId // empty')"
+          if [ -n "$prior" ]; then
+            gh run download "$prior" --name terms-watch --dir qa/results/terms-watch-prior
+            test -f qa/results/terms-watch-prior/report.json
+          fi
+      - name: Check public sources and compare fingerprints
+        run: node scripts/terms-watch.mjs qa/results/terms-watch-prior/report.json
+      - name: Summarise signals
+        run: cat qa/results/terms-watch/summary.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: terms-watch
+          path: qa/results/terms-watch/
+          retention-days: 90
+          if-no-files-found: error

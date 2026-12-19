@@ -219,7 +219,9 @@ test.describe('Sign language (ΕΝΓ)', () => {
   test('@smoke 167 concepts, search filters, empty state', async ({ page, qa }) => {
     await page.goto('/sign-language.html');
     await expect(page.locator('body')).toContainText('167');
-    const cards = page.locator('main article, main .concept-card, main [data-concept]');
+    // Search filters only the IEP concept catalogue, not the separate AI literacy activities.
+    const cards = page.locator('#grid article.card');
+    await expect(cards).toHaveCount(167);
     const total = await cards.count();
     test.info().annotations.push({ type: 'concept-cards', description: String(total) });
     await page.locator('#search').fill('DNA');
@@ -232,6 +234,12 @@ test.describe('Sign language (ΕΝΓ)', () => {
     const shown = await cards.evaluateAll((els) => els.filter((e) => e.offsetParent).length);
     expect(shown).toBe(0);
     await expect(page.locator('main')).toContainText(/Δεν βρέθηκε|δεν βρέθηκαν|No results|Δεν υπάρχει/i);
+    await expect(page.locator('#aiGslBridge .gsl-ai-card')).toHaveCount(4);
+    await expect(page.locator('#aiGslBridge .gsl-ai-card').first()).toBeVisible();
+    await expect(page.locator('#aiGslBridge')).toContainText('Τα βίντεο δεν αποδίδουν τους ειδικούς όρους AI.');
+    await page.locator('#btnEn').click();
+    await expect(page.locator('#aiGslBridge [data-lang="en"]').first()).toBeVisible();
+    await expect(page.locator('#aiGslBridge [data-lang="el"]').first()).toBeHidden();
     expect(qa.pageErrors).toEqual([]);
   });
 

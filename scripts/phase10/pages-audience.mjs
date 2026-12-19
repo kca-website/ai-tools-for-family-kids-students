@@ -322,7 +322,7 @@ export const audiencePages = [
     cta: {
       h2: 'Ξεκίνα με υλικό πάνω στην ύλη σου',
       p: 'Διάλεξε τάξη, μάθημα και ενότητα και έλεγξε το αποτέλεσμα πριν το χρησιμοποιήσεις.',
-      buttons: [['Βοηθός Εκπαιδευτικού', '/teacher-assistant.html'], ['Φύλλο αξιολόγησης', '/fyllo-axiologisis-ai.html', true], ['Χρήση AI στο σχολείο', '/school-ai-use.html', true]],
+      buttons: [['Βοηθός Εκπαιδευτικού', '/teacher-assistant.html'], ['Φύλλο αξιολόγησης', '/fyllo-axiologisis-ai.html', true], ['Χρήση AI στο σχολείο', '/school-ai-use.html', true], ['Ανασχεδιασμός εργασιών', '/assignment-lab.html', true]],
     },
     related: [['AI για ΕΠΑΛ', '/ai-gia-epal.html'], ['AI για Λύκειο', '/ai-gia-lykeio.html'], ['AI με ελληνική σχολική ύλη', '/ai-me-elliniki-sxoliki-yli.html'], ['Ειδική Εκπαίδευση', '/special-education.html'], ['Μεθοδολογία επιλογής εργαλείων', '/methodology.html'], ['Διαφάνεια AI', '/ai-transparency.html']],
   }),

@@ -1,0 +1,37 @@
+import { test, expect } from './fixtures.mjs';
+
+test('@smoke assignment lab: local redesign, language, safe text and reset', async ({page,qa,baseURL})=>{
+  const external=[];
+  page.on('request',req=>{if(/^https?:/.test(req.url()) && new URL(req.url()).origin!==new URL(baseURL).origin)external.push(req.url())});
+  await page.goto('/assignment-lab.html');
+  await expect(page.locator('#questions select')).toHaveCount(5);
+  await page.locator('#generate').click();
+  await expect(page.locator('#inputStatus')).toContainText('Συμπλήρωσε');
+  await page.locator('#example').click();
+  await expect(page.locator('#status')).toContainText('1/5');
+  await expect(page.locator('#status')).toContainText('3 λείπουν');
+  await expect(page.locator('#result')).toContainText('Πυθαγόρειο');
+  await expect(page.locator('#copy')).toBeEnabled();
+  await page.locator('#q0').selectOption('yes');
+  await expect(page.locator('#result')).toBeHidden();
+  await expect(page.locator('#copy')).toBeDisabled();
+  await page.locator('#generate').click();
+  await expect(page.locator('#status')).toContainText('2/5');
+  await page.locator('#en').click();
+  await expect(page.locator('html')).toHaveAttribute('lang','en');
+  await expect(page.locator('#status')).toContainText('2/5 criteria covered');
+  await page.locator('#policy').selectOption('optional');
+  await page.locator('#generate').click();
+  await expect(page.locator('#result')).toContainText('Only where school rules');
+  await page.locator('#assignment').fill('<img src=x onerror=alert(1)>');
+  await page.locator('#generate').click();
+  await expect(page.locator('#result')).toContainText('<img src=x');
+  await expect(page.locator('#result img')).toHaveCount(0);
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+  await page.locator('#clear').click();
+  await expect(page.locator('#assignment')).toHaveValue('');
+  await expect(page.locator('#result')).toBeHidden();
+  await expect(page.locator('#copy')).toBeDisabled();
+  expect(external).toEqual([]);
+  expect(qa.pageErrors).toEqual([]);
+});

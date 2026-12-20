@@ -67,6 +67,7 @@
       knownUnit: "Ξέρεις την ενότητα; Κάνε εξάσκηση σε αυτή →",
       allTools: "Όλος ο κατάλογος, χωρίς φίλτρο βαθμίδας →",
       teacherLabel: "Ή πήγαινε κατευθείαν σε:",
+      lessonKit: ["Τσάντα Μαθήματος", "Επίλεξε έως 6 εργαλεία για το μάθημα και μοίρασέ τα με έναν σύνδεσμο ή QR.", "Φτιάξε την τσάντα →"],
       studyGoalsLabel: "Τι θέλεις να κάνεις με την ενότητα;",
       studyGoals: [["understand","Να το καταλάβω"],["revise","Επανάληψη"],["test","Γράφω τεστ"],["pdf","Έχω PDF ή σημειώσεις"]],
       helpStepsLabel: "Πώς δουλεύει",
@@ -139,6 +140,7 @@
       knownUnit: "Know your unit? Practise that unit →",
       allTools: "The whole catalogue, no level filter →",
       teacherLabel: "Or go straight to:",
+      lessonKit: ["Lesson Kit (in Greek)", "Choose up to 6 learning tools and share them with a link or QR code.", "Create a kit →"],
       studyGoalsLabel: "What do you want to do with the unit?",
       studyGoals: [["understand","Understand it"],["revise","Review"],["test","Test coming up"],["pdf","I have a PDF or notes"]],
       helpStepsLabel: "How it works",
@@ -317,7 +319,7 @@
     let body = "";
     if(need === "teacher"){
       body = `<p class="home-v11-step__label">${escapeHtml(c.teacherLabel)}</p>
-        <div class="home-v11-step__links">${c.teacherTasks.map(([id,label]) => `<a href="/teacher-assistant.html?task=${id}#builder">${escapeHtml(label)}</a>`).join("")}</div>`;
+        <div class="home-v11-step__links">${c.teacherTasks.map(([id,label]) => `<a href="/teacher-assistant.html?task=${id}#builder">${escapeHtml(label)}</a>`).join("")}<a href="/tsanta.html">${escapeHtml(c.lessonKit[0])}</a></div>`;
     }else if(LEVEL_TASKS.includes(need)){
       const zones = Object.entries(c.zones).map(([id,[label,age]]) => chip("zone", id, label, finderState.zone === id, age)).join("");
       body = `<div class="home-v9-finder__step home-v11-step__group" role="group" aria-labelledby="homeV11LevelLabel">
@@ -463,6 +465,14 @@
       </ul>`;
   }
 
+  function lessonKitMarkup(){
+    const kit = currentCopy().lessonKit;
+    return `<a class="home-v11-literacy__card" href="/tsanta.html">
+      <span class="home-v11-literacy__icon" aria-hidden="true">${icon("lessonKit") || "🎒"}</span>
+      <span class="home-v11-literacy__copy"><h2 id="homeV11LessonKitTitle">${escapeHtml(kit[0])}</h2><span class="home-v11-literacy__desc">${escapeHtml(kit[1])}</span></span>
+      <span class="home-v11-literacy__link">${escapeHtml(kit[2])}</span></a>`;
+  }
+
   function literacyMarkup(){
     const c = currentCopy();
     const href = isEnglish() ? "/en/ai-literacy.html" : "/ai-literacy.html";
@@ -518,6 +528,8 @@
     // Keep the crawlable GSL node alive: detach it before the pathways markup is rebuilt.
     const eng = document.getElementById("homeV8Eng");
     if(eng && eng.closest("#homeV11Paths")) eng.remove();
+    const kit = ensureSection(shell, "homeV11LessonKit", "home-v11-literacy", "homeV11LessonKitTitle", lessonKitMarkup());
+    if(shell.firstElementChild !== kit) shell.prepend(kit);
     const paths = ensureSection(shell, "homeV11Paths", "home-v11-section home-v11-paths", "homeV11PathsTitle", pathsMarkup());
     ensureEngSection(paths.querySelector("#homeV11EngSlot"), eng);
     const more = ensureSection(shell, "homeV9More", "home-v11-section home-v9-more home-v11-more", "homeV9MoreTitle", moreMarkup());
@@ -679,3 +691,4 @@
     init();
   }
 })();
+

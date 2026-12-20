@@ -1628,3 +1628,7 @@ html.home-v11 .home-v11-literacy__desc{font-size:.86rem;line-height:1.45;color:#
 html.home-v11 .home-v11-literacy__link{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 13px;border:1px solid #A8C3D9;border-radius:10px;background:#FFFFFF;color:#123E5E;font-weight:750;font-size:.86rem;text-align:center;}
 @media(max-width:680px){html.home-v11 .home-v11-literacy__card{grid-template-columns:40px minmax(0,1fr);gap:10px 12px;padding:14px;}html.home-v11 .home-v11-literacy__icon{width:40px;height:40px;}html.home-v11 .home-v11-literacy__link{grid-column:2;justify-self:start;}html.home-v11 #homeV11Literacy{margin-top:24px;}}
 @media(max-width:340px){html.home-v11 .home-v11-literacy__link{grid-column:1/-1;justify-self:stretch;}}
+
+
+/* Lesson Kit: keep a full-width, accessible shortcut just below the finder. */
+html.home-v11 #homeV11LessonKit{margin:18px 0 0;}

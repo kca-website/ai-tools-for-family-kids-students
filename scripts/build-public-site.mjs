@@ -37,7 +37,7 @@ if(!process.argv.includes('--check')){
   for(const p of entries){const out=path.join(dest,p);fs.mkdirSync(path.dirname(out),{recursive:true});if(p.endsWith('.html')) {
     let html=fs.readFileSync(path.join(root,p),'utf8');
     if(/^tools\/.*\.html$/.test(p))html=normalizeToolDisclosure(html);
-    if(!/(?:^|\/)(?:404|privacy-policy|report-error|quality-center|special-education-preview|elegxos-aporritou)\.html$/.test(p)){
+    if(!/(?:^|\/)(?:404|privacy-policy|report-error|quality-center|special-education-preview|elegxos-aporritou|tsanta)\.html$/.test(p)){
       html=html.replace(/<\/body\s*>/i,'<link rel="stylesheet" href="/quality-feedback.css"><script defer src="/quality-feedback.js"></script></body>');
     }
     fs.writeFileSync(out,html);

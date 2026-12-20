@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; font-src 'none'; media-src 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="index,follow">
+<title>Τσάντα Μαθήματος: εργαλεία για την τάξη | aitools4kids.gr</title>
+<meta name="description" content="Ο εκπαιδευτικός ή ο γονιός διαλέγει έως 6 εργαλεία από τον κατάλογο με δωρεάν διαδρομή για μια ηλικία. Ο μαθητής ανοίγει έναν σύνδεσμο ή QR και βλέπει μόνο αυτά. Η ίδια η Τσάντα δεν ζητά λογαριασμό και δεν αποθηκεύει την επιλογή σε διακομιστή.">
+<link rel="canonical" href="https://www.aitools4kids.gr/tsanta.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="aitools4kids.gr">
+<meta property="og:title" content="Τσάντα Μαθήματος | aitools4kids.gr">
+<meta property="og:description" content="Έως 6 εργαλεία από τον κατάλογο με δωρεάν διαδρομή, σε έναν σύνδεσμο ή QR για τον μαθητή.">
+<meta property="og:url" content="https://www.aitools4kids.gr/tsanta.html">
+<meta property="og:image" content="https://www.aitools4kids.gr/social-preview-20260926.png">
+<style>
+:root{color-scheme:light;--ink:#172a38;--muted:#43586a;--brand:#1D5D8C;--line:#c9d9e4;--paper:#f3f7fa;--sun:#F6C343;--ok:#1d6b45;--warn:#7a4f00;--bad:#a3260f}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif;color:var(--ink);background:#fff}
+h1,h2,h3{line-height:1.15;margin:0}
+a{color:var(--brand)}
+button,input,select{font:inherit;font-size:16px}
+button,.btn{min-height:44px;border-radius:12px;border:1.5px solid var(--line);background:#fff;color:var(--ink);padding:8px 14px;cursor:pointer;font-weight:650;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+button:disabled{opacity:.5;cursor:not-allowed}
+.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+[hidden]{display:none!important}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:8px;z-index:9}
+.top{background:var(--brand);color:#fff}.top .in{max-width:1180px;margin:auto;padding:12px 18px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center}
+.top a{color:#fff;font-weight:700;text-decoration:none}
+.wrap{max-width:1180px;margin:auto;padding:0 18px}
+.hero{background:var(--brand);color:#fff;padding:8px 0 28px}
+.hero h1{font-size:clamp(28px,4.4vw,44px);max-width:22ch}
+.hero p{max-width:64ch;margin:10px 0 0;opacity:.94}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:26px;align-items:start;padding:24px 0 40px}
+@media(max-width:960px){.grid{grid-template-columns:minmax(0,1fr)}}
+.step{border:1.5px solid var(--line);border-radius:18px;padding:18px;margin-bottom:16px}
+.step h2{font-size:20px;display:flex;gap:10px;align-items:center}
+.num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--sun);display:grid;place-items:center;font-weight:800}
+.hint{color:var(--muted);font-size:14px;margin:6px 0 12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button[aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:#fff}
+.field{width:100%;min-height:46px;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px}
+.warnbox{margin-top:10px;padding:10px 12px;border-radius:12px;background:#fff1ec;color:var(--bad);font-weight:650;font-size:14px}
+.tools{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+.tool{border:1.5px solid var(--line);border-radius:14px;padding:12px;background:var(--paper)}
+.tool.on{border-color:var(--brand);box-shadow:inset 0 0 0 1.5px var(--brand)}
+.tool.blk{opacity:.65}
+.tool h3{font-size:16px}.tool p{font-size:14px;color:var(--muted);margin:4px 0 8px}
+.tags{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:8px}
+.tag{font-size:13px;font-weight:650;padding:2px 8px;border-radius:999px;border:1px solid var(--line);background:#fff}
+.tag.ok{color:var(--ok)}.tag.warn{color:var(--warn)}.tag.blocked{color:var(--bad)}
+.why{font-size:13px;color:var(--bad);font-weight:650}
+.blockedlist summary{cursor:pointer;font-weight:650;margin-top:12px;min-height:44px;display:flex;align-items:center}
+.picked{display:grid;gap:8px;margin-top:14px}
+.pk{display:flex;flex-wrap:wrap;gap:8px;align-items:center;border:1.5px dashed var(--line);border-radius:12px;padding:8px 10px}
+.pk b{flex:1 1 140px}
+.pk select{min-height:40px;border-radius:10px;border:1.5px solid var(--line)}
+.rule{display:flex;gap:12px;align-items:flex-start;border:1.5px solid var(--line);border-radius:12px;padding:12px;margin-bottom:10px}
+.rule input{width:22px;height:22px;flex:none;margin-top:2px}
+.rule small{display:block;color:var(--muted)}
+.rule.lock{background:var(--paper)}
+aside .box{border:1.5px solid var(--line);border-radius:18px;padding:16px;background:var(--paper);position:sticky;top:12px}
+.code{font:600 14px/1.4 ui-monospace,Consolas,monospace;word-break:break-all;background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:8px}
+#qr{background:#fff;border-radius:12px;padding:10px;display:grid;place-items:center;margin:10px 0}
+#qr img{width:200px;height:200px;image-rendering:pixelated}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.small{font-size:13px;color:var(--muted)}
+.status{font-weight:650;color:var(--ok);min-height:22px}
+/* Student view */
+.sbar{background:var(--sun)}.sbar .in{max-width:900px;margin:auto;padding:18px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center}
+.sbar h1{font-size:clamp(28px,5vw,40px)}
+.sbody{max-width:900px;margin:auto;padding:18px}
+#student.big{font-size:20px}
+.rl{display:inline-block;border-radius:999px;padding:8px 14px;background:var(--paper);border:1.5px solid var(--line);font-weight:650;margin:0 6px 8px 0}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin-top:10px}
+.tile{all:unset;box-sizing:border-box;cursor:pointer;border-radius:20px;padding:18px;min-height:140px;color:#fff;position:relative;display:block}
+.tile:focus-visible{outline:4px solid var(--sun);outline-offset:3px}
+.tile .v{font-weight:700;opacity:.92;display:block}.tile .n{font-size:23px;font-weight:800;display:block;line-height:1.15}.tile .d{display:block;margin-top:6px;font-size:15px}
+.tile .adult{position:absolute;top:12px;right:12px;background:#fff;color:var(--ink);border-radius:999px;padding:2px 10px;font-size:13px;font-weight:700}
+.timer{display:flex;flex-wrap:wrap;gap:12px;align-items:center;border:1.5px solid var(--line);border-radius:14px;padding:10px 12px;margin:6px 0 12px}
+.track{flex:1 1 200px;height:14px;border-radius:999px;background:var(--paper);overflow:hidden}.track i{display:block;height:100%;width:100%;background:var(--brand)}
+.empty{padding:26px;border:2px dashed var(--line);border-radius:18px;text-align:center;color:var(--muted)}
+dialog{border:0;border-radius:22px;max-width:560px;width:calc(100% - 24px);padding:22px}
+dialog::backdrop{background:rgba(5,15,25,.55)}
+.chk{display:flex;gap:12px;align-items:center;border:2px solid var(--line);border-radius:14px;padding:12px;margin:10px 0;font-weight:650;cursor:pointer}
+.chk input{width:26px;height:26px;flex:none}
+.go{width:100%;min-height:54px;font-size:19px;margin-top:8px}
+.go[aria-disabled=true]{opacity:.45;pointer-events:none}
+.helpcard{background:var(--sun);border-radius:16px;padding:16px;font-size:21px;font-weight:800;margin:10px 0}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Μετάβαση στο περιεχόμενο</a>
+<header class="top"><div class="in"><a href="/">aitools4kids.gr</a><span>Τσάντα Μαθήματος</span></div></header>
+
+<main id="main">
+<section id="builder">
+  <div class="hero"><div class="wrap">
+    <h1>Φτιάξε μια τσάντα εργαλείων για ένα μάθημα</h1>
+    <p>Διάλεξε ηλικία και έως 6 εργαλεία από τον κατάλογο. Η επιλογή βασίζεται στην ηλικία και στις διαθέσιμες πληροφορίες κόστους του καταλόγου. Οι εξωτερικές υπηρεσίες έχουν δικούς τους όρους· ο ενήλικας ελέγχει την επιλεγμένη διαδρομή πριν τη χρήση. Ο μαθητής ανοίγει έναν σύνδεσμο ή QR και βλέπει μόνο αυτά. Η ίδια η Τσάντα δεν ζητά λογαριασμό και δεν αποθηκεύει την επιλογή σε διακομιστή.</p>
+  </div></div>
+  <div class="wrap grid">
+    <div>
+      <section class="step"><h2><span class="num">1</span>Για ποια ηλικία;</h2>
+        <p class="hint">Ως τα 12, ο ενήλικας είναι πάντα δίπλα στο παιδί.</p>
+        <div class="chips" id="bands" role="group" aria-label="Ηλικία"></div></section>
+      <section class="step"><h2><span class="num">2</span>Τι θα κάνουν;</h2>
+        <p class="hint">Σύντομος τίτλος, έως 40 χαρακτήρες. Μη γράψεις ονόματα μαθητών ή στοιχεία επικοινωνίας.</p>
+        <label for="title" class="skip">Τίτλος</label>
+        <input class="field" id="title" maxlength="40" placeholder="π.χ. Κλάσματα με σχήματα" autocomplete="off">
+        <div class="warnbox" id="piiwarn" role="alert" hidden></div></section>
+      <section class="step"><h2><span class="num">3</span>Διάλεξε έως 6 εργαλεία</h2>
+        <p class="hint" id="reviewed"></p>
+        <label for="q" class="skip">Αναζήτηση</label>
+        <input class="field" id="q" type="search" placeholder="Ψάξε: μαθηματικά, zografiki, πείραμα…" autocomplete="off" style="margin-bottom:12px">
+        <div class="tools" id="tools"></div>
+        <details class="blockedlist"><summary id="blockedSum"></summary><div class="tools" id="blocked"></div></details>
+        <div class="picked" id="picked"></div></section>
+      <section class="step"><h2><span class="num">4</span>Κανόνες</h2>
+        <div class="rule lock"><input type="checkbox" checked disabled aria-label="Πάντα ενεργός"><span><b>Επιλογή δωρεάν διαδρομής</b><small>Πάντα ενεργός.</small></span></div>
+        <div class="rule lock"><input type="checkbox" checked disabled aria-label="Πάντα ενεργός"><span><b>Δεν γράφω προσωπικά στοιχεία</b><small>Όνομα, φωτογραφία, διεύθυνση, σχολείο, βαθμούς. Πάντα ενεργός.</small></span></div>
+        <label class="rule" id="askwrap"><input type="checkbox" id="ask"><span><b>Ρωτάω ενήλικα πριν ανοίξω ένα εργαλείο</b><small id="asknote"></small></span></label>
+        <div class="rule" style="display:block"><b>Πόσο AI επιτρέπεται;</b><div class="chips" id="ai" style="margin-top:8px" role="group" aria-label="AI"></div><small class="hint" id="aiwarn" style="display:block;margin:8px 0 0"></small></div>
+        <div class="rule" style="display:block"><b>Χρόνος</b><div class="chips" id="times" style="margin-top:8px" role="group" aria-label="Χρόνος"></div></div>
+      </section>
+    </div>
+    <aside><div class="box" id="share"></div></aside>
+  </div>
+</section>
+
+<section id="student" hidden></section>
+</main>
+
+<dialog id="dlg" aria-labelledby="dlgTitle"></dialog>
+
+<script src="/data.js"></script>
+<script src="/lesson-kit-data.js"></script>
+<script src="/lesson-kit.js"></script>
+<script src="/vendor/qrcode-generator-1.4.4.js"></script>
+<script src="/lesson-kit-page.js"></script>
+</body>
+</html>

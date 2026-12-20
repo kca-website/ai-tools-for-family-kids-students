@@ -1,5 +1,5 @@
 // Server-side AI provider router for aitools4kids.gr.
-// Primary pool: Cloudflare Workers AI. Fallback pools: Groq, then Gemini.
+// Primary pool: Cloudflare Workers AI. Fallback: Groq. Gemini requires explicit policy approval.
 // Simple grounded tasks use cheaper Cloudflare models first; difficult reasoning keeps GPT-OSS 120B first.
 // No prompts or responses are logged here.
 const DEFAULT_TIMEOUT_MS = 18000;
@@ -69,7 +69,7 @@ function getAiStatus() {
 function getProviderOrder(providerOrder) {
   const requested = (Array.isArray(providerOrder)
     ? providerOrder
-    : String(process.env.AI_PROVIDER_ORDER || 'cloudflare,groq,gemini').split(','))
+    : String(process.env.AI_PROVIDER_ORDER || 'cloudflare,groq').split(','))
     .map((value) => String(value))
     .map((value) => value.trim().toLowerCase())
     .filter(Boolean);
@@ -81,7 +81,7 @@ function isConfigured(name) {
   if (name === 'cloudflare') {
     return !!(process.env.CLOUDFLARE_LLM_ACCOUNT_ID && process.env.CLOUDFLARE_LLM_AI_TOKEN);
   }
-  if (name === 'gemini') return !!process.env.GEMINI_API_KEY;
+  if (name === 'gemini') return process.env.AI_GEMINI_ENABLED === 'approved' && !!process.env.GEMINI_API_KEY;
   if (name === 'groq') return !!process.env.GROQ_API_KEY;
   return false;
 }

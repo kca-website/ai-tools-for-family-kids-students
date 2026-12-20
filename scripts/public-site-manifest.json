@@ -402,6 +402,7 @@
     "whole-section-audio-knowledge.js",
     "whole-section-audio.js",
     "ai-request-security.js",
-    "quality-feedback-server.js"
+    "quality-feedback-server.js",
+    "schoolbook-vision.js"
   ]
 }

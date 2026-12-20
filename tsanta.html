@@ -1,8 +1,8 @@
 <!doctype html>
-<html lang="el">
+<html lang="el" data-local-only-chrome>
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; font-src 'none'; media-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; font-src 'none'; media-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="index,follow">
@@ -15,6 +15,9 @@
 <meta property="og:description" content="Έως 6 εργαλεία από τον κατάλογο με δωρεάν διαδρομή, σε έναν σύνδεσμο ή QR για τον μαθητή.">
 <meta property="og:url" content="https://www.aitools4kids.gr/tsanta.html">
 <meta property="og:image" content="https://www.aitools4kids.gr/social-preview-20260926.png">
+<link rel="alternate" hreflang="el" href="https://www.aitools4kids.gr/tsanta.html">
+<link rel="alternate" hreflang="en" href="https://www.aitools4kids.gr/en/lesson-kit.html">
+<link rel="stylesheet" href="/site-chrome.css">
 <style>
 :root{color-scheme:light;--ink:#172a38;--muted:#43586a;--brand:#1D5D8C;--line:#c9d9e4;--paper:#f3f7fa;--sun:#F6C343;--ok:#1d6b45;--warn:#7a4f00;--bad:#a3260f}
 *{box-sizing:border-box;min-width:0}
@@ -91,11 +94,16 @@ dialog::backdrop{background:rgba(5,15,25,.55)}
 .go[aria-disabled=true]{opacity:.45;pointer-events:none}
 .helpcard{background:var(--sun);border-radius:16px;padding:16px;font-size:21px;font-weight:800;margin:10px 0}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+/* Shared chrome: student launcher keeps its reduced navigation so the approved tools remain the focus. */
+body.lesson-kit-student #chromeHeader .chrome-nav,body.lesson-kit-student #chromeMenuToggle,body.lesson-kit-student #chromeMenuPanel,body.lesson-kit-student #chromeContext{display:none!important}
+body.has-site-chrome > .skip{display:none}
+body.has-site-chrome #builder .hero{padding-top:24px}
+#kitLanguage{min-width:44px}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Μετάβαση στο περιεχόμενο</a>
-<header class="top"><div class="in"><a href="/">aitools4kids.gr</a><span>Τσάντα Μαθήματος</span></div></header>
+<header class="top"><div class="in"><a href="/">aitools4kids.gr</a><span>Τσάντα Μαθήματος</span><button type="button" id="kitLanguage" lang="en" aria-label="English">EN</button></div></header>
 
 <main id="main">
 <section id="builder">
@@ -142,5 +150,8 @@ dialog::backdrop{background:rgba(5,15,25,.55)}
 <script src="/lesson-kit.js"></script>
 <script src="/vendor/qrcode-generator-1.4.4.js"></script>
 <script src="/lesson-kit-page.js"></script>
+<script defer src="/site-meta.js"></script>
+<script defer src="/site-chrome.js"></script>
 </body>
 </html>
+

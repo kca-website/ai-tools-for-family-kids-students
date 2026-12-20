@@ -380,6 +380,7 @@
     "lesson-kit-data.js",
     "lesson-kit-page.js",
     "tsanta.html",
+    "en/lesson-kit.html",
     "vendor/qrcode-generator-1.4.4.js"
   ],
   "serverOnlyRootFiles": [
@@ -405,3 +406,4 @@
     "quality-feedback-server.js"
   ]
 }
+

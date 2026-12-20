@@ -93,9 +93,9 @@
     teacher:    { crumb: { el: "Για εκπαιδευτικούς", en: "For educators" }, href: "/teacher-assistant.html", tone: "teacher",
                   el: ["Εκπαιδευτικοί", "Φτιάχνω υλικό για την τάξη", "Φύλλα εργασίας, αξιολόγηση, σχέδια μαθήματος, βίντεο"],
                   en: ["Educators", "Create class material", "Worksheets, assessment, lesson plans, videos"] },
-    lessonKit:  { href: "/tsanta.html", tone: "teacher",
+    lessonKit:  { href: "/tsanta.html", hrefEn: "/en/lesson-kit.html", tone: "teacher",
                   el: ["Τσάντα Μαθήματος", "Τσάντα Μαθήματος", "Επίλεξε εργαλεία για το μάθημα και μοιράσου σύνδεσμο ή QR"],
-                  en: ["Lesson Kit", "Lesson Kit (in Greek)", "Choose learning tools and share a link or QR code"] },
+                  en: ["Lesson Kit", "Lesson Kit", "Choose learning tools and share a link or QR code"] },
     parents:    { href: "/ai-gia-goneis.html", tone: "neutral", el: ["Γονείς", "Γονείς", "Πώς βοηθάς χωρίς να κάνεις τη δουλειά"], en: ["Parents", "Parents", "How to help without doing the work"] },
     preschool:  { href: "/preschool", tone: "neutral", el: ["Νηπιαγωγείο", "Νηπιαγωγείο · 4–6", "Δραστηριότητες με ενήλικα"], en: ["Preschool", "Preschool · 4–6", "Adult-led activities"] },
     epal:       { href: "/#epal", tone: "neutral", el: ["ΕΠΑΛ", "Μαθητές ΕΠΑΛ", "Τάξη, τομέας, ειδικότητα"], en: ["EPAL", "EPAL students", "Grade, sector, specialty"] },
@@ -142,7 +142,7 @@
     return lang() === "en" && item.hrefEn ? item.hrefEn : item.href;
   }
 
-  if(location.pathname.startsWith("/en/")){
+  if(location.pathname.startsWith("/en/") && !document.documentElement.hasAttribute("data-local-only-chrome")){
     try{ localStorage.setItem("aitools4kids_lang", "en"); }catch(_){}
   }
 
@@ -487,6 +487,7 @@
   }
 
   function ensureFonts(){
+    if(document.documentElement.hasAttribute("data-local-only-chrome")) return;
     if(document.querySelector('link[href*="family=Commissioner"]')) return;
     const link = document.createElement("link");
     link.rel = "stylesheet";
@@ -730,4 +731,5 @@
   if(document.readyState === "loading") document.addEventListener("DOMContentLoaded", init, { once: true });
   else init();
 })();
+
 

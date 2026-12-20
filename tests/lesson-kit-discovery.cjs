@@ -18,7 +18,8 @@ assert.match(menu.menuPanelMarkup(), /href="\/tsanta\.html"[^>]*data-ia-key="les
 assert.match(menu.menuPanelMarkup(), /Τσάντα Μαθήματος/);
 assert.equal(menu.PRIMARY.length,5,'Keep the compact top navigation');
 chrome.document.documentElement.lang='en';
-assert.match(menu.menuPanelMarkup(), /Lesson Kit \(in Greek\)/);
+assert.match(menu.menuPanelMarkup(), /href="\/en\/lesson-kit\.html"/);
+assert.match(menu.menuPanelMarkup(), /Lesson Kit/);
 const home=load('navigator-home.js','  if(document.readyState === "loading"){','window.test={lessonKitMarkup,stepMarkup,currentCopy,finderState};');
 const h=home.window.test;
 home.window.AITOOLSKIDS_IA={icons:menu.ICONS};
@@ -27,8 +28,9 @@ assert.match(h.lessonKitMarkup(),/Τσάντα Μαθήματος/);
 h.finderState.need='teacher';
 assert.match(h.stepMarkup(h.currentCopy()),/href="\/tsanta\.html"/);
 home.document.documentElement.lang='en';
-assert.match(h.lessonKitMarkup(),/Lesson Kit \(in Greek\)/);
-assert.match(h.stepMarkup(h.currentCopy()),/Lesson Kit \(in Greek\)/);
+assert.match(h.lessonKitMarkup(),/Lesson Kit/);
+assert.match(h.lessonKitMarkup(),/href="\/en\/lesson-kit\.html"/);
+assert.match(h.stepMarkup(h.currentCopy()),/Lesson Kit/);
 assert.match(read('navigator-home.js'),/shell\.prepend\(kit\)/);
 const search=load('home-search.js','  const observer=new MutationObserver','window.test={staticItems,score};');
 const item=search.window.test.staticItems().find(x=>x.href==='/tsanta.html');
@@ -36,3 +38,4 @@ assert.ok(item);
 assert.ok(item.searchable.includes('τσαντα'));
 assert.match(read('teacher-assistant.html'),/<div class="hero-actions"><a href="\/tsanta.html">/);
 console.log('PASS: shared Greek/English menu, first homepage shortcut, teacher finder, search index and educator shortcut');
+

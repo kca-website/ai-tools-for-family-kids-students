@@ -46,6 +46,7 @@ window.AITOOLSKIDS_SITE_META = Object.freeze({
 
 /** Load the small Play & Learn bridge without changing the core app/navigation. */
 (function(){
+  if(document.documentElement.hasAttribute("data-local-only-chrome")) return;
   var s=document.createElement("script");
   s.src="/play-integration.js";
   s.async=false;

@@ -5,6 +5,8 @@ const fixtures=require('./vision-fixtures.json');
  if(process.argv[2]!=='--run'||!['cloudflare','groq'].includes(provider)){
  console.log('Dry run: '+fixtures.length+' synthetic fixtures. To execute: node scripts/benchmark-schoolbook-vision.cjs --run cloudflare|groq (may incur charges).');return;
  }
+ const verified=new Set(String(process.env.SCHOOLBOOK_VISION_FREE_PROVIDERS||'').split(',').map(p=>p.trim()));
+ if(!verified.has(provider)){console.error('No confirmed free-only account for this provider. No request sent.');process.exitCode=1;return;}
  let passed=0;
  for(const f of fixtures){
   const begin=Date.now();

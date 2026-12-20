@@ -22,6 +22,8 @@ function convert(messages) {
 }
 async function generateVisionChat({messages,maxTokens=1800,timeoutMs=30000,validateText,providers=['cloudflare','groq'],fetchImpl=globalThis.fetch}={}) {
   const attempts = [];
+  // Only enable a provider after confirming its account cannot incur charges.
+  const verifiedFree = new Set(String(process.env.SCHOOLBOOK_VISION_FREE_PROVIDERS || '').split(',').map(p => p.trim().toLowerCase()).filter(Boolean));
   let converted;
   try { converted = convert(messages); }
   catch { return {ok:false,status:400,error:'invalid_vision_input',attempts}; }
@@ -30,7 +32,7 @@ async function generateVisionChat({messages,maxTokens=1800,timeoutMs=30000,valid
       url:'https://api.cloudflare.com/client/v4/accounts/'+encodeURIComponent(process.env.CLOUDFLARE_LLM_ACCOUNT_ID||'')+'/ai/v1/chat/completions'},
     groq:{token:process.env.GROQ_API_KEY,configured:true,url:'https://api.groq.com/openai/v1/chat/completions'}
   };
-  for (const provider of [...new Set(providers)].filter(p => Object.hasOwn(MODELS,p))) {
+  for (const provider of [...new Set(providers)].filter(p => Object.hasOwn(MODELS,p) && verifiedFree.has(p))) {
     const target=targets[provider],model=MODELS[provider];
     if (!target.token || !target.configured) continue;
     try {

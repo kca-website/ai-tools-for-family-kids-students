@@ -381,6 +381,11 @@
     "lesson-kit-page.js",
     "tsanta.html",
     "en/lesson-kit.html",
+    "learn-beyond-ai.html",
+    "en/learn-beyond-ai.html",
+    "learn-beyond-ai.css",
+    "learn-beyond-ai-data.js",
+    "learn-beyond-ai.js",
     "vendor/qrcode-generator-1.4.4.js"
   ],
   "serverOnlyRootFiles": [

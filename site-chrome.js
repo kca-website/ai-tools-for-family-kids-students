@@ -56,6 +56,7 @@
     curriculum: I('<path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/>'),
     tools: I('<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M3 13h18"/>'),
     teacher: I('<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M7 20h10M12 16v4M7 9h6M7 12h4"/>'),
+    autonomy: I('<path d="M5 12l4 4L19 6"/><circle cx="12" cy="12" r="10" stroke-dasharray="45 18"/>'),
     lessonKit: I('<rect x="5" y="6" width="14" height="15" rx="3"/><path d="M9 6V4a2 2 0 0 1 4 0v2M5 11h14"/><rect x="8" y="13" width="8" height="5" rx="1"/>'),
     parents: I('<circle cx="8" cy="7" r="3"/><circle cx="17" cy="9" r="2.3"/><path d="M2.5 20c.5-3.8 2.7-6 5.5-6s5 2.2 5.5 6M14 20c.3-2.6 1.6-4.3 3-4.3s2.7 1.7 3 4.3"/>'),
     preschool: I('<path d="M4 20V10l8-6 8 6v10"/><path d="M9 20v-5h6v5"/><circle cx="12" cy="10" r="1.3"/>'),
@@ -93,6 +94,9 @@
     teacher:    { crumb: { el: "Για εκπαιδευτικούς", en: "For educators" }, href: "/teacher-assistant.html", tone: "teacher",
                   el: ["Εκπαιδευτικοί", "Φτιάχνω υλικό για την τάξη", "Φύλλα εργασίας, αξιολόγηση, σχέδια μαθήματος, βίντεο"],
                   en: ["Educators", "Create class material", "Worksheets, assessment, lesson plans, videos"] },
+    autonomy:   { href: "/learn-beyond-ai.html", hrefEn: "/en/learn-beyond-ai.html", tone: "practice",
+                  el: ["Learn Beyond AI", "Μαθαίνω μόνος μου", "Πιλοτικά στο Γυμνάσιο: διαδρομές με σταδιακή απόσυρση βοήθειας"],
+                  en: ["Learn Beyond AI", "Learn independently", "Middle-school pilot: routes with fading support"] },
     lessonKit:  { href: "/tsanta.html", hrefEn: "/en/lesson-kit.html", tone: "teacher",
                   el: ["Τσάντα Μαθήματος", "Τσάντα Μαθήματος", "Επίλεξε εργαλεία για το μάθημα και μοιράσου σύνδεσμο ή QR"],
                   en: ["Lesson Kit", "Lesson Kit", "Choose learning tools and share a link or QR code"] },
@@ -111,7 +115,7 @@
 
   const PRIMARY = ["tools", "study", "practice", "help", "teacher"];
   const GROUPS = [
-    { id: "tasks", el: "Τι θέλεις να κάνεις;", en: "What do you want to do?", items: ["tools", "study", "practice", "help", "organize", "curriculum", "teacher", "lessonKit"] },
+    { id: "tasks", el: "Τι θέλεις να κάνεις;", en: "What do you want to do?", items: ["tools", "study", "practice", "help", "organize", "curriculum", "autonomy", "teacher", "lessonKit"] },
     { id: "who", el: "Διαδρομές για", en: "Pathways for", items: ["parents", "preschool", "epal", "special", "gsl", "university"] },
     { id: "more", el: "Μάθε αλλιώς", en: "Learn another way", items: ["characters", "play", "aiPaths", "whatToDo", "guides"] }
   ];

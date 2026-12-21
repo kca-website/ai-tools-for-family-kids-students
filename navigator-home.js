@@ -465,6 +465,14 @@
       </ul>`;
   }
 
+  function autonomyMarkup(){
+    const en = isEnglish();
+    return `<a class="home-v11-literacy__card" href="${en ? "/en/learn-beyond-ai.html" : "/learn-beyond-ai.html"}">
+        <span class="home-v11-literacy__icon" aria-hidden="true">${icon("practice") || "✓"}</span>
+        <span class="home-v11-literacy__copy"><h2 id="homeV11AutonomyTitle">Learn Beyond AI</h2><span class="home-v11-literacy__desc">${en ? "Middle-school pilot: practise in four subjects, gradually use fewer hints, then try new problems independently." : "Πιλοτική διαδρομή Γυμνασίου: τέσσερα μαθήματα, σταδιακά λιγότερες υποδείξεις και νέες ασκήσεις χωρίς βοήθεια."}</span></span>
+        <span class="home-v11-literacy__link">${en ? "Try the route →" : "Δοκίμασε τη διαδρομή →"}</span></a>`;
+  }
+
   function lessonKitMarkup(){
     const kit = currentCopy().lessonKit;
     return `<a class="home-v11-literacy__card" href="${isEnglish() ? "/en/lesson-kit.html" : "/tsanta.html"}">
@@ -530,6 +538,8 @@
     if(eng && eng.closest("#homeV11Paths")) eng.remove();
     const kit = ensureSection(shell, "homeV11LessonKit", "home-v11-literacy", "homeV11LessonKitTitle", lessonKitMarkup());
     if(shell.firstElementChild !== kit) shell.prepend(kit);
+    const autonomy = ensureSection(shell, "homeV11Autonomy", "home-v11-literacy", "homeV11AutonomyTitle", autonomyMarkup());
+    if(kit.nextElementSibling !== autonomy) kit.insertAdjacentElement("afterend", autonomy);
     const paths = ensureSection(shell, "homeV11Paths", "home-v11-section home-v11-paths", "homeV11PathsTitle", pathsMarkup());
     ensureEngSection(paths.querySelector("#homeV11EngSlot"), eng);
     const more = ensureSection(shell, "homeV9More", "home-v11-section home-v9-more home-v11-more", "homeV9MoreTitle", moreMarkup());

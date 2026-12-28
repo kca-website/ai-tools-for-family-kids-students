@@ -11,6 +11,7 @@ on:
     branches: [main]
     paths:
       - 'qa/scripts/ai-smoke.mjs'
+      - 'qa/scripts/link-check.mjs'
       - '.github/workflows/qa-weekly.yml'
   workflow_dispatch:
     inputs:
@@ -56,14 +57,14 @@ jobs:
         run: npm ci --no-audit --no-fund
         env:
           PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: "1"
-      - name: Link check (external + internal)
-        id: links
-        continue-on-error: true
-        run: node scripts/link-check.mjs --base="$BASE_URL"
       - name: AI endpoints smoke (≤ 30 requests)
         id: ai
         continue-on-error: true
         run: node scripts/ai-smoke.mjs --base="$BASE_URL" ${{ (github.event_name == 'schedule' || github.event_name == 'push' || github.event.inputs.guardrails == 'true') && '--guardrails' || '' }}
+      - name: Link check (external + internal)
+        id: links
+        continue-on-error: true
+        run: node scripts/link-check.mjs --base="$BASE_URL"
       - name: Security headers / redirects / CORS
         id: headers
         continue-on-error: true

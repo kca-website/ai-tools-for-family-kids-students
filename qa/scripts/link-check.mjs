@@ -21,6 +21,8 @@ const SKIP_HOST = /^(www\.w3\.org|schema\.org|localhost|127\.0\.0\.1|example\.co
 const sources = new Map();
 function add(u, file) {
   let h; try { h = new URL(u).hostname; } catch { return; }
+  // Server-only Vercel Blob API address is not a visitor-facing hyperlink.
+  if (file === 'quality-feedback-server.js' && u === 'https://vercel.com/api/blob') return;
   if (SKIP_HOST.test(h) || /\$\{|{{/.test(u)) return;
   if (!sources.has(u)) sources.set(u, new Set()); sources.get(u).add(file);
 }
@@ -58,14 +60,14 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 async function once(url, method) {
   const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), TIMEOUT);
   try {
-    const r = await fetch(url, { method, redirect: 'manual', signal: ctl.signal, headers: { 'User-Agent': UA, Accept: '*/*', ...(method === 'GET' ? { Range: 'bytes=0-2048' } : {}) } });
+    const r = await fetch(url, { method, redirect: 'manual', signal: ctl.signal, headers: { 'User-Agent': UA, Accept: '*/*', ...(method === 'GET' && looksLikeRawAsset(url) ? { Range: 'bytes=0-2048' } : {}) } });
     let body = '';
     if ([400, 401, 403, 407, 404].includes(r.status)) { try { body = (await r.text()).slice(0, 300); } catch {} } else { try { await r.body?.cancel(); } catch {} }
     return { status: r.status, location: r.headers.get('location') || '', body, contentType: r.headers.get('content-type') || '' };
   } finally { clearTimeout(t); }
 }
 const EGRESS_RE = /Host not in allowlist|egress|proxy.*(denied|forbidden)/i;
-const dnsLike = (e) => /ENOTFOUND|EAI_AGAIN|ECONNREFUSED|CERT|certificate|ERR_TLS/i.test(String(e?.cause?.code || e?.cause?.message || e?.message || ''));
+const dnsLike = (e) => /\bENOTFOUND\b/.test(String(e?.cause?.code || e?.cause?.message || e?.message || ''));
 const looksLikeRawAsset = (url) => {
   const u = new URL(url);
   // Commons /wiki/File:*.jpg is an HTML description page, not a raw image.
@@ -78,7 +80,7 @@ async function check(url) {
     let res = null, err = null;
     for (let attempt = 0; attempt <= RETRIES && !res; attempt++) {
       for (const method of ['HEAD', 'GET']) {
-        try { res = await once(cur, method); if (![405, 501, 403, 400].includes(res.status) || method === 'GET') break; } catch (e) { err = e; res = null; }
+        try { res = await once(cur, method); if (method === 'GET' || ![400, 403, 404, 405, 410, 501].includes(res.status)) break; } catch (e) { err = e; res = null; }
       }
       if (!res) await sleep(500 * 2 ** attempt);
     }
@@ -153,12 +155,12 @@ if (!args.only && !args.targets) {
 }
 write('links-summary.json', summary);
 
-const externalConfirmed = results.filter((r) => ['broken', 'server-error', 'dead-domain'].includes(r.class)).length;
-const externalUncertain = results.filter((r) => ['network-error', 'egress-blocked', 'blocked-or-auth', 'rate-limited'].includes(r.class)).length;
+const externalConfirmed = results.filter((r) => ['broken', 'dead-domain'].includes(r.class)).length;
+const externalUncertain = results.filter((r) => ['server-error', 'network-error', 'egress-blocked', 'blocked-or-auth', 'rate-limited'].includes(r.class)).length;
 const internalBroken = summary.totals.internal?.broken || 0;
 console.log(JSON.stringify(summary.totals, null, 1));
 if (externalConfirmed || externalUncertain) {
-  console.log(`::warning::External link maintenance: ${externalConfirmed} confirmed-looking failures, ${externalUncertain} unverified/blocked. See qa/results/links-*.json.`);
+  console.log(`::warning::External link maintenance: ${externalConfirmed} GET-confirmed HTTP failures or DNS failures, ${externalUncertain} unverified/blocked. See qa/results/links-*.json.`);
 }
 if (internalBroken) console.error(`✖ ${internalBroken} broken internal links`);
 else console.log('✔ internal links OK');

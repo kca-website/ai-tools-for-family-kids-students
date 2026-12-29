@@ -6,7 +6,6 @@
       "work/*": false
     }
   },
-  "buildCommand": "node scripts/prepare-local-tts.cjs",
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {

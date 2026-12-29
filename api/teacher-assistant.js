@@ -235,6 +235,7 @@ If supported, include at least one short exact quotation copied from the supplie
       temperature: 0.1,
       maxTokens,
       reasoningEffort: 'low',
+      ...((storyboard || format === 'video_scene') ? { providerOrder: ['cloudflare','groq'] } : {}),
       responseFormat: (storyboard || university) ? { type: 'json_object' } : undefined,
       validateText: storyboard ? validStoryboard : university ? (text) => validUniversityAnswer(text, documentText) : undefined,
     });
@@ -247,7 +248,7 @@ If supported, include at least one short exact quotation copied from the supplie
         message: contextLimited ? 'Το αίτημα ξεπέρασε το όριο κειμένου του AI.' : limited
           ? 'Η δωρεάν δημιουργία AI έφτασε προσωρινά το διαθέσιμο όριο χρήσης.'
           : 'Η δημιουργία AI δεν μπόρεσε να ολοκληρωθεί.',
-        fallback: limited ? 'puter' : undefined,
+        fallback: limited && !storyboard && format !== 'video_scene' ? 'puter' : undefined,
       });
     }
 

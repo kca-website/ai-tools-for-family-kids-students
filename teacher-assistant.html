@@ -254,16 +254,17 @@ body.ae-no-scroll{overflow:hidden}
       <div class="field"><label for="videoDuration">Διάρκεια</label><select id="videoDuration"><option value="30">≈ 30″</option><option value="60" selected>≈ 1 λεπτό</option><option value="90">≈ 1,5 λεπτό</option><option value="120">≈ 2 λεπτά</option><option value="180">≈ 3 λεπτά</option><option value="300">≈ 5 λεπτά</option></select></div>
       <div class="field"><label for="videoPurpose">Σκοπός</label><select id="videoPurpose"><option value="explain" selected>Εξήγηση έννοιας</option><option value="intro">Εισαγωγή στο μάθημα</option><option value="review">Επανάληψη</option></select></div>
       <div class="field"><label for="videoStyle">Οπτικό ύφος</label><select id="videoStyle"><option value="clean" selected>Καθαρό εκπαιδευτικό</option><option value="visual">Πιο οπτικό / δυναμικό</option><option value="younger">Πιο φιλικό για μικρότερες ηλικίες</option></select></div>
-      <div class="field"><label for="videoNarration">Αφήγηση</label><select id="videoNarration"><option value="ai" selected>Ελληνική AI αφήγηση (με ήχο στην εξαγωγή)</option><option value="browser">Φωνή συσκευής (μόνο προεπισκόπηση)</option><option value="none">Χωρίς αφήγηση</option></select></div>
-      <div class="field" id="videoAiVoiceProviderField"><label for="videoAiVoiceProvider">Μηχανή AI φωνής μέσω Puter</label><select id="videoAiVoiceProvider"><option value="gemini" selected>Gemini Flash-Lite TTS · Kore</option><option value="openai">OpenAI Mini TTS · Nova</option></select></div>
-      <div class="field"><label for="videoSubtitles">Υπότιτλοι</label><select id="videoSubtitles"><option value="el" selected>Ελληνικά · ενσωματωμένοι + .vtt</option><option value="none">Χωρίς υπότιτλους</option></select></div>
+      <div class="field"><label for="videoNarration">Αφήγηση</label><select id="videoNarration"><option value="local" selected>Δωρεάν τοπική αφήγηση (ήχος στην εξαγωγή)</option><option value="ai">Προαιρετική AI φωνή μέσω Puter (με όριο χρήσης)</option><option value="browser">Φωνή συσκευής (μόνο προεπισκόπηση)</option><option value="none">Χωρίς αφήγηση</option></select></div>
+      <div class="field"><label for="videoLanguage">Γλώσσα βίντεο / Video language</label><select id="videoLanguage"><option value="el" selected>Ελληνικά</option><option value="en">English</option></select></div>
+      <div class="field" id="videoAiVoiceProviderField" hidden><label for="videoAiVoiceProvider">Μηχανή AI φωνής μέσω Puter</label><select id="videoAiVoiceProvider"><option value="gemini" selected>Gemini Flash-Lite TTS · Kore</option><option value="openai">OpenAI Mini TTS · Nova</option></select></div>
+      <div class="field"><label for="videoSubtitles">Υπότιτλοι</label><select id="videoSubtitles"><option value="el" selected>Γλώσσα βίντεο · ενσωματωμένοι + .vtt</option><option value="none">Χωρίς υπότιτλους</option></select></div>
       <div class="field"><label for="videoSubtitleSize">Μέγεθος υποτίτλων</label><select id="videoSubtitleSize"><option value="normal">Κανονικοί</option><option value="large" selected>Μεγάλοι</option><option value="xlarge">Πολύ μεγάλοι</option></select></div>
       <div class="field"><label for="videoSubtitleContrast">Αντίθεση υποτίτλων</label><select id="videoSubtitleContrast"><option value="high" selected>Υψηλή αντίθεση</option><option value="soft">Ηπιότερο φόντο</option></select></div>
     </div>
-    <p class="video-options__note">Η δημιουργία σεναρίου γίνεται από το aitools4kids. Η επιλογή «Ελληνική AI αφήγηση» χρησιμοποιεί Gemini ή OpenAI TTS μέσω Puter και μπορεί να ζητήσει σύνδεση ή να καταναλώσει χρήση του λογαριασμού Puter. Η «Φωνή συσκευής» ακούγεται μόνο στην προεπισκόπηση και ΔΕΝ εγγράφεται στο αρχείο βίντεο. Στα βίντεο 2–5 λεπτών η αφήγηση δημιουργείται σε διαδοχικά τμήματα και ενώνεται αυτόματα· αυτό μπορεί να χρησιμοποιήσει περισσότερη διαθέσιμη χρήση Puter. Η εξαγωγή γίνεται σε πραγματικό χρόνο περίπου όσο η διάρκεια του βίντεο. Δεν χρησιμοποιούνται στοιχεία μαθητών.</p>
+    <p class="video-options__note">Η δωρεάν τοπική αφήγηση χρησιμοποιεί eSpeak NG στον browser (ελληνικά ή αγγλικά), χωρίς λογαριασμό, API ή χρέωση αφήγησης. Η φωνή είναι συνθετική, όχι φυσική AI φωνή. Την πρώτη φορά φορτώνεται ένας κινητήρας περίπου 18 MB. Η επιλογή Puter είναι προαιρετική και ενεργοποιείται μόνο με ξεχωριστή επιβεβαίωση μετά τη δημιουργία του storyboard· ενδέχεται να έχει όρια. Η φωνή συσκευής είναι μόνο για προεπισκόπηση. Η εξαγωγή γίνεται τοπικά, περίπου όσο η διάρκεια του βίντεο. Δεν χρησιμοποιούνται στοιχεία μαθητών.</p>
     <div class="video-long-notice" id="videoLongNotice" role="status" aria-live="polite" hidden>
       <strong>⏱ Μεγαλύτερη διάρκεια</strong>
-      <span>Η αφήγηση θα δημιουργηθεί σε τμήματα και η τελική εξαγωγή χρειάζεται περίπου όσο το μήκος του βίντεο. Στα 3′–5′ μπορεί επίσης να χρησιμοποιηθεί περισσότερη διαθέσιμη χρήση Puter.</span>
+      <span>Η τοπική αφήγηση και η εξαγωγή μεγαλύτερου βίντεο μπορεί να χρειαστούν περισσότερο χρόνο και μνήμη. Το Puter δεν καλείται αυτόματα.</span>
     </div>
     <button type="button" class="btn video-create-btn" id="videoCreateBtn">🎬 Δημιούργησε βίντεο</button>
     <div id="videoOnlineFallback" hidden role="group" aria-label="Συναίνεση διαδικτυακής έρευνας για το βίντεο" style="margin:12px 0;padding:14px;border:1px solid #aeb7c6;border-radius:10px;background:#fff">
@@ -286,7 +287,7 @@ body.ae-no-scroll{overflow:hidden}
         <button type="button" class="btn" id="videoPlayBtn">▶ Προεπισκόπηση από την αρχή</button>
         <button type="button" class="btn secondary" id="videoRestartBtn">↻ Από την αρχή</button>
         <button type="button" class="btn secondary" id="videoFullscreenBtn">⛶ Πλήρης οθόνη</button>
-        <button type="button" class="btn secondary" id="videoRefreshNarrationBtn" hidden>🎙️ Ανανέωσε αφήγηση</button>
+        <button type="button" class="btn secondary" id="videoRefreshNarrationBtn" hidden>🎙️ Δημιούργησε / ανανέωσε αφήγηση</button>
         <button type="button" class="btn secondary" id="videoExportBtn" hidden>1. Δημιούργησε WebM</button>
         <button type="button" class="btn secondary" id="videoExportMp4Btn" hidden>1. Δημιούργησε MP4</button>
         <a class="btn secondary video-download" id="videoDownload" hidden download>2. Λήψη έτοιμου WebM</a>
@@ -3248,7 +3249,7 @@ window.AITOOLSKIDS_ANIMATED_EXPLANATIONS={configs:ANIMATED_EXPLANATIONS,refresh:
 sync();
 })();
 </script>
-<script src="/teacher-video-prototype.js"></script>
+<script src="/teacher-video-prototype.js?v=local-tts-1"></script>
 <script src="/misconception-evidence-data.js"></script>
 <script src="/teacher-material-lab.js"></script>
 <script src="/learning-actions.js"></script></body></html>

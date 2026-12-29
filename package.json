@@ -7,6 +7,7 @@
   "dependencies": {
     "@vercel/functions": "3.9.9",
     "cheerio": "1.0.0",
-    "pdfjs-dist": "4.10.38"
+    "pdfjs-dist": "4.10.38",
+    "espeak-ng": "1.0.2"
   }
 }

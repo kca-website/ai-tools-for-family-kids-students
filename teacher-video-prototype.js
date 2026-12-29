@@ -19,6 +19,12 @@
   let previewRunning=false;
   let ownMaterialText="";
   let projectDirty=false;
+  let narrationBusy=false;
+  let narrationRevision=0;
+  function voiceMode(){return q("videoNarration")?.value||"local";}
+  function voiceLanguage(){return project?.language||(q("videoLanguage")?.value==="en"?"en":"el");}
+  function hasExportVoice(){return ["local","ai"].includes(voiceMode());}
+  function say(el,en){return document.documentElement.lang==="en"?en:el;}
 
   function selectedText(id){
     const el=q(id);
@@ -181,7 +187,7 @@ ${own.length>selectedOwn.length?"Σημείωση συστήματος: Το α�
 Συγκεκριμένη σχολική ενότητα: ${topic}
 Τεκμηρίωση/καθεστώς ύλης από το site: ${curriculum||"Χρησιμοποίησε μόνο την ακριβή ενότητα που δόθηκε και μην επινοήσεις επίσημη ύλη."}`;
 
-    return `Δημιούργησε storyboard για σύντομο εκπαιδευτικό animated explainer στα ελληνικά.
+    return `Δημιούργησε storyboard για σύντομο εκπαιδευτικό animated explainer ${q("videoLanguage")?.value==="en"?"στα αγγλικά (όλα τα πεδία περιεχομένου στα αγγλικά)":"στα ελληνικά"}.
 
 Σχολικό πλαίσιο: ${context}
 Τάξη: ${grade}
@@ -204,7 +210,7 @@ ${sourceBlock}
     {
       "title":"τίτλος σκηνής έως 7 λέξεις",
       "onscreen":"κείμενο οθόνης έως 16 λέξεις",
-      "narration":"φυσική ελληνική αφήγηση",
+      "narration":"φυσική αφήγηση στη γλώσσα που επιλέχθηκε",
       "symbol":"ένα σχετικό emoji",
       "visual":"σύντομη περιγραφή της κίνησης/οπτικής ιδέας χωρίς ανάγκη εξωτερικής εικόνας"
     }
@@ -451,9 +457,11 @@ ${sourceBlock}
   }
 
   function invalidateNarration(message=true){
+    narrationRevision++;
     if(narrationAudio){try{narrationAudio.pause()}catch(_){}}
     narrationAudio=null;
-    if(q("videoNarration")?.value==="ai"&&project){
+    if(narrationObjectUrl){URL.revokeObjectURL(narrationObjectUrl);narrationObjectUrl=null;}
+    if(hasExportVoice()&&project){
       q("videoRefreshNarrationBtn").hidden=false;
       if(message)q("videoStatus").textContent="Η αφήγηση άλλαξε. Πάτησε «Ανανέωσε αφήγηση» πριν την τελική εξαγωγή με φωνή.";
     }
@@ -549,7 +557,7 @@ ${sourceBlock}
     card?.classList.add("video-scene-regenerating");
     q("videoStatus").textContent=`Ξαναδημιουργία σκηνής ${index+1}…`;
     try{
-      const context=buildPrompt(7000);
+      const context=buildPrompt(7000)+`\nΓλώσσα σκηνής: ${voiceLanguage()==="en"?"English":"Ελληνικά"}.`;
       const current=project.scenes[index];
       let prompt=`${context}
 
@@ -568,14 +576,14 @@ ${JSON.stringify(current)}
       if(sourceFields.sourceMode==="internet_search"){
         prompt=prompt.replace("ΠΗΓΗ ΠΕΡΙΕΧΟΜΕΝΟΥ: Χαρτογραφημένη σχολική ύλη του aitools4kids.","ΠΗΓΗ ΠΕΡΙΕΧΟΜΕΝΟΥ: Τεκμηριωμένες διαδικτυακές πηγές, όχι επίσημη σχολική ύλη.");
       }
-      const r=await fetch("/api/teacher-assistant",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({prompt,sourceMode:sourceFields.sourceMode,...sourceFields})});
+      const r=await fetch("/api/teacher-assistant",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({prompt,format:"video_scene",sourceMode:sourceFields.sourceMode,...sourceFields})});
       const d=await r.json();
       if(!r.ok)throw new Error(d.message||"Αποτυχία επαναδημιουργίας.");
       project.scenes[index]=extractSingleScene(d.text,index);
       showVideoReferences(d.source);
       invalidateNarration(false);
       renderStoryboard();syncPreviewAfterEdit();
-      q("videoRefreshNarrationBtn").hidden=q("videoNarration")?.value!=="ai";
+      q("videoRefreshNarrationBtn").hidden=!hasExportVoice();
       q("videoStatus").textContent=`Η σκηνή ${index+1} ενημερώθηκε.`;
     }catch(e){
       q("videoStatus").textContent="Δεν ολοκληρώθηκε: "+(e?.message||e);
@@ -621,18 +629,47 @@ ${JSON.stringify(current)}
   }
 
   async function refreshNarration(){
-    if(!project)return;
+    if(!project||narrationBusy||!hasExportVoice())return;
+    if(voiceMode()==="ai"&&!window.confirm(say("Το Puter είναι εξωτερική υπηρεσία με όρια χρήσης και μπορεί να ζητήσει αναβάθμιση. Συνέχισε μόνο αν το επιθυμείς. Η τοπική αφήγηση είναι δωρεάν.","Puter is an external service with usage limits and may ask you to upgrade. Continue only if you wish. Local narration is free.")))return;
     const btn=q("videoRefreshNarrationBtn");
     btn.disabled=true;
-    q("videoStatus").textContent="Δημιουργώ ξανά την αφήγηση από το επεξεργασμένο storyboard…";
+    q("videoStatus").textContent=say("Δημιουργώ την αφήγηση…","Generating narration…");
     try{
       await createNarration();
       btn.hidden=true;
       invalidateExports();
-      q("videoStatus").textContent="Η αφήγηση ενημερώθηκε και συμφωνεί με το νέο storyboard.";
+      updateTimeline(0,previewDurationSeconds());
+      q("videoStatus").textContent=say("Η αφήγηση είναι έτοιμη για εξαγωγή.","Narration is ready for export.");
     }catch(e){
-      q("videoStatus").textContent="Δεν ολοκληρώθηκε η αφήγηση: "+(e?.message||e);
+      if(voiceMode()==="ai"){
+        q("videoNarration").value="local";
+        q("videoAiVoiceProviderField").hidden=true;
+        try{
+          await createNarration();
+          btn.hidden=true;invalidateExports();updateTimeline(0,previewDurationSeconds());
+          q("videoStatus").textContent=say("Η εξωτερική αφήγηση απέτυχε. Δημιουργήθηκε δωρεάν τοπική αφήγηση, χωρίς νέα κλήση στο Puter.","External narration failed. Free local narration was created without another Puter request.");
+          return;
+        }catch(_){}
+      }
+      btn.hidden=false;
+      q("videoStatus").textContent=say("Η αφήγηση δεν ολοκληρώθηκε. Το storyboard διατηρήθηκε. Δοκίμασε ξανά ή διάλεξε χωρίς αφήγηση.","Narration failed. Your storyboard is preserved. Retry or select no narration.");
     }finally{btn.disabled=false;}
+  }
+
+  function localWav(text,language){
+    return new Promise((resolve,reject)=>{
+      const worker=new Worker("/video-local-tts-worker.js",{type:"module"});
+      let timer=setTimeout(()=>finish(new Error("Local narration timed out.")),90000);
+      function finish(error,data){clearTimeout(timer);worker.terminate();if(error)reject(error);else resolve(data);}
+      worker.onmessage=({data})=>data?.ok&&data.wav?finish(null,data.wav):finish(new Error("Local narration failed."));
+      worker.onerror=()=>finish(new Error("Local narration worker failed."));
+      worker.postMessage({text,language});
+    });
+  }
+
+  async function createLocalNarration(){
+    const wav=await localWav(totalNarration(),voiceLanguage());
+    return new Blob([wav],{type:"audio/wav"});
   }
 
   function loadPuter(){
@@ -751,10 +788,28 @@ ${JSON.stringify(current)}
   }
 
   async function createNarration(){
-    const mode=q("videoNarration")?.value||"ai";
-    narrationAudio=null;
-    if(mode!=="ai") return null;
-    await loadPuter();
+    const mode=voiceMode();
+    if(!hasExportVoice())return null;
+    if(narrationBusy)throw new Error("Narration already running.");
+    invalidateNarration(false);
+    const revision=narrationRevision;
+    narrationBusy=true;
+    try{
+      if(mode==="local"){
+        const wav=await createLocalNarration();
+        if(revision!==narrationRevision)throw new Error("Narration changed.");
+        narrationObjectUrl=URL.createObjectURL(wav);
+        const audio=new Audio(narrationObjectUrl);
+        await new Promise((resolve,reject)=>{
+          const timer=setTimeout(()=>reject(new Error("Audio metadata timed out.")),10000);
+          audio.addEventListener("loadedmetadata",()=>{clearTimeout(timer);resolve();},{once:true});
+          audio.addEventListener("error",()=>{clearTimeout(timer);reject(new Error("Invalid narration audio."));},{once:true});
+          audio.load();
+        });
+        if(revision!==narrationRevision||!Number.isFinite(audio.duration)||audio.duration<=0)throw new Error("Invalid narration.");
+        narrationAudio=audio;return audio;
+      }
+      await loadPuter();
     const chunks=narrationTextChunks();
     if(!chunks.length)return null;
     const audioParts=[];
@@ -764,21 +819,24 @@ ${JSON.stringify(current)}
       const useOpenAi=q("videoAiVoiceProvider")?.value==="openai";
       const opts=useOpenAi?{
         provider:"openai",model:"gpt-4o-mini-tts",voice:"nova",
-        instructions:"Speak clearly and naturally in Greek, like a teacher. Moderate pace, clear pauses, consistent delivery."
+        instructions:voiceLanguage()==="en"?"Speak clearly in English, like a teacher, with a moderate pace.":"Speak clearly and naturally in Greek, like a teacher. Moderate pace, clear pauses, consistent delivery."
       }:{
         provider:"gemini",model:"gemini-3.8-flash-lite-tts",voice:"Kore",
-        instructions:"Μίλησε στα ελληνικά καθαρά, ζεστά και φυσικά, σαν εκπαιδευτικός σε τάξη. Μέτριος ρυθμός, σαφείς παύσεις. Διατήρησε σταθερό ύφος και ταχύτητα με τα υπόλοιπα τμήματα."
+        instructions:voiceLanguage()==="en"?"Speak clearly in English, like a teacher, with a moderate pace.":"Μίλησε στα ελληνικά καθαρά, ζεστά και φυσικά, σαν εκπαιδευτικός σε τάξη. Μέτριος ρυθμός, σαφείς παύσεις. Διατήρησε σταθερό ύφος και ταχύτητα με τα υπόλοιπα τμήματα."
       };
       const audio=await window.puter.ai.txt2speech(chunks[i],opts);
       audioParts.push(audio);
     }
-    narrationAudio=audioParts.length===1?audioParts[0]:await mergeNarrationAudio(audioParts);
+    const resultAudio=audioParts.length===1?audioParts[0]:await mergeNarrationAudio(audioParts);
+    if(revision!==narrationRevision)throw new Error("Narration changed.");
+    narrationAudio=resultAudio;
     await new Promise((resolve)=>{
       if(Number.isFinite(narrationAudio?.duration)&&narrationAudio.duration>0) return resolve();
       narrationAudio?.addEventListener?.("loadedmetadata",resolve,{once:true});
       setTimeout(resolve,3000);
     });
     return narrationAudio;
+    }finally{narrationBusy=false;}
   }
 
   function sceneWeights(){
@@ -805,7 +863,7 @@ ${JSON.stringify(current)}
   function previewDurationSeconds(){
     const selected=Math.max(1,Number(q("videoDuration")?.value||60));
     const audio=Number.isFinite(narrationAudio?.duration)&&narrationAudio.duration>0?narrationAudio.duration:0;
-    return Math.max(selected,audio);
+    return voiceMode()==="local"&&audio>0?audio:Math.max(selected,audio);
   }
 
   function updateTimeline(currentSeconds,totalSeconds=previewDurationSeconds()){
@@ -850,10 +908,11 @@ ${JSON.stringify(current)}
     window.speechSynthesis.cancel();
     browserSpeechActive=true;
     const utter=new SpeechSynthesisUtterance(totalNarration());
-    utter.lang="el-GR"; utter.rate=.95; utter.pitch=1;
+    utter.lang=voiceLanguage()==="en"?"en-US":"el-GR"; utter.rate=.95; utter.pitch=1;
     const voices=window.speechSynthesis.getVoices();
-    const greek=voices.find(v=>/^el/i.test(v.lang));
-    if(greek)utter.voice=greek;
+    const match=voices.find(v=>v.localService&&v.lang.toLowerCase().startsWith(voiceLanguage()));
+    if(!match){browserSpeechActive=false;q("videoStatus").textContent=say("Δεν υπάρχει εγκατεστημένη φωνή αυτής της γλώσσας στη συσκευή.","No installed device voice for this language.");return false;}
+    utter.voice=match;
     utter.onend=()=>{browserSpeechActive=false;};
     window.speechSynthesis.speak(utter);
     return true;
@@ -920,6 +979,8 @@ ${JSON.stringify(current)}
 
   async function renderVideoBlob(format="webm"){
     if(!project)throw new Error("Δεν υπάρχει έτοιμο βίντεο.");
+    if(narrationBusy)throw new Error(say("Περίμενε να ολοκληρωθεί η αφήγηση.","Wait for narration to finish."));
+    if(hasExportVoice()&&!narrationAudio)throw new Error(say("Πρώτα δημιούργησε την αφήγηση ή επίλεξε «Χωρίς αφήγηση».","Generate narration first or choose no narration."));
     if(!q("videoCanvas")?.captureStream||!("MediaRecorder" in window)){
       throw new Error("Η συσκευή δεν υποστηρίζει εξαγωγή βίντεο από browser.");
     }
@@ -951,7 +1012,8 @@ ${JSON.stringify(current)}
         source.connect(dest);
         tracks.push(...dest.stream.getAudioTracks());
       }catch(e){
-        q("videoStatus").textContent="Η εξαγωγή συνεχίζεται χωρίς ήχο στη συγκεκριμένη συσκευή.";
+        tracks.forEach(t=>t.stop());try{await audioCtx?.close()}catch(_){}
+        throw new Error(say("Δεν μπόρεσε να συνδεθεί ο ήχος. Δεν δημιουργήθηκε σιωπηλό αρχείο.","Audio could not be connected; no silent file was created."));
       }
     }
 
@@ -972,7 +1034,7 @@ ${JSON.stringify(current)}
       try{
         await audioCtx?.resume?.();
         await recordAudio.play();
-      }catch(_){}
+      }catch(e){if(rec.state!=="inactive")rec.stop(); await done.catch(()=>{});stream.getTracks().forEach(t=>t.stop());try{await audioCtx?.close()}catch(_){};throw new Error(say("Η αναπαραγωγή αφήγησης απέτυχε. Δεν δημιουργήθηκε σιωπηλό αρχείο.","Narration playback failed; no silent file was created."));}
     }
 
     await new Promise(resolve=>{
@@ -993,7 +1055,9 @@ ${JSON.stringify(current)}
     try{recordAudio?.pause?.()}catch(_){}
     try{await audioCtx?.close?.()}catch(_){}
 
-    return new Blob(chunks,{type:mime});
+    const blob=new Blob(chunks,{type:mime});
+    if(!blob.size)throw new Error(say("Δεν δημιουργήθηκε αρχείο.","No video file was created."));
+    return blob;
   }
 
   function safeVideoFilename(ext){
@@ -1079,7 +1143,9 @@ ${JSON.stringify(current)}
   async function generate(){
     const btn=q("videoCreateBtn");
     if(!btn)return;
+    if(narrationBusy)return;
     stopPlayback();
+    invalidateNarration(false);
     btn.disabled=true;
     q("videoStudio").hidden=true;
     q("videoStatus").textContent="1/3 Δημιουργία σεναρίου και σκηνών…";
@@ -1088,6 +1154,7 @@ ${JSON.stringify(current)}
     q("generationTitle").textContent="Δημιουργείται το εκπαιδευτικό βίντεο…";
     q("generationMessage").textContent="1/3 Σενάριο και storyboard πάνω στην επιλεγμένη ύλη.";
     try{
+      const videoLanguage=q("videoLanguage")?.value==="en"?"en":"el";
       const videoSystem="Είσαι εκπαιδευτικός σχεδιαστής σύντομων βίντεο για ελληνικό σχολικό πλαίσιο. Ακολουθείς αυστηρά την ενότητα και το καθεστώς ύλης που δίνει ο χρήστης. Επιστρέφεις μόνο το JSON που ζητείται, χωρίς markdown.";
       const requestStoryboard=async(sourceBudget)=>{
         const ownMode=sourceMode()==="own";
@@ -1131,6 +1198,7 @@ ${JSON.stringify(current)}
       }
       if(!attempt.data?.source?.kind)throw new Error("Δεν υπάρχει επαληθευμένο καθεστώς πηγής για το βίντεο.");
       project=extractJson(attempt.data.text);
+      project.language=videoLanguage;
       showVideoReferences(attempt.data.source);
       projectDirty=false;
       drawScene(project.scenes[0],0,1,0);
@@ -1139,16 +1207,20 @@ ${JSON.stringify(current)}
       q("videoRefreshNarrationBtn").hidden=true;
 
       q("generationMessage").textContent="2/3 Προετοιμασία αφήγησης.";
-      if(q("videoNarration").value==="ai"){
+      if(voiceMode()==="local"){
         try{
           await createNarration();
-          q("videoStudioHint").textContent="Το storyboard και η ελληνική AI αφήγηση είναι έτοιμα. Η εξαγωγή γίνεται τοπικά ως WebM χωρίς πρόγραμμα μοντάζ.";
+          q("videoStudioHint").textContent=say("Το storyboard και η δωρεάν τοπική αφήγηση είναι έτοιμα. Ο ήχος ενσωματώνεται στην εξαγωγή.","Storyboard and free local narration are ready. Audio is included in export.");
         }catch(e){
           narrationAudio=null;
           q("videoRefreshNarrationBtn").hidden=false;
-          q("videoStudioHint").textContent="Το storyboard είναι έτοιμο. Η AI αφήγηση δεν ενεργοποιήθηκε ("+(e?.message||"Puter")+"). Η προεπισκόπηση μπορεί να χρησιμοποιήσει τη φωνή της συσκευής αν την επιλέξεις.";
-          q("videoStatus").textContent="Το βίντεο δημιουργήθηκε χωρίς AI αφήγηση. Μπορείς να το δεις τώρα.";
+          q("videoStudioHint").textContent=say("Το storyboard είναι έτοιμο. Η τοπική αφήγηση δεν ολοκληρώθηκε. Δοκίμασε ξανά ή διάλεξε χωρίς αφήγηση.","Storyboard is ready. Local narration failed; retry or select no narration.");
         }
+      }else if(voiceMode()==="ai"){
+        q("videoRefreshNarrationBtn").hidden=false;
+        q("videoStudioHint").textContent=say("Το storyboard είναι έτοιμο. Το Puter δεν κλήθηκε. Πάτησε δημιουργία αφήγησης μόνο αν επιθυμείς εξωτερική υπηρεσία, ή επίλεξε δωρεάν τοπική αφήγηση.","Storyboard is ready. Puter has not been called. Explicitly request external narration or choose free local narration.");
+      }else{
+        q("videoStudioHint").textContent=say("Η εξαγωγή χωρίς αρχείο αφήγησης δεν περιλαμβάνει ήχο.","Export without narration audio is silent.");
       }
       q("videoExportBtn").hidden=false;
       q("videoExportMp4Btn").hidden=false;
@@ -1158,6 +1230,7 @@ ${JSON.stringify(current)}
       q("videoMp4Download").hidden=true;
       q("videoDownload").removeAttribute("href");
       q("videoMp4Download").removeAttribute("href");
+      refreshVttDownload();
       setExportStepsStatus(supportedMime("mp4")?"Το MP4 δεν έχει δημιουργηθεί ακόμη. Πρώτα πάτησε «1. Δημιούργησε MP4» και μετά «2. Λήψη έτοιμου MP4».":"Η συσκευή δεν υποστηρίζει εγγραφή MP4 εδώ. Δημιούργησε WebM και στη συνέχεια κατέβασέ το.");
       q("videoSaveBtn").hidden=true;
       q("videoFilePreview").hidden=true;
@@ -1165,7 +1238,7 @@ ${JSON.stringify(current)}
       q("generationMessage").textContent="3/3 Σύνθεση προεπισκόπησης.";
       q("videoStudio").hidden=false;
       updateTimeline(0,previewDurationSeconds());
-      q("videoStatus").textContent=narrationAudio?"Έτοιμο για πλήρη προεπισκόπηση και εξαγωγή.":"Έτοιμο για πλήρη προεπισκόπηση και εξαγωγή χωρίς AI ήχο.";
+      q("videoStatus").textContent=narrationAudio?say("Έτοιμο για προεπισκόπηση και εξαγωγή με ήχο.","Ready to preview and export with audio."):hasExportVoice()?say("Το storyboard είναι έτοιμο, εκκρεμεί αφήγηση.","Storyboard ready; narration pending."):say("Έτοιμο για εξαγωγή χωρίς ήχο.","Ready to export without audio.");
       q("videoStudio").scrollIntoView({behavior:"smooth",block:"start"});
     }catch(e){
       if(q("videoOnlineFallback")&&!q("videoOnlineFallback").hidden){
@@ -1204,6 +1277,7 @@ ${JSON.stringify(current)}
     btn.addEventListener("click",generate);
     q("videoDuration")?.addEventListener("change",updateLongVideoNotice);
     updateLongVideoNotice();
+    if(q("videoAiVoiceProviderField"))q("videoAiVoiceProviderField").hidden=voiceMode()!=="ai";
     q("videoSourceMode")?.addEventListener("change",()=>{
       const own=q("videoSourceMode").value==="own";
       q("videoOwnMaterialPanel").hidden=!own;
@@ -1248,8 +1322,9 @@ ${JSON.stringify(current)}
     });
     q("videoNarration")?.addEventListener("change",()=>{
       if(q("videoAiVoiceProviderField"))q("videoAiVoiceProviderField").hidden=q("videoNarration").value!=="ai";
-      q("videoDownload").hidden=true;q("videoMp4Download").hidden=true;q("videoSaveBtn").hidden=true;q("videoFilePreview").hidden=true;
-      q("videoRefreshNarrationBtn").hidden=!(project&&q("videoNarration").value==="ai"&&!narrationAudio);
+      stopPlayback();invalidateNarration(false);invalidateExports();
+      q("videoRefreshNarrationBtn").hidden=!(project&&hasExportVoice());
+      if(project)q("videoStudioHint").textContent=hasExportVoice()?say("Πάτησε δημιουργία αφήγησης για τη νέα επιλογή.","Generate narration for the new selection."):say("Η εξαγωγή θα είναι χωρίς ήχο.","Export will have no audio.");
     });
     q("videoAiVoiceProvider")?.addEventListener("change",()=>{invalidateNarration(false);invalidateExports();});
     ["videoSubtitleSize","videoSubtitleContrast"].forEach(id=>q(id)?.addEventListener("change",()=>{

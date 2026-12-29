@@ -5,6 +5,12 @@ on:
       - 'ai-request-security.js'
       - 'api/**'
       - 'tests/ai-request-security.test.cjs'
+      - 'tests/video-local-narration-smoke.mjs'
+      - 'video-local-tts-worker.js'
+      - 'scripts/prepare-local-tts.cjs'
+      - 'scripts/build-public-site.mjs'
+      - 'scripts/public-site-manifest.json'
+      - 'package*.json'
       - '.github/workflows/ai-request-security.yml'
   workflow_dispatch:
 permissions:
@@ -21,4 +27,6 @@ jobs:
       - run: node --test tests/ai-request-security.test.cjs tests/independent-safety.test.mjs tests/ai-literacy.test.cjs tests/inclusive-study.test.cjs
       - run: |
           for f in api/tutor-assistant.js api/teacher-assistant.js api/source-summary.js api/primary-ai-review.js api/check-ai-answer.js api/preschool-activity.js api/preschool-image.js; do node --check "$f" || exit 1; done
+      - run: npm ci --ignore-scripts --no-audit --no-fund
       - run: node scripts/build-public-site.mjs --check
+      - run: node tests/video-local-narration-smoke.mjs
